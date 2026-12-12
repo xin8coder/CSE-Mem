@@ -1,8 +1,9 @@
 # CSE-Mem
 
-Code and paper for **One Memory Does Not Fit All: The Winner's Curse in Self-Evolving Memory and Collective Self-Evolution**.
+Code and paper for **What Is the Right Unit of Self-Evolution for Agent Memory?**
 
-Self-evolving memory methods deploy one evolved memory program for every history. CSE-Mem (Collective Self-Evolution of Memory) instead
+CSE-Mem (Collective Self-Evolution of Memory) groups histories that share a memory program and uses each group's feedback to revise it. The method:
+
 1. discovers **history niches** from history descriptors (Ward clustering + silhouette),
 2. anchors each niche on the best of **16 classic memory mechanisms** expressed in a Unified Memory Search Space (UMSS), and
 3. evolves each niche **in isolation** with an LLM designer, so a niche's elite is chosen only on its own search questions.
