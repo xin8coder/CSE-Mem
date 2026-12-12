@@ -1,0 +1,55 @@
+{
+ "selected": "p79115beca86",
+ "rule": "argmax over rounds of the score on all of S (in-sample, as in EvolveMem)",
+ "describe": "facts/ppr+latest+expand@0.5 | raw/chunk/rrf+time@0.3 | entity/rrf@0.2 (16384, dated, relevance) q:decompose+hop+hyde loop2 reason:chrono verify eager",
+ "program": {
+  "sources": [
+   {
+    "store": "facts",
+    "unit": "chunk",
+    "window": 0,
+    "index": "ppr",
+    "share": 0.5,
+    "filter": "none",
+    "post": "latest",
+    "expand": 1
+   },
+   {
+    "store": "raw",
+    "unit": "chunk",
+    "window": 0,
+    "index": "rrf",
+    "share": 0.3,
+    "filter": "time",
+    "post": "none",
+    "expand": 0
+   },
+   {
+    "store": "entity",
+    "unit": "chunk",
+    "window": 0,
+    "index": "rrf",
+    "share": 0.2,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   }
+  ],
+  "queries": [
+   "decompose",
+   "hop",
+   "hyde"
+  ],
+  "time": "dated",
+  "order": "relevance",
+  "budget": 16384,
+  "loop": 2,
+  "policy": "eager",
+  "reason": "chrono",
+  "verify": 1
+ },
+ "q_all": 0.7685,
+ "q_train": 0.7692,
+ "q_val": 0.7679,
+ "evaluated": 31
+}

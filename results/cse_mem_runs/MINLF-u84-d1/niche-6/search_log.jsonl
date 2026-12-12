@@ -1,0 +1,15 @@
+{"iteration": 1, "candidate": "pc64d7b0c364", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 2, "candidate": "p6bdcd34161f", "origin": "mutation(pc64d7b0c364) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.7778, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 3, "candidate": "p367b317ed0e", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 4, "candidate": "p8a2e886be36", "origin": "mutation(p367b317ed0e) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.6667, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 5, "candidate": "p40a259847da", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 6, "candidate": "p5aeb5851756", "origin": "llm(p40a259847da): The current program achieves perfect quality (1.000) across all question types. All previous attempts to add complexity (hyde, hop, decompose, verify, reason) have been tried. The only untried configu", "q_all": 1.0, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 7, "candidate": "p07e9044a2b6", "origin": "mutation(p5aeb5851756) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 8, "candidate": "p490b1b458b4", "origin": "perturbation(p07e9044a2b6)", "q_all": 0.8889, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 9, "candidate": "p668f435a853", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.8889, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 10, "candidate": "p7e7edd3e748", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.6667, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 11, "candidate": "p98d1ae4971c", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 12, "candidate": "p6dba6dd4a22", "origin": "mutation(p98d1ae4971c) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.1111, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 13, "candidate": "pc051cabcb02", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.7778, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 14, "candidate": "p250a1e126fb", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.8889, "best": "p502e46ee3a1", "q_best": 1.0}
+{"iteration": 15, "candidate": "pe01cf8f87dd", "origin": "mutation(p502e46ee3a1) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.7778, "best": "p502e46ee3a1", "q_best": 1.0}

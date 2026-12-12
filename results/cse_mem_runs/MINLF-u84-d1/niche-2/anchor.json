@@ -1,0 +1,72 @@
+{
+  "program": "p502e46ee3a1",
+  "seed_name": "rag_hybrid",
+  "scope": "htype=h2",
+  "n": 12,
+  "mean_score_0_1": 0.9166666666666666,
+  "complexity": 1,
+  "library": [
+    "rag_hybrid",
+    "rag_bm25_turn",
+    "rag_dense",
+    "recent_ctx",
+    "mem0",
+    "amem",
+    "zep",
+    "hipporag",
+    "raptor",
+    "readagent",
+    "memgpt",
+    "lme_recipe",
+    "react_search",
+    "cove",
+    "hyde",
+    "hop_enum"
+  ],
+  "library_programs": [
+    "p502e46ee3a1",
+    "p67a54816134",
+    "pc8896d0980b",
+    "p975cb35ec2a",
+    "pb653c23f0d2",
+    "p65dc8006f8d",
+    "pe325ec0d3d3",
+    "pbaaf24ec742",
+    "p0bf08089223",
+    "pbea4c8de9a5",
+    "pd6dbcd8b75d",
+    "p5f04df2098c",
+    "p0008ac2791b",
+    "pb4fd201b762",
+    "p105a235a7a6",
+    "pd6a11c580df"
+  ],
+  "library_score_positions": 192,
+  "charged_budget": 0,
+  "qids_sha256": "53cd95c515cbb2a50e4ab683f8552bca5b6141f83da45391f641f25c190b53d4",
+  "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+  "label_free_search_verified": true,
+  "scores_line_anchor": "quality 0.917; by history type {\"htype=h2\": 0.917}; by question kind {\"factual\": 0.9, \"temporal\": 0.0, \"preference\": 1.0, \"synthesis\": 0.0, \"update\": 1.0}",
+  "config": {
+    "sources": [
+      {
+        "store": "raw",
+        "unit": "chunk",
+        "window": 0,
+        "index": "rrf",
+        "share": 1.0,
+        "filter": "none",
+        "post": "none",
+        "expand": 0
+      }
+    ],
+    "queries": [],
+    "time": "dated",
+    "order": "chronological",
+    "budget": 8192,
+    "loop": 0,
+    "policy": "standard",
+    "reason": "none",
+    "verify": 0
+  }
+}

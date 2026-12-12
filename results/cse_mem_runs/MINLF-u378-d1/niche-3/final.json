@@ -1,0 +1,31 @@
+{
+ "selected": "pc8896d0980b",
+ "rule": "argmax over rounds of the score on all of S (in-sample, as in EvolveMem)",
+ "describe": "raw/chunk/dense@1.0 (8192, none, chronological)",
+ "program": {
+  "sources": [
+   {
+    "store": "raw",
+    "unit": "chunk",
+    "window": 0,
+    "index": "dense",
+    "share": 1.0,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   }
+  ],
+  "queries": [],
+  "time": "none",
+  "order": "chronological",
+  "budget": 8192,
+  "loop": 0,
+  "policy": "standard",
+  "reason": "none",
+  "verify": 0
+ },
+ "q_all": 0.5544,
+ "q_train": 0.5995,
+ "q_val": 0.5093,
+ "evaluated": 31
+}

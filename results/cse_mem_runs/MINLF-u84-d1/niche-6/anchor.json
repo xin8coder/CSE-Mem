@@ -1,0 +1,72 @@
+{
+  "program": "p502e46ee3a1",
+  "seed_name": "rag_hybrid",
+  "scope": "htype=h6",
+  "n": 9,
+  "mean_score_0_1": 1.0,
+  "complexity": 1,
+  "library": [
+    "rag_hybrid",
+    "rag_bm25_turn",
+    "rag_dense",
+    "recent_ctx",
+    "mem0",
+    "amem",
+    "zep",
+    "hipporag",
+    "raptor",
+    "readagent",
+    "memgpt",
+    "lme_recipe",
+    "react_search",
+    "cove",
+    "hyde",
+    "hop_enum"
+  ],
+  "library_programs": [
+    "p502e46ee3a1",
+    "p67a54816134",
+    "pc8896d0980b",
+    "p975cb35ec2a",
+    "pb653c23f0d2",
+    "p65dc8006f8d",
+    "pe325ec0d3d3",
+    "pbaaf24ec742",
+    "p0bf08089223",
+    "pbea4c8de9a5",
+    "pd6dbcd8b75d",
+    "p5f04df2098c",
+    "p0008ac2791b",
+    "pb4fd201b762",
+    "p105a235a7a6",
+    "pd6a11c580df"
+  ],
+  "library_score_positions": 144,
+  "charged_budget": 0,
+  "qids_sha256": "43d1c36f2343d84940a400e26551dba49d15a9ab48163d4a11e7bc5884866378",
+  "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+  "label_free_search_verified": true,
+  "scores_line_anchor": "quality 1.000; by history type {\"htype=h6\": 1.0}; by question kind {\"factual\": 1.0, \"temporal\": 1.0, \"preference\": 1.0, \"synthesis\": 1.0, \"update\": 1.0}",
+  "config": {
+    "sources": [
+      {
+        "store": "raw",
+        "unit": "chunk",
+        "window": 0,
+        "index": "rrf",
+        "share": 1.0,
+        "filter": "none",
+        "post": "none",
+        "expand": 0
+      }
+    ],
+    "queries": [],
+    "time": "dated",
+    "order": "chronological",
+    "budget": 8192,
+    "loop": 0,
+    "policy": "standard",
+    "reason": "none",
+    "verify": 0
+  }
+}

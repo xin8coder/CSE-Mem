@@ -1,0 +1,70 @@
+{
+  "jobs": [
+    [
+      "MINLF",
+      84,
+      1
+    ],
+    [
+      "MINLF",
+      84,
+      2
+    ],
+    [
+      "MINLF",
+      84,
+      3
+    ],
+    [
+      "MINLF",
+      182,
+      1
+    ],
+    [
+      "MINLF",
+      182,
+      2
+    ],
+    [
+      "MINLF",
+      182,
+      3
+    ],
+    [
+      "MINLF",
+      378,
+      1
+    ],
+    [
+      "MINLF",
+      378,
+      2
+    ],
+    [
+      "MINLF",
+      378,
+      3
+    ]
+  ],
+  "method": "MIN-LF = end-to-end label-free D2 + per-niche library anchor",
+  "label_free_override": "self.bench=self.htype.copy(); self.group_label=\"history type\"; self.cluster=history_only",
+  "library_origin": "library",
+  "library_charged": false,
+  "cap_multiplier": 15,
+  "tie_rule": "original best_of: rounded mean(6), lower complexity, library; stable library order",
+  "original_D2_loop_unchanged_except_label_free": true,
+  "screening": false,
+  "crossover": false,
+  "cross_niche_admission": false,
+  "evidence_feedback": false,
+  "R_questions": 1194,
+  "R_passes_per_frozen_system": 1,
+  "reader_ports": [
+    18802,
+    18803,
+    18831,
+    18832
+  ],
+  "remote_used": false,
+  "owner": "Antigravity (user-authorized Option B end-to-end label-free MIN rerun 2026-12-08)"
+}

@@ -1,0 +1,31 @@
+{
+ "selected": "p67a54816134",
+ "rule": "argmax over rounds of the score on all of S (in-sample, as in EvolveMem)",
+ "describe": "raw/turn/bm25+win1@1.0 (8192, none, relevance)",
+ "program": {
+  "sources": [
+   {
+    "store": "raw",
+    "unit": "turn",
+    "window": 1,
+    "index": "bm25",
+    "share": 1.0,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   }
+  ],
+  "queries": [],
+  "time": "none",
+  "order": "relevance",
+  "budget": 8192,
+  "loop": 0,
+  "policy": "standard",
+  "reason": "none",
+  "verify": 0
+ },
+ "q_all": 0.8333,
+ "q_train": 0.8333,
+ "q_val": 0.8333,
+ "evaluated": 31
+}

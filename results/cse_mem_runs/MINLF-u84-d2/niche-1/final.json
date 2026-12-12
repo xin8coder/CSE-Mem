@@ -1,0 +1,41 @@
+{
+ "selected": "p0bf08089223",
+ "rule": "argmax over rounds of the score on all of S (in-sample, as in EvolveMem)",
+ "describe": "session/dense@0.3 | raw/chunk/rrf@0.7 (8192, dated, chronological)",
+ "program": {
+  "sources": [
+   {
+    "store": "session",
+    "unit": "chunk",
+    "window": 0,
+    "index": "dense",
+    "share": 0.3,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   },
+   {
+    "store": "raw",
+    "unit": "chunk",
+    "window": 0,
+    "index": "rrf",
+    "share": 0.7,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   }
+  ],
+  "queries": [],
+  "time": "dated",
+  "order": "chronological",
+  "budget": 8192,
+  "loop": 0,
+  "policy": "standard",
+  "reason": "none",
+  "verify": 0
+ },
+ "q_all": 0.9167,
+ "q_train": 1.0,
+ "q_val": 0.8333,
+ "evaluated": 31
+}

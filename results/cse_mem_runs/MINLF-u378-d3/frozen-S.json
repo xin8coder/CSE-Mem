@@ -1,0 +1,734 @@
+{
+  "kind": "MINLF",
+  "n": 378,
+  "draw": 3,
+  "p0": "p502e46ee3a1",
+  "routes": {
+    "htype=h0": "pe837385e884",
+    "htype=h1": "p0008ac2791b",
+    "htype=h2": "pc8896d0980b",
+    "htype=h3": "pb3731b97c51",
+    "htype=h4": "pbf7103b2c6f",
+    "htype=h5": "p975cb35ec2a"
+  },
+  "programs": {
+    "pe837385e884": {
+      "sources": [
+        {
+          "store": "entity",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 0.4,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        },
+        {
+          "store": "facts",
+          "unit": "chunk",
+          "window": 0,
+          "index": "ppr",
+          "share": 0.4,
+          "filter": "time",
+          "post": "latest",
+          "expand": 1
+        },
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "dense",
+          "share": 0.2,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [
+        "decompose",
+        "hop",
+        "hyde"
+      ],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 16384,
+      "loop": 2,
+      "policy": "eager",
+      "reason": "chrono",
+      "verify": 1
+    },
+    "pd6a11c580df": {
+      "sources": [
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 1.0,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [
+        "hop"
+      ],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 8192,
+      "loop": 0,
+      "policy": "standard",
+      "reason": "enumerate",
+      "verify": 0
+    },
+    "p0008ac2791b": {
+      "sources": [
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 1.0,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 8192,
+      "loop": 2,
+      "policy": "standard",
+      "reason": "enumerate",
+      "verify": 0
+    },
+    "pc8896d0980b": {
+      "sources": [
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "dense",
+          "share": 1.0,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [],
+      "time": "none",
+      "order": "chronological",
+      "budget": 8192,
+      "loop": 0,
+      "policy": "standard",
+      "reason": "none",
+      "verify": 0
+    },
+    "pb3731b97c51": {
+      "sources": [
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 1.0,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 16384,
+      "loop": 0,
+      "policy": "standard",
+      "reason": "none",
+      "verify": 0
+    },
+    "pbea4c8de9a5": {
+      "sources": [
+        {
+          "store": "session",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 0.4,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        },
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 0.6,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 8192,
+      "loop": 1,
+      "policy": "standard",
+      "reason": "none",
+      "verify": 0
+    },
+    "pbf7103b2c6f": {
+      "sources": [
+        {
+          "store": "user",
+          "unit": "chunk",
+          "window": 0,
+          "index": "dense",
+          "share": 0.4,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        },
+        {
+          "store": "facts",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 0.3,
+          "filter": "time",
+          "post": "latest",
+          "expand": 0
+        },
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 0.3,
+          "filter": "none",
+          "post": "none",
+          "expand": 1
+        }
+      ],
+      "queries": [
+        "decompose",
+        "hop",
+        "hyde"
+      ],
+      "time": "dated",
+      "order": "relevance",
+      "budget": 16384,
+      "loop": 2,
+      "policy": "standard",
+      "reason": "enumerate",
+      "verify": 1
+    },
+    "p502e46ee3a1": {
+      "sources": [
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "rrf",
+          "share": 1.0,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 8192,
+      "loop": 0,
+      "policy": "standard",
+      "reason": "none",
+      "verify": 0
+    },
+    "p975cb35ec2a": {
+      "sources": [
+        {
+          "store": "raw",
+          "unit": "chunk",
+          "window": 0,
+          "index": "recent",
+          "share": 1.0,
+          "filter": "none",
+          "post": "none",
+          "expand": 0
+        }
+      ],
+      "queries": [],
+      "time": "dated",
+      "order": "chronological",
+      "budget": 16384,
+      "loop": 0,
+      "policy": "standard",
+      "reason": "none",
+      "verify": 0
+    }
+  },
+  "anchors": {
+    "htype=h0": {
+      "program": "pd6a11c580df",
+      "seed_name": "hop_enum",
+      "scope": "htype=h0",
+      "n": 108,
+      "mean_score_0_1": 0.7129629629629629,
+      "complexity": 3,
+      "library": [
+        "rag_hybrid",
+        "rag_bm25_turn",
+        "rag_dense",
+        "recent_ctx",
+        "mem0",
+        "amem",
+        "zep",
+        "hipporag",
+        "raptor",
+        "readagent",
+        "memgpt",
+        "lme_recipe",
+        "react_search",
+        "cove",
+        "hyde",
+        "hop_enum"
+      ],
+      "library_programs": [
+        "p502e46ee3a1",
+        "p67a54816134",
+        "pc8896d0980b",
+        "p975cb35ec2a",
+        "pb653c23f0d2",
+        "p65dc8006f8d",
+        "pe325ec0d3d3",
+        "pbaaf24ec742",
+        "p0bf08089223",
+        "pbea4c8de9a5",
+        "pd6dbcd8b75d",
+        "p5f04df2098c",
+        "p0008ac2791b",
+        "pb4fd201b762",
+        "p105a235a7a6",
+        "pd6a11c580df"
+      ],
+      "library_score_positions": 1728,
+      "charged_budget": 0,
+      "qids_sha256": "09dc504c135f187d4fb6ceda843b732106eb6db352e7419b2495dcd7e38d09fd",
+      "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+      "label_free_search_verified": true,
+      "scores_line_anchor": "quality 0.713; by history type {\"htype=h0\": 0.713}; by question kind {\"factual\": 0.784, \"temporal\": 0.583, \"preference\": 0.0, \"synthesis\": 0.723, \"update\": 0.0}",
+      "config": {
+        "sources": [
+          {
+            "store": "raw",
+            "unit": "chunk",
+            "window": 0,
+            "index": "rrf",
+            "share": 1.0,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          }
+        ],
+        "queries": [
+          "hop"
+        ],
+        "time": "dated",
+        "order": "chronological",
+        "budget": 8192,
+        "loop": 0,
+        "policy": "standard",
+        "reason": "enumerate",
+        "verify": 0
+      }
+    },
+    "htype=h1": {
+      "program": "p0008ac2791b",
+      "seed_name": "react_search",
+      "scope": "htype=h1",
+      "n": 54,
+      "mean_score_0_1": 0.9444444444444444,
+      "complexity": 4,
+      "library": [
+        "rag_hybrid",
+        "rag_bm25_turn",
+        "rag_dense",
+        "recent_ctx",
+        "mem0",
+        "amem",
+        "zep",
+        "hipporag",
+        "raptor",
+        "readagent",
+        "memgpt",
+        "lme_recipe",
+        "react_search",
+        "cove",
+        "hyde",
+        "hop_enum"
+      ],
+      "library_programs": [
+        "p502e46ee3a1",
+        "p67a54816134",
+        "pc8896d0980b",
+        "p975cb35ec2a",
+        "pb653c23f0d2",
+        "p65dc8006f8d",
+        "pe325ec0d3d3",
+        "pbaaf24ec742",
+        "p0bf08089223",
+        "pbea4c8de9a5",
+        "pd6dbcd8b75d",
+        "p5f04df2098c",
+        "p0008ac2791b",
+        "pb4fd201b762",
+        "p105a235a7a6",
+        "pd6a11c580df"
+      ],
+      "library_score_positions": 864,
+      "charged_budget": 0,
+      "qids_sha256": "6fca6cb59eebba9e2b1152c293f70e75c37e76d397890a0c93c9289abb96262a",
+      "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+      "label_free_search_verified": true,
+      "scores_line_anchor": "quality 0.944; by history type {\"htype=h1\": 0.944}; by question kind {\"factual\": 1.0, \"temporal\": 0.929, \"preference\": 1.0, \"synthesis\": 0.923, \"update\": 1.0}",
+      "config": {
+        "sources": [
+          {
+            "store": "raw",
+            "unit": "chunk",
+            "window": 0,
+            "index": "rrf",
+            "share": 1.0,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          }
+        ],
+        "queries": [],
+        "time": "dated",
+        "order": "chronological",
+        "budget": 8192,
+        "loop": 2,
+        "policy": "standard",
+        "reason": "enumerate",
+        "verify": 0
+      }
+    },
+    "htype=h2": {
+      "program": "pc8896d0980b",
+      "seed_name": "rag_dense",
+      "scope": "htype=h2",
+      "n": 54,
+      "mean_score_0_1": 0.8333333333333334,
+      "complexity": 1,
+      "library": [
+        "rag_hybrid",
+        "rag_bm25_turn",
+        "rag_dense",
+        "recent_ctx",
+        "mem0",
+        "amem",
+        "zep",
+        "hipporag",
+        "raptor",
+        "readagent",
+        "memgpt",
+        "lme_recipe",
+        "react_search",
+        "cove",
+        "hyde",
+        "hop_enum"
+      ],
+      "library_programs": [
+        "p502e46ee3a1",
+        "p67a54816134",
+        "pc8896d0980b",
+        "p975cb35ec2a",
+        "pb653c23f0d2",
+        "p65dc8006f8d",
+        "pe325ec0d3d3",
+        "pbaaf24ec742",
+        "p0bf08089223",
+        "pbea4c8de9a5",
+        "pd6dbcd8b75d",
+        "p5f04df2098c",
+        "p0008ac2791b",
+        "pb4fd201b762",
+        "p105a235a7a6",
+        "pd6a11c580df"
+      ],
+      "library_score_positions": 864,
+      "charged_budget": 0,
+      "qids_sha256": "6565f3b08ce456e0077525843339e7635b5bf5d23eea607830c5e68bef4188de",
+      "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+      "label_free_search_verified": true,
+      "scores_line_anchor": "quality 0.833; by history type {\"htype=h2\": 0.833}; by question kind {\"factual\": 0.0, \"temporal\": 0.0, \"preference\": 0.824, \"synthesis\": 1.0, \"update\": 0.0}",
+      "config": {
+        "sources": [
+          {
+            "store": "raw",
+            "unit": "chunk",
+            "window": 0,
+            "index": "dense",
+            "share": 1.0,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          }
+        ],
+        "queries": [],
+        "time": "none",
+        "order": "chronological",
+        "budget": 8192,
+        "loop": 0,
+        "policy": "standard",
+        "reason": "none",
+        "verify": 0
+      }
+    },
+    "htype=h3": {
+      "program": "pbea4c8de9a5",
+      "seed_name": "readagent",
+      "scope": "htype=h3",
+      "n": 54,
+      "mean_score_0_1": 0.5117393409060075,
+      "complexity": 3,
+      "library": [
+        "rag_hybrid",
+        "rag_bm25_turn",
+        "rag_dense",
+        "recent_ctx",
+        "mem0",
+        "amem",
+        "zep",
+        "hipporag",
+        "raptor",
+        "readagent",
+        "memgpt",
+        "lme_recipe",
+        "react_search",
+        "cove",
+        "hyde",
+        "hop_enum"
+      ],
+      "library_programs": [
+        "p502e46ee3a1",
+        "p67a54816134",
+        "pc8896d0980b",
+        "p975cb35ec2a",
+        "pb653c23f0d2",
+        "p65dc8006f8d",
+        "pe325ec0d3d3",
+        "pbaaf24ec742",
+        "p0bf08089223",
+        "pbea4c8de9a5",
+        "pd6dbcd8b75d",
+        "p5f04df2098c",
+        "p0008ac2791b",
+        "pb4fd201b762",
+        "p105a235a7a6",
+        "pd6a11c580df"
+      ],
+      "library_score_positions": 864,
+      "charged_budget": 0,
+      "qids_sha256": "5bd5b8b5ae6bcc0ef66b4072fd8d73b1971eb726a00c20993ffa70ab8cd3dc71",
+      "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+      "label_free_search_verified": true,
+      "scores_line_anchor": "quality 0.512; by history type {\"htype=h3\": 0.512}; by question kind {\"factual\": 0.689, \"temporal\": 0.304, \"preference\": 0.533, \"synthesis\": 0.576, \"update\": 1.0}",
+      "config": {
+        "sources": [
+          {
+            "store": "session",
+            "unit": "chunk",
+            "window": 0,
+            "index": "rrf",
+            "share": 0.4,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          },
+          {
+            "store": "raw",
+            "unit": "chunk",
+            "window": 0,
+            "index": "rrf",
+            "share": 0.6,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          }
+        ],
+        "queries": [],
+        "time": "dated",
+        "order": "chronological",
+        "budget": 8192,
+        "loop": 1,
+        "policy": "standard",
+        "reason": "none",
+        "verify": 0
+      }
+    },
+    "htype=h4": {
+      "program": "p502e46ee3a1",
+      "seed_name": "rag_hybrid",
+      "scope": "htype=h4",
+      "n": 54,
+      "mean_score_0_1": 0.7592592592592593,
+      "complexity": 1,
+      "library": [
+        "rag_hybrid",
+        "rag_bm25_turn",
+        "rag_dense",
+        "recent_ctx",
+        "mem0",
+        "amem",
+        "zep",
+        "hipporag",
+        "raptor",
+        "readagent",
+        "memgpt",
+        "lme_recipe",
+        "react_search",
+        "cove",
+        "hyde",
+        "hop_enum"
+      ],
+      "library_programs": [
+        "p502e46ee3a1",
+        "p67a54816134",
+        "pc8896d0980b",
+        "p975cb35ec2a",
+        "pb653c23f0d2",
+        "p65dc8006f8d",
+        "pe325ec0d3d3",
+        "pbaaf24ec742",
+        "p0bf08089223",
+        "pbea4c8de9a5",
+        "pd6dbcd8b75d",
+        "p5f04df2098c",
+        "p0008ac2791b",
+        "pb4fd201b762",
+        "p105a235a7a6",
+        "pd6a11c580df"
+      ],
+      "library_score_positions": 864,
+      "charged_budget": 0,
+      "qids_sha256": "cb0f63baafe12fe59c0d52d1f3ce53ff8581502a8122426319b6bd89ca56c5a4",
+      "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+      "label_free_search_verified": true,
+      "scores_line_anchor": "quality 0.759; by history type {\"htype=h4\": 0.759}; by question kind {\"factual\": 0.821, \"temporal\": 0.667, \"preference\": 0.0, \"synthesis\": 0.0, \"update\": 1.0}",
+      "config": {
+        "sources": [
+          {
+            "store": "raw",
+            "unit": "chunk",
+            "window": 0,
+            "index": "rrf",
+            "share": 1.0,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          }
+        ],
+        "queries": [],
+        "time": "dated",
+        "order": "chronological",
+        "budget": 8192,
+        "loop": 0,
+        "policy": "standard",
+        "reason": "none",
+        "verify": 0
+      }
+    },
+    "htype=h5": {
+      "program": "p975cb35ec2a",
+      "seed_name": "recent_ctx",
+      "scope": "htype=h5",
+      "n": 54,
+      "mean_score_0_1": 0.9629629629629629,
+      "complexity": 1,
+      "library": [
+        "rag_hybrid",
+        "rag_bm25_turn",
+        "rag_dense",
+        "recent_ctx",
+        "mem0",
+        "amem",
+        "zep",
+        "hipporag",
+        "raptor",
+        "readagent",
+        "memgpt",
+        "lme_recipe",
+        "react_search",
+        "cove",
+        "hyde",
+        "hop_enum"
+      ],
+      "library_programs": [
+        "p502e46ee3a1",
+        "p67a54816134",
+        "pc8896d0980b",
+        "p975cb35ec2a",
+        "pb653c23f0d2",
+        "p65dc8006f8d",
+        "pe325ec0d3d3",
+        "pbaaf24ec742",
+        "p0bf08089223",
+        "pbea4c8de9a5",
+        "pd6dbcd8b75d",
+        "p5f04df2098c",
+        "p0008ac2791b",
+        "pb4fd201b762",
+        "p105a235a7a6",
+        "pd6a11c580df"
+      ],
+      "library_score_positions": 864,
+      "charged_budget": 0,
+      "qids_sha256": "5d00b06951adc68880805233b37ab5f1788fa8330cc86d8fb949c9c20c53c666",
+      "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+      "label_free_search_verified": true,
+      "scores_line_anchor": "quality 0.963; by history type {\"htype=h5\": 0.963}; by question kind {\"factual\": 1.0, \"temporal\": 1.0, \"preference\": 0.875, \"synthesis\": 1.0, \"update\": 1.0}",
+      "config": {
+        "sources": [
+          {
+            "store": "raw",
+            "unit": "chunk",
+            "window": 0,
+            "index": "recent",
+            "share": 1.0,
+            "filter": "none",
+            "post": "none",
+            "expand": 0
+          }
+        ],
+        "queries": [],
+        "time": "dated",
+        "order": "chronological",
+        "budget": 16384,
+        "loop": 0,
+        "policy": "standard",
+        "reason": "none",
+        "verify": 0
+      }
+    }
+  },
+  "spent": 5670,
+  "cap": 5670,
+  "rounds": {
+    "htype=h0": 15,
+    "htype=h1": 15,
+    "htype=h2": 15,
+    "htype=h3": 15,
+    "htype=h4": 15,
+    "htype=h5": 15
+  },
+  "label_free_search_verified": true,
+  "time": 1796789995.7964299,
+  "s_ids_sha": "3271a0ecab640c694858c185388797ffc5d99a0602ca6cab5ebbfb7cbd6b0e1b",
+  "ward_sha": "36b22c0f660aa816ba612206b60abd867d898d51d0cd4ce95ed413e6da5e62f4"
+}

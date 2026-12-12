@@ -1,0 +1,43 @@
+{
+ "selected": "p14500767f70",
+ "rule": "argmax over rounds of the score on all of S (in-sample, as in EvolveMem)",
+ "describe": "raw/chunk/rrf+expand@0.6 | facts/rrf@0.4 (16384, dated, relevance) q:hop loop2 reason:enumerate verify eager",
+ "program": {
+  "sources": [
+   {
+    "store": "raw",
+    "unit": "chunk",
+    "window": 0,
+    "index": "rrf",
+    "share": 0.6,
+    "filter": "none",
+    "post": "none",
+    "expand": 1
+   },
+   {
+    "store": "facts",
+    "unit": "chunk",
+    "window": 0,
+    "index": "rrf",
+    "share": 0.4,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   }
+  ],
+  "queries": [
+   "hop"
+  ],
+  "time": "dated",
+  "order": "relevance",
+  "budget": 16384,
+  "loop": 2,
+  "policy": "eager",
+  "reason": "enumerate",
+  "verify": 1
+ },
+ "q_all": 0.7692,
+ "q_train": 0.75,
+ "q_val": 0.7857,
+ "evaluated": 31
+}

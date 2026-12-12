@@ -1,0 +1,1478 @@
+{
+  "time": 1796792391.5858161,
+  "complete": [
+    {
+      "tag": "MINLF-u84-d1",
+      "n": 84,
+      "draw": 1,
+      "S": 87.89682539682539,
+      "R": 72.61290845062454,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 72.61290845062454,
+          "reference": 72.71250454111988,
+          "delta": -0.09959609049534168,
+          "se": 0.6932918724050543,
+          "ci95": [
+            -1.4743698350533174,
+            1.2323018369010403
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 72.61290845062454,
+          "reference": 72.83332998712721,
+          "delta": -0.22042153650267193,
+          "se": 0.6082031697943688,
+          "ci95": [
+            -1.4959698368846506,
+            0.943292925765746
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 72.61290845062454,
+          "reference": 74.86230125232704,
+          "delta": -2.249392801702498,
+          "se": 0.5572567870402979,
+          "ci95": [
+            -3.31233266810741,
+            -1.1398184567403522
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 72.61290845062454,
+          "reference": 69.16835478946072,
+          "delta": 3.4445536611638206,
+          "se": 0.8025261590019268,
+          "ci95": [
+            2.000885702639224,
+            5.028245964390698
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 72.61290845062454,
+          "reference": 72.38362578663691,
+          "delta": 0.22928266398761926,
+          "se": 0.8338353533514454,
+          "ci95": [
+            -1.3682362442703708,
+            1.854921719964762
+          ]
+        }
+      },
+      "budget_used": 1260,
+      "cap": 1260,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 24,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 79.16666666666666,
+          "round": 15,
+          "final_program": "p5421439ca6c",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 12,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 83.33333333333334,
+          "round": 15,
+          "final_program": "pc8896d0980b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 12,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 91.66666666666666,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 12,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 100.0,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 12,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 64.35185185185185,
+          "round": 15,
+          "final_program": "pa58e4c9f118",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 3,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 66.66666666666666,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-6",
+          "group": "htype=h6",
+          "questions": 9,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 100.0,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "45742262b730f9282fecc056605b0b4327517635a7992236e49b6e79f2bb2ba7",
+      "R4_reference_r_sha256": "cfd3cd826d58e49628b7302e22ba3d627b03f423b834a409aa121fa3689cd860"
+    },
+    {
+      "tag": "MINLF-u84-d2",
+      "n": 84,
+      "draw": 2,
+      "S": 81.38888888888889,
+      "R": 77.89392278518042,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 77.89392278518042,
+          "reference": 77.33755895500705,
+          "delta": 0.556363830173354,
+          "se": 0.5590479671181732,
+          "ci95": [
+            -0.48827065791351515,
+            1.707736853644591
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 77.89392278518042,
+          "reference": 74.7170318900418,
+          "delta": 3.1768908951386274,
+          "se": 1.0371277540669601,
+          "ci95": [
+            1.249819993675967,
+            5.278706895806818
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 77.89392278518042,
+          "reference": 69.54738851038915,
+          "delta": 8.34653427479126,
+          "se": 1.4022895538530558,
+          "ci95": [
+            5.613901554041987,
+            11.045791804096398
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 77.89392278518042,
+          "reference": 76.26139968027505,
+          "delta": 1.6325231049053746,
+          "se": 0.7170679229365535,
+          "ci95": [
+            0.27216310741669353,
+            3.0445294163089147
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 77.89392278518042,
+          "reference": 72.38362578663691,
+          "delta": 5.510296998543511,
+          "se": 1.1309602183113987,
+          "ci95": [
+            3.2886601690184825,
+            7.70667865307898
+          ]
+        }
+      },
+      "budget_used": 1260,
+      "cap": 1260,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 24,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 62.5,
+          "round": 15,
+          "final_program": "p42ffe4ec7f0",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 12,
+          "anchor": "p0bf08089223",
+          "anchor_seed_name": "raptor",
+          "anchor_score_percent": 91.66666666666666,
+          "round": 15,
+          "final_program": "p0bf08089223",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 12,
+          "anchor": "p975cb35ec2a",
+          "anchor_seed_name": "recent_ctx",
+          "anchor_score_percent": 100.0,
+          "round": 15,
+          "final_program": "p975cb35ec2a",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 12,
+          "anchor": "p67a54816134",
+          "anchor_seed_name": "rag_bm25_turn",
+          "anchor_score_percent": 83.33333333333334,
+          "round": 15,
+          "final_program": "p67a54816134",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 12,
+          "anchor": "p105a235a7a6",
+          "anchor_seed_name": "hyde",
+          "anchor_score_percent": 68.05555555555554,
+          "round": 15,
+          "final_program": "p15cc9fdd56a",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 12,
+          "anchor": "p0bf08089223",
+          "anchor_seed_name": "raptor",
+          "anchor_score_percent": 83.33333333333334,
+          "round": 15,
+          "final_program": "p0bf08089223",
+          "changed_anchor": false,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "b6d5aae8297eec95cecbe0dfb71a5a1400a5f13d023a235d4a408388193beb94",
+      "R4_reference_r_sha256": "f5230e818c754b9f1462fe86c0fa1bd54ba1f729e1b1ef8528582239675f13db"
+    },
+    {
+      "tag": "MINLF-u84-d3",
+      "n": 84,
+      "draw": 3,
+      "S": 85.30753968253968,
+      "R": 77.14314576914877,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 77.14314576914877,
+          "reference": 76.72610894666886,
+          "delta": 0.41703682247991425,
+          "se": 1.0906432490645719,
+          "ci95": [
+            -1.788346979475423,
+            2.578173624690377
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 77.14314576914877,
+          "reference": 77.0466075687708,
+          "delta": 0.09653820037796179,
+          "se": 1.073633112895263,
+          "ci95": [
+            -1.9091286291801766,
+            2.18032579410217
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 77.14314576914877,
+          "reference": 75.77821190631973,
+          "delta": 1.3649338628290493,
+          "se": 1.1722921719623332,
+          "ci95": [
+            -0.9880600275015788,
+            3.629362776928144
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 77.14314576914877,
+          "reference": 76.18783864074925,
+          "delta": 0.9553071283995124,
+          "se": 0.8939646939634608,
+          "ci95": [
+            -0.7433330476502521,
+            2.70879560808257
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 77.14314576914877,
+          "reference": 72.38362578663691,
+          "delta": 4.759519982511847,
+          "se": 1.2274203154906238,
+          "ci95": [
+            2.217335290701437,
+            7.165210130706806
+          ]
+        }
+      },
+      "budget_used": 1260,
+      "cap": 1260,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 24,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 70.83333333333334,
+          "round": 15,
+          "final_program": "p48b39e26376",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 12,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 91.66666666666666,
+          "round": 15,
+          "final_program": "pebaf64df0be",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 12,
+          "anchor": "p975cb35ec2a",
+          "anchor_seed_name": "recent_ctx",
+          "anchor_score_percent": 100.0,
+          "round": 15,
+          "final_program": "p975cb35ec2a",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 12,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 83.33333333333334,
+          "round": 15,
+          "final_program": "pc8896d0980b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 12,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 63.81944444444444,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 12,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 83.33333333333334,
+          "round": 15,
+          "final_program": "pd6a11c580df",
+          "changed_anchor": false,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "fde12f46dcd6ee40a826cc5f94e9076c188bab09ab9c0617048a4e2275d33191",
+      "R4_reference_r_sha256": "7b4f4e41195f0e04a02199ceb09dbcaa77a7a026c65d919ef3b1d1a63d7add63"
+    },
+    {
+      "tag": "MINLF-u182-d1",
+      "n": 182,
+      "draw": 1,
+      "S": 82.89682539682542,
+      "R": 76.32838257220337,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 76.32838257220337,
+          "reference": 76.57680700385365,
+          "delta": -0.2484244316502684,
+          "se": 0.7627367538005367,
+          "ci95": [
+            -1.7569161052947524,
+            1.2091213344488916
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 76.32838257220337,
+          "reference": 76.86009243910723,
+          "delta": -0.5317098669038626,
+          "se": 0.8765643264764451,
+          "ci95": [
+            -2.219646215542122,
+            1.1537088834122655
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 76.32838257220337,
+          "reference": 76.69568384757305,
+          "delta": -0.36730127536966295,
+          "se": 0.9845659541659264,
+          "ci95": [
+            -2.2150111211840464,
+            1.6010747758426913
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 76.32838257220337,
+          "reference": 72.05109269819889,
+          "delta": 4.277289874004488,
+          "se": 1.112441618570149,
+          "ci95": [
+            1.9880600017840124,
+            6.280550762850688
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 76.32838257220337,
+          "reference": 72.38362578663691,
+          "delta": 3.9447567855664514,
+          "se": 1.0952872283200235,
+          "ci95": [
+            1.7992539969162227,
+            5.9547121170312165
+          ]
+        }
+      },
+      "budget_used": 2730,
+      "cap": 2730,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 52,
+          "anchor": "p65dc8006f8d",
+          "anchor_seed_name": "amem",
+          "anchor_score_percent": 67.3076923076923,
+          "round": 15,
+          "final_program": "p14500767f70",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 26,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 88.46153846153845,
+          "round": 15,
+          "final_program": "pc8896d0980b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 26,
+          "anchor": "p105a235a7a6",
+          "anchor_seed_name": "hyde",
+          "anchor_score_percent": 84.61538461538461,
+          "round": 15,
+          "final_program": "p105a235a7a6",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 26,
+          "anchor": "p105a235a7a6",
+          "anchor_seed_name": "hyde",
+          "anchor_score_percent": 92.3076923076923,
+          "round": 15,
+          "final_program": "pfb0d18bf808",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 26,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 53.67521367521368,
+          "round": 15,
+          "final_program": "p4712794f8ab",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 26,
+          "anchor": "p0008ac2791b",
+          "anchor_seed_name": "react_search",
+          "anchor_score_percent": 88.46153846153845,
+          "round": 15,
+          "final_program": "pfb58a8677a1",
+          "changed_anchor": true,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "5f0606d42335dec0b1d1d2b36d6ecb41da0fcd35672c37cb2144cfa96090feea",
+      "R4_reference_r_sha256": "ed75f82c698b6aee75e05232e1f1415be5a4a3fbb9279f698b8b0f6694156a8c"
+    },
+    {
+      "tag": "MINLF-u182-d2",
+      "n": 182,
+      "draw": 2,
+      "S": 80.92490842490845,
+      "R": 74.49660973566621,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 74.49660973566621,
+          "reference": 75.70194766194089,
+          "delta": -1.2053379262746897,
+          "se": 0.7612886184483273,
+          "ci95": [
+            -2.73021005359856,
+            0.2927979938268184
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 74.49660973566621,
+          "reference": 73.34094341696272,
+          "delta": 1.155666318703481,
+          "se": 0.9185890269123407,
+          "ci95": [
+            -0.7198656355878337,
+            2.9480779354480746
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 74.49660973566621,
+          "reference": 75.11829469461223,
+          "delta": -0.6216849589460361,
+          "se": 1.1250314636447407,
+          "ci95": [
+            -2.7940382294863553,
+            1.5874361987176109
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 74.49660973566621,
+          "reference": 73.03932821256714,
+          "delta": 1.4572815230990654,
+          "se": 0.9017620024618604,
+          "ci95": [
+            -0.3872325404660446,
+            3.144152919920448
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 74.49660973566621,
+          "reference": 72.38362578663691,
+          "delta": 2.112983949029279,
+          "se": 1.2516062438575168,
+          "ci95": [
+            -0.34558494999845213,
+            4.47850788239099
+          ]
+        }
+      },
+      "budget_used": 2730,
+      "cap": 2730,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 52,
+          "anchor": "p105a235a7a6",
+          "anchor_seed_name": "hyde",
+          "anchor_score_percent": 63.46153846153846,
+          "round": 15,
+          "final_program": "pa96d65a4bfa",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 26,
+          "anchor": "pbea4c8de9a5",
+          "anchor_seed_name": "readagent",
+          "anchor_score_percent": 96.15384615384616,
+          "round": 15,
+          "final_program": "pbea4c8de9a5",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 26,
+          "anchor": "pd6dbcd8b75d",
+          "anchor_seed_name": "memgpt",
+          "anchor_score_percent": 100.0,
+          "round": 15,
+          "final_program": "pd6dbcd8b75d",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 26,
+          "anchor": "pbea4c8de9a5",
+          "anchor_seed_name": "readagent",
+          "anchor_score_percent": 84.61538461538461,
+          "round": 15,
+          "final_program": "pbea4c8de9a5",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 26,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 68.2051282051282,
+          "round": 15,
+          "final_program": "p6f95a58b1e0",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 26,
+          "anchor": "pbaaf24ec742",
+          "anchor_seed_name": "hipporag",
+          "anchor_score_percent": 76.92307692307693,
+          "round": 15,
+          "final_program": "pce08d84b9d1",
+          "changed_anchor": true,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "91f2dc0eab1a5e1ddc2e8d63a523ca963cdf26f75305318415aa483e46068ccf",
+      "R4_reference_r_sha256": "e9ba9d4bedf742fad2e5a9a5f79ac2779041e6212539cc7c645f1818e7bad66d"
+    },
+    {
+      "tag": "MINLF-u182-d3",
+      "n": 182,
+      "draw": 3,
+      "S": 82.17948717948721,
+      "R": 75.87958936760931,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 75.87958936760931,
+          "reference": 76.16111654351833,
+          "delta": -0.2815271759090094,
+          "se": 0.5529523595606051,
+          "ci95": [
+            -1.341769193216025,
+            0.8331422117986457
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 75.87958936760931,
+          "reference": 76.51990463309097,
+          "delta": -0.6403152654816686,
+          "se": 0.7054869665639025,
+          "ci95": [
+            -1.995874698201881,
+            0.7776560851948564
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 75.87958936760931,
+          "reference": 75.89842576796795,
+          "delta": -0.01883640035863754,
+          "se": 1.1829956818509133,
+          "ci95": [
+            -2.40608644106196,
+            2.3656052490224084
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 75.87958936760931,
+          "reference": 75.83465379649296,
+          "delta": 0.0449355711163405,
+          "se": 0.43266313003510914,
+          "ci95": [
+            -0.8037515124798957,
+            0.9010551259701702
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 75.87958936760931,
+          "reference": 72.38362578663691,
+          "delta": 3.4959635809724032,
+          "se": 1.0456494147823818,
+          "ci95": [
+            1.5080356104199475,
+            5.606466418005505
+          ]
+        }
+      },
+      "budget_used": 2730,
+      "cap": 2730,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 52,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 76.92307692307693,
+          "round": 15,
+          "final_program": "p12e553c6b08",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 26,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 88.46153846153845,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 26,
+          "anchor": "p975cb35ec2a",
+          "anchor_seed_name": "recent_ctx",
+          "anchor_score_percent": 92.3076923076923,
+          "round": 15,
+          "final_program": "p975cb35ec2a",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 26,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 84.61538461538461,
+          "round": 15,
+          "final_program": "pc8896d0980b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 26,
+          "anchor": "pbea4c8de9a5",
+          "anchor_seed_name": "readagent",
+          "anchor_score_percent": 52.17948717948718,
+          "round": 15,
+          "final_program": "pbea4c8de9a5",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 26,
+          "anchor": "p0008ac2791b",
+          "anchor_seed_name": "react_search",
+          "anchor_score_percent": 92.3076923076923,
+          "round": 15,
+          "final_program": "p0008ac2791b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "8b1b2d2360823670a687c95533f52c63ad078b079cf8bb7e8c6a08c802a8f9a6",
+      "R4_reference_r_sha256": "58bcaedf975430db93011ca8e6949e624580598a8141197cf96b59c62d8b0b44"
+    },
+    {
+      "tag": "MINLF-u378-d1",
+      "n": 378,
+      "draw": 1,
+      "S": 78.29039640547579,
+      "R": 76.97322368800685,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 76.97322368800685,
+          "reference": 75.31352029987941,
+          "delta": 1.659703388127431,
+          "se": 0.594943791523325,
+          "ci95": [
+            0.5319164094346909,
+            2.843093956013276
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 76.97322368800685,
+          "reference": 75.58290134170579,
+          "delta": 1.39032234630106,
+          "se": 0.7295610682547004,
+          "ci95": [
+            -0.0699590454020698,
+            2.8091885570014345
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 76.97322368800685,
+          "reference": 74.84515918949835,
+          "delta": 2.1280644985085266,
+          "se": 1.1404622119688619,
+          "ci95": [
+            -0.08078773083130368,
+            4.376049474456736
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 76.97322368800685,
+          "reference": 71.46589603840718,
+          "delta": 5.507327649599679,
+          "se": 0.8546270087966902,
+          "ci95": [
+            3.8025128498518255,
+            7.065857359258506
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 76.97322368800685,
+          "reference": 72.38362578663691,
+          "delta": 4.589597901369941,
+          "se": 1.1613223549630356,
+          "ci95": [
+            2.335652063212933,
+            6.819180887573603
+          ]
+        }
+      },
+      "budget_used": 5670,
+      "cap": 5670,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 108,
+          "anchor": "p65dc8006f8d",
+          "anchor_seed_name": "amem",
+          "anchor_score_percent": 68.51851851851852,
+          "round": 15,
+          "final_program": "pa5614261b3e",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 54,
+          "anchor": "p0008ac2791b",
+          "anchor_seed_name": "react_search",
+          "anchor_score_percent": 90.74074074074075,
+          "round": 15,
+          "final_program": "pfb58a8677a1",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 54,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 81.48148148148148,
+          "round": 15,
+          "final_program": "p502e46ee3a1",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 54,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 55.4401822457378,
+          "round": 15,
+          "final_program": "pc8896d0980b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 54,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 81.48148148148148,
+          "round": 15,
+          "final_program": "pb3731b97c51",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 54,
+          "anchor": "p105a235a7a6",
+          "anchor_seed_name": "hyde",
+          "anchor_score_percent": 87.03703703703704,
+          "round": 15,
+          "final_program": "pc22f90751b6",
+          "changed_anchor": true,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "209b4af70446579ee0cb8fb619ab0c3891053bb5211203a3224b876a2005f5d4",
+      "R4_reference_r_sha256": "6196acb0beb9053e815fa1e57b73b5a67561876f5e6d7999dcfcec17f50bb409"
+    },
+    {
+      "tag": "MINLF-u378-d2",
+      "n": 378,
+      "draw": 2,
+      "S": 80.97730972730974,
+      "R": 77.56023462395228,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 77.56023462395228,
+          "reference": 76.63514667512987,
+          "delta": 0.9250879488224167,
+          "se": 0.8348006032537564,
+          "ci95": [
+            -0.6398662450130118,
+            2.623626176762164
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 77.56023462395228,
+          "reference": 76.30612441593728,
+          "delta": 1.2541102080150095,
+          "se": 0.5686805540149208,
+          "ci95": [
+            0.11879408533578771,
+            2.3670509504485198
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 77.56023462395228,
+          "reference": 77.30858008301213,
+          "delta": 0.2516545409401482,
+          "se": 0.8439006730884385,
+          "ci95": [
+            -1.3471029216135217,
+            1.9464363601392929
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 77.56023462395228,
+          "reference": 75.77965112336028,
+          "delta": 1.7805835005919886,
+          "se": 0.5929269087997712,
+          "ci95": [
+            0.6297515705899913,
+            2.951521131296768
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 77.56023462395228,
+          "reference": 72.38362578663691,
+          "delta": 5.176608837315362,
+          "se": 1.209870147200096,
+          "ci95": [
+            2.7922519047768475,
+            7.560355334565191
+          ]
+        }
+      },
+      "budget_used": 5670,
+      "cap": 5670,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 108,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 69.44444444444444,
+          "round": 15,
+          "final_program": "p79115beca86",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 54,
+          "anchor": "p5f04df2098c",
+          "anchor_seed_name": "lme_recipe",
+          "anchor_score_percent": 81.48148148148148,
+          "round": 15,
+          "final_program": "p5f04df2098c",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 54,
+          "anchor": "pbea4c8de9a5",
+          "anchor_seed_name": "readagent",
+          "anchor_score_percent": 85.18518518518519,
+          "round": 15,
+          "final_program": "pbea4c8de9a5",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 54,
+          "anchor": "p105a235a7a6",
+          "anchor_seed_name": "hyde",
+          "anchor_score_percent": 63.13746438746439,
+          "round": 15,
+          "final_program": "p105a235a7a6",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 54,
+          "anchor": "pbea4c8de9a5",
+          "anchor_seed_name": "readagent",
+          "anchor_score_percent": 87.03703703703704,
+          "round": 15,
+          "final_program": "p44ccbddd522",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 54,
+          "anchor": "pd6dbcd8b75d",
+          "anchor_seed_name": "memgpt",
+          "anchor_score_percent": 92.5925925925926,
+          "round": 15,
+          "final_program": "pd6dbcd8b75d",
+          "changed_anchor": false,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "cb0c15db66bc98c82900e7b938829e580b969ceef7f376d4e80b9de169c6d4ff",
+      "R4_reference_r_sha256": "45aee2e885f7cf2ae8dca1c705d191030aa0a9fd9f0f6e93644d60127ccc4224"
+    },
+    {
+      "tag": "MINLF-u378-d3",
+      "n": 378,
+      "draw": 3,
+      "S": 81.6778679873918,
+      "R": 78.075368241021,
+      "pairs": {
+        "MIN (R4)": {
+          "n": 1194,
+          "score": 78.075368241021,
+          "reference": 76.59267073198355,
+          "delta": 1.482697509037449,
+          "se": 0.5875940095252307,
+          "ci95": [
+            0.3455854540043024,
+            2.647985734065551
+          ]
+        },
+        "CSE": {
+          "n": 1194,
+          "score": 78.075368241021,
+          "reference": 76.60808441838029,
+          "delta": 1.4672838226407041,
+          "se": 0.5837557633869661,
+          "ci95": [
+            0.3347206151922311,
+            2.5976019146958467
+          ]
+        },
+        "D2": {
+          "n": 1194,
+          "score": 78.075368241021,
+          "reference": 78.02685538528527,
+          "delta": 0.04851285573571834,
+          "se": 0.9803344961811368,
+          "ci95": [
+            -1.951224650055313,
+            1.966489928794201
+          ]
+        },
+        "library": {
+          "n": 1194,
+          "score": 78.075368241021,
+          "reference": 75.83465379649296,
+          "delta": 2.24071444452801,
+          "se": 0.8186326553204245,
+          "ci95": [
+            0.6546083410091239,
+            3.8847056992949573
+          ]
+        },
+        "P0": {
+          "n": 1194,
+          "score": 78.075368241021,
+          "reference": 72.38362578663691,
+          "delta": 5.691742454384073,
+          "se": 1.1041715095717275,
+          "ci95": [
+            3.435049382623305,
+            7.764758080240271
+          ]
+        }
+      },
+      "budget_used": 5670,
+      "cap": 5670,
+      "anchors": [
+        {
+          "niche": "niche-0",
+          "group": "htype=h0",
+          "questions": 108,
+          "anchor": "pd6a11c580df",
+          "anchor_seed_name": "hop_enum",
+          "anchor_score_percent": 71.29629629629629,
+          "round": 15,
+          "final_program": "pe837385e884",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-1",
+          "group": "htype=h1",
+          "questions": 54,
+          "anchor": "p0008ac2791b",
+          "anchor_seed_name": "react_search",
+          "anchor_score_percent": 94.44444444444444,
+          "round": 15,
+          "final_program": "p0008ac2791b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-2",
+          "group": "htype=h2",
+          "questions": 54,
+          "anchor": "pc8896d0980b",
+          "anchor_seed_name": "rag_dense",
+          "anchor_score_percent": 83.33333333333334,
+          "round": 15,
+          "final_program": "pc8896d0980b",
+          "changed_anchor": false,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-3",
+          "group": "htype=h3",
+          "questions": 54,
+          "anchor": "pbea4c8de9a5",
+          "anchor_seed_name": "readagent",
+          "anchor_score_percent": 51.173934090600746,
+          "round": 15,
+          "final_program": "pb3731b97c51",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-4",
+          "group": "htype=h4",
+          "questions": 54,
+          "anchor": "p502e46ee3a1",
+          "anchor_seed_name": "rag_hybrid",
+          "anchor_score_percent": 75.92592592592592,
+          "round": 15,
+          "final_program": "pbf7103b2c6f",
+          "changed_anchor": true,
+          "label_free_verified": true
+        },
+        {
+          "niche": "niche-5",
+          "group": "htype=h5",
+          "questions": 54,
+          "anchor": "p975cb35ec2a",
+          "anchor_seed_name": "recent_ctx",
+          "anchor_score_percent": 96.29629629629629,
+          "round": 15,
+          "final_program": "p975cb35ec2a",
+          "changed_anchor": false,
+          "label_free_verified": true
+        }
+      ],
+      "receipt_sha256": "79a28cae77c6cb4ec7fba5cb0c565eaa05418e135aa11ec158b63f646f5697f0",
+      "R4_reference_r_sha256": "8f2a949bbb6972acde054a66709f92a0d806c372d8d5ae92bbe595049b9236f1"
+    }
+  ],
+  "new_systems_complete": 9,
+  "pooled": [
+    {
+      "n": 84,
+      "reference": "CSE",
+      "draws": 3,
+      "R_mean": 75.88332566831791,
+      "reference_mean": 74.86565648197994,
+      "delta": 1.0176691863379723,
+      "ci95": [
+        0.049125801227117634,
+        2.0037816125881545
+      ]
+    },
+    {
+      "n": 84,
+      "reference": "D2",
+      "draws": 3,
+      "R_mean": 75.88332566831791,
+      "reference_mean": 73.39596722301197,
+      "delta": 2.487358445305937,
+      "ci95": [
+        1.243929216537236,
+        3.7104832896763518
+      ]
+    },
+    {
+      "n": 84,
+      "reference": "MIN (R4)",
+      "draws": 3,
+      "R_mean": 75.88332566831791,
+      "reference_mean": 75.59205748093193,
+      "delta": 0.29126818738597554,
+      "ci95": [
+        -0.5133417282069471,
+        1.0918570210469465
+      ]
+    },
+    {
+      "n": 84,
+      "reference": "P0",
+      "draws": 3,
+      "R_mean": 75.88332566831791,
+      "reference_mean": 72.38362578663691,
+      "delta": 3.4996998816809928,
+      "ci95": [
+        1.762702489562435,
+        5.178930965516808
+      ]
+    },
+    {
+      "n": 84,
+      "reference": "library",
+      "draws": 3,
+      "R_mean": 75.88332566831791,
+      "reference_mean": 73.87253103682833,
+      "delta": 2.0107946314895693,
+      "ci95": [
+        1.1098574617593193,
+        2.944917542970367
+      ]
+    },
+    {
+      "n": 182,
+      "reference": "CSE",
+      "draws": 3,
+      "R_mean": 75.5681938918263,
+      "reference_mean": 75.5736468297203,
+      "delta": -0.005452937894016722,
+      "ci95": [
+        -0.9676092475224918,
+        0.9544947609429009
+      ]
+    },
+    {
+      "n": 182,
+      "reference": "D2",
+      "draws": 3,
+      "R_mean": 75.5681938918263,
+      "reference_mean": 75.90413477005107,
+      "delta": -0.33594087822477886,
+      "ci95": [
+        -1.6584762501427623,
+        1.077466713924814
+      ]
+    },
+    {
+      "n": 182,
+      "reference": "MIN (R4)",
+      "draws": 3,
+      "R_mean": 75.5681938918263,
+      "reference_mean": 76.14662373643762,
+      "delta": -0.5784298446113225,
+      "ci95": [
+        -1.4801358197707775,
+        0.3244874993062858
+      ]
+    },
+    {
+      "n": 182,
+      "reference": "P0",
+      "draws": 3,
+      "R_mean": 75.5681938918263,
+      "reference_mean": 72.38362578663691,
+      "delta": 3.1845681051893777,
+      "ci95": [
+        1.2874170922628438,
+        5.021068345310062
+      ]
+    },
+    {
+      "n": 182,
+      "reference": "library",
+      "draws": 3,
+      "R_mean": 75.5681938918263,
+      "reference_mean": 73.64169156908633,
+      "delta": 1.9265023227399647,
+      "ci95": [
+        0.8484157665935889,
+        2.895149185453641
+      ]
+    },
+    {
+      "n": 378,
+      "reference": "CSE",
+      "draws": 3,
+      "R_mean": 77.53627551766004,
+      "reference_mean": 76.16570339200779,
+      "delta": 1.3705721256522578,
+      "ci95": [
+        0.6708662597818641,
+        2.0780020037500124
+      ]
+    },
+    {
+      "n": 378,
+      "reference": "D2",
+      "draws": 3,
+      "R_mean": 77.53627551766004,
+      "reference_mean": 76.72686488593192,
+      "delta": 0.809410631728131,
+      "ci95": [
+        -0.3695190689077778,
+        1.9730012546515532
+      ]
+    },
+    {
+      "n": 378,
+      "reference": "MIN (R4)",
+      "draws": 3,
+      "R_mean": 77.53627551766004,
+      "reference_mean": 76.18044590233094,
+      "delta": 1.355829615329099,
+      "ci95": [
+        0.7118315784049106,
+        2.0618889788375614
+      ]
+    },
+    {
+      "n": 378,
+      "reference": "P0",
+      "draws": 3,
+      "R_mean": 77.53627551766004,
+      "reference_mean": 72.38362578663691,
+      "delta": 5.152649731023125,
+      "ci95": [
+        3.094128708029282,
+        7.039240806270035
+      ]
+    },
+    {
+      "n": 378,
+      "reference": "library",
+      "draws": 3,
+      "R_mean": 77.53627551766004,
+      "reference_mean": 74.3600669860868,
+      "delta": 3.176208531573226,
+      "ci95": [
+        2.2004832649410506,
+        4.100248625080994
+      ]
+    }
+  ]
+}

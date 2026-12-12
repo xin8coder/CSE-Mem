@@ -1,0 +1,82 @@
+{
+  "program": "pbea4c8de9a5",
+  "seed_name": "readagent",
+  "scope": "htype=h1",
+  "n": 26,
+  "mean_score_0_1": 0.9615384615384616,
+  "complexity": 3,
+  "library": [
+    "rag_hybrid",
+    "rag_bm25_turn",
+    "rag_dense",
+    "recent_ctx",
+    "mem0",
+    "amem",
+    "zep",
+    "hipporag",
+    "raptor",
+    "readagent",
+    "memgpt",
+    "lme_recipe",
+    "react_search",
+    "cove",
+    "hyde",
+    "hop_enum"
+  ],
+  "library_programs": [
+    "p502e46ee3a1",
+    "p67a54816134",
+    "pc8896d0980b",
+    "p975cb35ec2a",
+    "pb653c23f0d2",
+    "p65dc8006f8d",
+    "pe325ec0d3d3",
+    "pbaaf24ec742",
+    "p0bf08089223",
+    "pbea4c8de9a5",
+    "pd6dbcd8b75d",
+    "p5f04df2098c",
+    "p0008ac2791b",
+    "pb4fd201b762",
+    "p105a235a7a6",
+    "pd6a11c580df"
+  ],
+  "library_score_positions": 416,
+  "charged_budget": 0,
+  "qids_sha256": "4307921c8d3c0795a552002cfcbd11e02d27e632e2cc5567d582d608a3d026d2",
+  "rule": "original best_of(full niche, rounded mean 6 decimals, lower complexity)",
+  "label_free_search_verified": true,
+  "scores_line_anchor": "quality 0.962; by history type {\"htype=h1\": 0.962}; by question kind {\"factual\": 1.0, \"temporal\": 0.833, \"preference\": 0.0, \"synthesis\": 1.0, \"update\": 0.0}",
+  "config": {
+    "sources": [
+      {
+        "store": "session",
+        "unit": "chunk",
+        "window": 0,
+        "index": "rrf",
+        "share": 0.4,
+        "filter": "none",
+        "post": "none",
+        "expand": 0
+      },
+      {
+        "store": "raw",
+        "unit": "chunk",
+        "window": 0,
+        "index": "rrf",
+        "share": 0.6,
+        "filter": "none",
+        "post": "none",
+        "expand": 0
+      }
+    ],
+    "queries": [],
+    "time": "dated",
+    "order": "chronological",
+    "budget": 8192,
+    "loop": 1,
+    "policy": "standard",
+    "reason": "none",
+    "verify": 0
+  }
+}

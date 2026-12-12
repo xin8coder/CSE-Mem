@@ -1,0 +1,41 @@
+{
+ "selected": "p4712794f8ab",
+ "rule": "argmax over rounds of the score on all of S (in-sample, as in EvolveMem)",
+ "describe": "raw/turn/bm25@0.7 | user/rrf@0.3 (8192, none, chronological) verify",
+ "program": {
+  "sources": [
+   {
+    "store": "raw",
+    "unit": "turn",
+    "window": 0,
+    "index": "bm25",
+    "share": 0.7,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   },
+   {
+    "store": "user",
+    "unit": "chunk",
+    "window": 0,
+    "index": "rrf",
+    "share": 0.3,
+    "filter": "none",
+    "post": "none",
+    "expand": 0
+   }
+  ],
+  "queries": [],
+  "time": "none",
+  "order": "chronological",
+  "budget": 8192,
+  "loop": 0,
+  "policy": "standard",
+  "reason": "none",
+  "verify": 1
+ },
+ "q_all": 0.6105,
+ "q_train": 0.6632,
+ "q_val": 0.5577,
+ "evaluated": 31
+}

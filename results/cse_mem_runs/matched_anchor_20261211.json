@@ -1,0 +1,9029 @@
+{
+  "schema_version": "2026-12-11.1",
+  "units": {
+    "accuracy": "percent",
+    "difference": "percentage points",
+    "paired_array": [
+      "diff",
+      "ci95_lo",
+      "ci95_hi",
+      "sig"
+    ]
+  },
+  "anchor_router": {
+    "84": {
+      "1": {
+        "S": 84.1931216931217,
+        "R": 72.8515379696209,
+        "S_P0": 74.86772486772486,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          -0.23862951899636856,
+          -1.4273680461746445,
+          0.942949364610689,
+          false
+        ],
+        "ours_minus_archived_lib": [
+          3.4445536611638206,
+          2.000885702639224,
+          5.028245964390698,
+          true
+        ],
+        "n_niches": 7,
+        "n_niches_anchor_differs_from_archived": 1,
+        "differing_niche_ids": {
+          "htype=h0": {
+            "actual_anchor": "pd6a11c580df",
+            "archived_library": "p5f04df2098c"
+          }
+        },
+        "n_R_questions_routed_to_different_start": 334
+      },
+      "2": {
+        "S": 78.76984126984127,
+        "R": 76.26139968027505,
+        "S_P0": 69.32539682539682,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          1.6325231049053746,
+          0.27216310741669353,
+          3.0445294163089147,
+          true
+        ],
+        "ours_minus_archived_lib": [
+          1.6325231049053746,
+          0.27216310741669353,
+          3.0445294163089147,
+          true
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 0,
+        "differing_niche_ids": {},
+        "n_R_questions_routed_to_different_start": 0
+      },
+      "3": {
+        "S": 80.54563492063492,
+        "R": 76.49931060827217,
+        "S_P0": 72.21230158730158,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          0.6438351608765893,
+          -1.0148039927881913,
+          2.274339802374588,
+          false
+        ],
+        "ours_minus_archived_lib": [
+          0.9553071283995124,
+          -0.7433330476502521,
+          2.70879560808257,
+          false
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 1,
+        "differing_niche_ids": {
+          "htype=h5": {
+            "actual_anchor": "pd6a11c580df",
+            "archived_library": "p0008ac2791b"
+          }
+        },
+        "n_R_questions_routed_to_different_start": 100
+      }
+    },
+    "182": {
+      "1": {
+        "S": 77.44810744810749,
+        "R": 71.22312663191745,
+        "S_P0": 72.59462759462761,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          5.105255940285921,
+          3.2628941556050903,
+          6.792896478191254,
+          true
+        ],
+        "ours_minus_archived_lib": [
+          4.277289874004488,
+          1.9880600017840124,
+          6.280550762850688,
+          true
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 2,
+        "differing_niche_ids": {
+          "htype=h2": {
+            "actual_anchor": "p105a235a7a6",
+            "archived_library": "pbea4c8de9a5"
+          },
+          "htype=h5": {
+            "actual_anchor": "p0008ac2791b",
+            "archived_library": "p5f04df2098c"
+          }
+        },
+        "n_R_questions_routed_to_different_start": 292
+      },
+      "2": {
+        "S": 78.974358974359,
+        "R": 73.03932821256714,
+        "S_P0": 73.72710622710626,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          1.4572815230990654,
+          -0.3872325404660446,
+          3.144152919920448,
+          false
+        ],
+        "ours_minus_archived_lib": [
+          1.4572815230990654,
+          -0.3872325404660446,
+          3.144152919920448,
+          false
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 0,
+        "differing_niche_ids": {},
+        "n_R_questions_routed_to_different_start": 0
+      },
+      "3": {
+        "S": 80.53113553113556,
+        "R": 75.83465379649296,
+        "S_P0": 72.63278388278393,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          0.0449355711163405,
+          -0.8037515124798957,
+          0.9010551259701702,
+          false
+        ],
+        "ours_minus_archived_lib": [
+          0.0449355711163405,
+          -0.8037515124798957,
+          0.9010551259701702,
+          false
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 0,
+        "differing_niche_ids": {},
+        "n_R_questions_routed_to_different_start": 0
+      }
+    },
+    "378": {
+      "1": {
+        "S": 76.17399428907368,
+        "R": 70.92805556457343,
+        "S_P0": 73.22866801041405,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          6.04516812343343,
+          4.31924561348356,
+          7.5975909005645414,
+          true
+        ],
+        "ours_minus_archived_lib": [
+          5.507327649599679,
+          3.8025128498518255,
+          7.065857359258506,
+          true
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 1,
+        "differing_niche_ids": {
+          "htype=h5": {
+            "actual_anchor": "p105a235a7a6",
+            "archived_library": "pd6dbcd8b75d"
+          }
+        },
+        "n_R_questions_routed_to_different_start": 320
+      },
+      "2": {
+        "S": 78.3318070818071,
+        "R": 75.77965112336028,
+        "S_P0": 72.35956063337017,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          1.7805835005919886,
+          0.6297515705899913,
+          2.951521131296768,
+          true
+        ],
+        "ours_minus_archived_lib": [
+          1.7805835005919886,
+          0.6297515705899913,
+          2.951521131296768,
+          true
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 0,
+        "differing_niche_ids": {},
+        "n_R_questions_routed_to_different_start": 0
+      },
+      "3": {
+        "S": 77.68093238331336,
+        "R": 75.83465379649296,
+        "S_P0": 71.57790622076338,
+        "R_P0": 72.38362578663691,
+        "ours_minus_anchor": [
+          2.24071444452801,
+          0.6546083410091239,
+          3.8847056992949573,
+          true
+        ],
+        "ours_minus_archived_lib": [
+          2.24071444452801,
+          0.6546083410091239,
+          3.8847056992949573,
+          true
+        ],
+        "n_niches": 6,
+        "n_niches_anchor_differs_from_archived": 0,
+        "differing_niche_ids": {},
+        "n_R_questions_routed_to_different_start": 0
+      }
+    }
+  },
+  "anchor_router_pooled": {
+    "84": {
+      "R": 75.2040827527227,
+      "gain_over_hybrid_RAG": 2.820456966085794,
+      "gain_over_hybrid_RAG_paired": [
+        2.820456966085794,
+        1.1491237677872532,
+        4.535031182629807,
+        true
+      ],
+      "ours_minus_anchor": [
+        0.6792429155951986,
+        -0.4121999337976529,
+        1.7543390293042371,
+        false
+      ],
+      "wins": 2,
+      "n_runs": 3
+    },
+    "182": {
+      "R": 73.36570288032586,
+      "gain_over_hybrid_RAG": 0.9820770936889361,
+      "gain_over_hybrid_RAG_paired": [
+        0.9820770936889361,
+        -0.8434031455531831,
+        2.872665063605436,
+        false
+      ],
+      "ours_minus_anchor": [
+        2.202491011500442,
+        1.223972874898063,
+        3.0790017660909923,
+        true
+      ],
+      "wins": 3,
+      "n_runs": 3
+    },
+    "378": {
+      "R": 74.18078682814222,
+      "gain_over_hybrid_RAG": 1.797161041505315,
+      "gain_over_hybrid_RAG_paired": [
+        1.797161041505315,
+        -0.1697600062538342,
+        3.792646510694201,
+        false
+      ],
+      "ours_minus_anchor": [
+        3.3554886895178093,
+        2.338075886738074,
+        4.278690027783739,
+        true
+      ],
+      "wins": 3,
+      "n_runs": 3
+    },
+    "all9": {
+      "R": 74.25019082039692,
+      "gain_over_hybrid_RAG": 1.8665650337600153,
+      "gain_over_hybrid_RAG_paired": [
+        1.8665650337600153,
+        0.14996648062213602,
+        3.6536716470037156,
+        true
+      ],
+      "ours_minus_anchor": [
+        2.0790742055378164,
+        1.2821714049696886,
+        2.8426038698036167,
+        true
+      ],
+      "wins": 8,
+      "n_runs": 9
+    }
+  },
+  "per_bench_9": {
+    "2Wiki": {
+      "anchor_router": 75.84333333333333,
+      "ours": 82.4877777777778,
+      "ours_minus_anchor": 6.6444444444444475,
+      "positive": 7,
+      "tied": 0,
+      "negative": 2,
+      "wtl": [
+        7,
+        0,
+        2
+      ],
+      "run_differences": [
+        -0.39000000000000057,
+        1.9200000000000017,
+        0.5600000000000023,
+        20.49000000000001,
+        9.730000000000004,
+        -0.39000000000000057,
+        22.27000000000001,
+        2.8100000000000023,
+        2.799999999999997
+      ]
+    },
+    "BEAM": {
+      "anchor_router": 52.52444444444444,
+      "ours": 52.95444444444444,
+      "ours_minus_anchor": 0.4300000000000005,
+      "positive": 2,
+      "tied": 4,
+      "negative": 3,
+      "wtl": [
+        2,
+        4,
+        3
+      ],
+      "run_differences": [
+        -1.9799999999999969,
+        6.109999999999999,
+        0.0,
+        -3.4399999999999977,
+        -0.11999999999999744,
+        0.0,
+        0.0,
+        0.0,
+        3.299999999999997
+      ]
+    },
+    "HaluMem": {
+      "anchor_router": 88.41555555555556,
+      "ours": 88.56555555555556,
+      "ours_minus_anchor": 0.15000000000000094,
+      "positive": 1,
+      "tied": 7,
+      "negative": 1,
+      "wtl": [
+        1,
+        7,
+        1
+      ],
+      "run_differences": [
+        0.0,
+        0.0,
+        0.0,
+        -0.8599999999999994,
+        0.0,
+        0.0,
+        2.210000000000008,
+        0.0,
+        0.0
+      ]
+    },
+    "LoCoMo": {
+      "anchor_router": 74.34111111111112,
+      "ours": 75.05444444444444,
+      "ours_minus_anchor": 0.7133333333333319,
+      "positive": 3,
+      "tied": 5,
+      "negative": 1,
+      "wtl": [
+        3,
+        5,
+        1
+      ],
+      "run_differences": [
+        0.0,
+        0.0,
+        -1.4099999999999966,
+        0.0,
+        0.0,
+        0.0,
+        2.0999999999999943,
+        3.25,
+        2.4799999999999898
+      ]
+    },
+    "LongMemEval": {
+      "anchor_router": 81.72999999999999,
+      "ours": 81.73444444444445,
+      "ours_minus_anchor": 0.004444444444443561,
+      "positive": 2,
+      "tied": 6,
+      "negative": 1,
+      "wtl": [
+        2,
+        6,
+        1
+      ],
+      "run_differences": [
+        0.0,
+        0.0,
+        0.0,
+        1.3799999999999955,
+        -2.719999999999999,
+        0.0,
+        1.3799999999999955,
+        0.0,
+        0.0
+      ]
+    },
+    "MuSiQue": {
+      "anchor_router": 59.73888888888889,
+      "ours": 66.35666666666667,
+      "ours_minus_anchor": 6.617777777777776,
+      "positive": 9,
+      "tied": 0,
+      "negative": 0,
+      "wtl": [
+        9,
+        0,
+        0
+      ],
+      "run_differences": [
+        0.7099999999999937,
+        3.4100000000000037,
+        5.359999999999992,
+        18.18,
+        3.3200000000000003,
+        0.7099999999999937,
+        14.350000000000001,
+        6.410000000000004,
+        7.109999999999992
+      ]
+    },
+    "PersonaMem": {
+      "anchor_router": 87.14777777777778,
+      "ours": 87.14777777777778,
+      "ours_minus_anchor": 0.0,
+      "positive": 0,
+      "tied": 9,
+      "negative": 0,
+      "wtl": [
+        0,
+        9,
+        0
+      ],
+      "run_differences": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "doc_mean": {
+      "anchor_router": 67.7911111111111,
+      "ours": 74.42222222222223,
+      "ours_minus_anchor": 6.631111111111115,
+      "positive": 9,
+      "tied": 0,
+      "negative": 0,
+      "wtl": [
+        9,
+        0,
+        0
+      ],
+      "run_differences": [
+        0.1599999999999966,
+        2.6650000000000063,
+        2.960000000000008,
+        19.335000000000008,
+        6.525000000000006,
+        0.1599999999999966,
+        18.310000000000002,
+        4.610000000000014,
+        4.954999999999998
+      ]
+    },
+    "conv_mean": {
+      "anchor_router": 76.83177777777777,
+      "ours": 77.09133333333334,
+      "ours_minus_anchor": 0.259555555555557,
+      "positive": 4,
+      "tied": 1,
+      "negative": 4,
+      "wtl": [
+        4,
+        1,
+        4
+      ],
+      "run_differences": [
+        -0.3960000000000008,
+        1.2220000000000084,
+        -0.2819999999999965,
+        -0.5840000000000032,
+        -0.5679999999999978,
+        0.0,
+        1.1380000000000052,
+        0.6499999999999915,
+        1.156000000000006
+      ]
+    },
+    "all": {
+      "anchor_router": 74.24873015873017,
+      "ours": 76.32873015873015,
+      "ours_minus_anchor": 2.0799999999999903,
+      "positive": 7,
+      "tied": 1,
+      "negative": 1,
+      "wtl": [
+        7,
+        1,
+        1
+      ],
+      "run_differences": [
+        -0.23714285714287087,
+        1.63428571428571,
+        0.644285714285715,
+        5.107142857142847,
+        1.4585714285714317,
+        0.0457142857142685,
+        6.0442857142857065,
+        1.781428571428549,
+        2.241428571428557
+      ]
+    }
+  },
+  "niches_378d1": {
+    "h0": {
+      "n_S": 108,
+      "n_R": 334,
+      "R_P0": 64.67065868263472,
+      "R_anchor": 59.58083832335329,
+      "R_ours": 79.34131736526946,
+      "anchor_id": "p65dc8006f8d",
+      "anchor_name": "amem",
+      "elite_id": "pa5614261b3e",
+      "S_P0": 65.74074074074075,
+      "S_anchor": 68.51851851851852,
+      "S_ours": 73.14814814814815,
+      "S_gain_anchor_vs_P0": 2.7777777777777777,
+      "S_gain_ours_vs_P0": 7.407407407407407,
+      "S_gain_ours_vs_anchor": 4.62962962962963,
+      "S_gains_exact_pp": {
+        "anchor_vs_P0": "25/9",
+        "ours_vs_P0": "200/27",
+        "ours_vs_anchor": "125/27"
+      },
+      "tie_44_of_54": false
+    },
+    "h1": {
+      "n_S": 54,
+      "n_R": 100,
+      "R_P0": 80.0,
+      "R_anchor": 83.0,
+      "R_ours": 84.0,
+      "anchor_id": "p0008ac2791b",
+      "anchor_name": "react_search",
+      "elite_id": "pfb58a8677a1",
+      "S_P0": 83.33333333333333,
+      "S_anchor": 90.74074074074075,
+      "S_ours": 92.5925925925926,
+      "S_gain_anchor_vs_P0": 7.407407407407407,
+      "S_gain_ours_vs_P0": 9.25925925925926,
+      "S_gain_ours_vs_anchor": 1.8518518518518519,
+      "S_gains_exact_pp": {
+        "anchor_vs_P0": "200/27",
+        "ours_vs_P0": "250/27",
+        "ours_vs_anchor": "50/27"
+      },
+      "tie_44_of_54": false
+    },
+    "h2": {
+      "n_S": 54,
+      "n_R": 128,
+      "R_P0": 87.5,
+      "R_anchor": 87.5,
+      "R_ours": 87.5,
+      "anchor_id": "p502e46ee3a1",
+      "anchor_name": "rag_hybrid",
+      "elite_id": "p502e46ee3a1",
+      "S_P0": 81.48148148148148,
+      "S_anchor": 81.48148148148148,
+      "S_ours": 81.48148148148148,
+      "S_gain_anchor_vs_P0": 0.0,
+      "S_gain_ours_vs_P0": 0.0,
+      "S_gain_ours_vs_anchor": 0.0,
+      "S_gains_exact_pp": {
+        "anchor_vs_P0": "0",
+        "ours_vs_P0": "0",
+        "ours_vs_anchor": "0"
+      },
+      "tie_44_of_54": false
+    },
+    "h3": {
+      "n_S": 54,
+      "n_R": 120,
+      "R_P0": 54.985119047619044,
+      "R_anchor": 51.552744708994716,
+      "R_ours": 51.552744708994716,
+      "anchor_id": "pc8896d0980b",
+      "anchor_name": "rag_dense",
+      "elite_id": "pc8896d0980b",
+      "S_P0": 51.48956496178718,
+      "S_anchor": 55.4401822457378,
+      "S_ours": 55.4401822457378,
+      "S_gain_anchor_vs_P0": 3.950617283950617,
+      "S_gain_ours_vs_P0": 3.950617283950617,
+      "S_gain_ours_vs_anchor": 0.0,
+      "S_gains_exact_pp": {
+        "anchor_vs_P0": "106666666666666663/27000000000000000",
+        "ours_vs_P0": "106666666666666663/27000000000000000",
+        "ours_vs_anchor": "0"
+      },
+      "tie_44_of_54": false
+    },
+    "h4": {
+      "n_S": 54,
+      "n_R": 192,
+      "R_P0": 76.04166666666666,
+      "R_anchor": 76.04166666666666,
+      "R_ours": 78.125,
+      "anchor_id": "p502e46ee3a1",
+      "anchor_name": "rag_hybrid",
+      "elite_id": "pb3731b97c51",
+      "S_P0": 81.48148148148148,
+      "S_anchor": 81.48148148148148,
+      "S_ours": 81.48148148148148,
+      "S_gain_anchor_vs_P0": 0.0,
+      "S_gain_ours_vs_P0": 0.0,
+      "S_gain_ours_vs_anchor": 0.0,
+      "S_gains_exact_pp": {
+        "anchor_vs_P0": "0",
+        "ours_vs_P0": "0",
+        "ours_vs_anchor": "0"
+      },
+      "tie_44_of_54": true
+    },
+    "h5": {
+      "n_S": 54,
+      "n_R": 320,
+      "R_P0": 86.25,
+      "R_anchor": 85.0,
+      "R_ours": 87.1875,
+      "anchor_id": "p105a235a7a6",
+      "anchor_name": "hyde",
+      "elite_id": "pc22f90751b6",
+      "S_P0": 83.33333333333333,
+      "S_anchor": 87.03703703703704,
+      "S_ours": 90.74074074074075,
+      "S_gain_anchor_vs_P0": 3.7037037037037037,
+      "S_gain_ours_vs_P0": 7.407407407407407,
+      "S_gain_ours_vs_anchor": 3.7037037037037037,
+      "S_gains_exact_pp": {
+        "anchor_vs_P0": "100/27",
+        "ours_vs_P0": "200/27",
+        "ours_vs_anchor": "100/27"
+      },
+      "tie_44_of_54": false
+    }
+  },
+  "optimism": {
+    "runs": {
+      "84": {
+        "1": {
+          "ours": {
+            "S": 87.89682539682539,
+            "R": 72.61290845062454,
+            "abs": 15.283916946200847,
+            "gain": 12.7998178651129
+          },
+          "E_UMSS": {
+            "S": 74.98346560846561,
+            "R": 71.39958598725156,
+            "abs": 3.5838796212140522,
+            "gain": 1.0997805401261047
+          },
+          "anchor_router": {
+            "S": 84.1931216931217,
+            "R": 72.8515379696209,
+            "abs": 11.34158372350079,
+            "gain": 8.857484642412842
+          },
+          "D2": {
+            "S": 84.39153439153438,
+            "R": 74.86230125232704,
+            "abs": 9.529233139207335,
+            "gain": 7.0451340581193875
+          },
+          "FullCSE": {
+            "S": 85.9623015873016,
+            "R": 72.83332998712721,
+            "abs": 13.128971600174381,
+            "gain": 10.644872519086434
+          }
+        },
+        "2": {
+          "ours": {
+            "S": 81.38888888888889,
+            "R": 77.89392278518042,
+            "abs": 3.494966103708464,
+            "gain": 6.553195064948554
+          },
+          "E_UMSS": {
+            "S": 73.11507936507935,
+            "R": 70.99771983323508,
+            "abs": 2.117359531844272,
+            "gain": 5.175588493084362
+          },
+          "anchor_router": {
+            "S": 78.76984126984127,
+            "R": 76.26139968027505,
+            "abs": 2.5084415895662175,
+            "gain": 5.5666705508063075
+          },
+          "D2": {
+            "S": 80.8531746031746,
+            "R": 69.54738851038915,
+            "abs": 11.30578609278544,
+            "gain": 14.36401505402553
+          },
+          "FullCSE": {
+            "S": 85.21825396825398,
+            "R": 74.7170318900418,
+            "abs": 10.50122207821218,
+            "gain": 13.55945103945227
+          }
+        },
+        "3": {
+          "ours": {
+            "S": 85.30753968253968,
+            "R": 77.14314576914877,
+            "abs": 8.16439391339091,
+            "gain": 8.33571811272624
+          },
+          "E_UMSS": {
+            "S": 74.10714285714286,
+            "R": 74.68018408801787,
+            "abs": -0.5730412308750061,
+            "gain": -0.4017170315396754
+          },
+          "anchor_router": {
+            "S": 80.54563492063492,
+            "R": 76.49931060827217,
+            "abs": 4.046324312362756,
+            "gain": 4.217648511698087
+          },
+          "D2": {
+            "S": 81.73611111111111,
+            "R": 75.77821190631973,
+            "abs": 5.957899204791389,
+            "gain": 6.129223404126719
+          },
+          "FullCSE": {
+            "S": 84.82142857142857,
+            "R": 77.0466075687708,
+            "abs": 7.774821002657774,
+            "gain": 7.9461452019931045
+          }
+        }
+      },
+      "182": {
+        "1": {
+          "ours": {
+            "S": 82.89682539682542,
+            "R": 76.32838257220337,
+            "abs": 6.568442824622053,
+            "gain": 6.3574410166313555
+          },
+          "E_UMSS": {
+            "S": 75.06868131868136,
+            "R": 72.74297906044798,
+            "abs": 2.3257022582333775,
+            "gain": 2.1147004502426796
+          },
+          "anchor_router": {
+            "S": 77.44810744810749,
+            "R": 71.22312663191745,
+            "abs": 6.22498081619004,
+            "gain": 6.0139790081993425
+          },
+          "D2": {
+            "S": 80.28693528693532,
+            "R": 76.69568384757305,
+            "abs": 3.591251439362267,
+            "gain": 3.3802496313715693
+          },
+          "FullCSE": {
+            "S": 81.81929181929185,
+            "R": 76.86009243910723,
+            "abs": 4.959199380184614,
+            "gain": 4.7481975721939165
+          }
+        },
+        "2": {
+          "ours": {
+            "S": 80.92490842490845,
+            "R": 74.49660973566621,
+            "abs": 6.42829868924224,
+            "gain": 5.084818248772891
+          },
+          "E_UMSS": {
+            "S": 74.56043956043959,
+            "R": 70.19490060669537,
+            "abs": 4.36553895374422,
+            "gain": 3.022058513274871
+          },
+          "anchor_router": {
+            "S": 78.974358974359,
+            "R": 73.03932821256714,
+            "abs": 5.9350307617918645,
+            "gain": 4.591550321322515
+          },
+          "D2": {
+            "S": 80.69597069597073,
+            "R": 75.11829469461223,
+            "abs": 5.577676001358498,
+            "gain": 4.234195560889148
+          },
+          "FullCSE": {
+            "S": 81.92307692307695,
+            "R": 73.34094341696272,
+            "abs": 8.582133506114232,
+            "gain": 7.238653065644883
+          }
+        },
+        "3": {
+          "ours": {
+            "S": 82.17948717948721,
+            "R": 75.87958936760931,
+            "abs": 6.299897811877898,
+            "gain": 6.050739715730884
+          },
+          "E_UMSS": {
+            "S": 74.51465201465204,
+            "R": 73.28352766031546,
+            "abs": 1.2311243543365862,
+            "gain": 0.9819662581895727
+          },
+          "anchor_router": {
+            "S": 80.53113553113556,
+            "R": 75.83465379649296,
+            "abs": 4.696481734642603,
+            "gain": 4.44732363849559
+          },
+          "D2": {
+            "S": 80.09615384615388,
+            "R": 75.89842576796795,
+            "abs": 4.197728078185932,
+            "gain": 3.9485699820389186
+          },
+          "FullCSE": {
+            "S": 82.65109890109893,
+            "R": 76.51990463309097,
+            "abs": 6.13119426800796,
+            "gain": 5.882036171860946
+          }
+        }
+      },
+      "378": {
+        "1": {
+          "ours": {
+            "S": 78.29039640547579,
+            "R": 76.97322368800685,
+            "abs": 1.3171727174689352,
+            "gain": 0.47213049369179316
+          },
+          "E_UMSS": {
+            "S": 73.54360880154533,
+            "R": 70.77816492547906,
+            "abs": 2.7654438760662714,
+            "gain": 1.9204016522891294
+          },
+          "anchor_router": {
+            "S": 76.17399428907368,
+            "R": 70.92805556457343,
+            "abs": 5.245938724500249,
+            "gain": 4.400896500723107
+          },
+          "D2": {
+            "S": 77.99057277231881,
+            "R": 74.84515918949835,
+            "abs": 3.145413582820467,
+            "gain": 2.300371359043325
+          },
+          "FullCSE": {
+            "S": 78.29039640547579,
+            "R": 75.58290134170579,
+            "abs": 2.707495063769997,
+            "gain": 1.862452839992855
+          }
+        },
+        "2": {
+          "ours": {
+            "S": 80.97730972730974,
+            "R": 77.56023462395228,
+            "abs": 3.417075103357462,
+            "gain": 3.441140256624209
+          },
+          "E_UMSS": {
+            "S": 72.38226059654633,
+            "R": 71.6786260944,
+            "abs": 0.703634502146329,
+            "gain": 0.7276996554130761
+          },
+          "anchor_router": {
+            "S": 78.3318070818071,
+            "R": 75.77965112336028,
+            "abs": 2.552155958446818,
+            "gain": 2.576221111713565
+          },
+          "D2": {
+            "S": 80.44820919820923,
+            "R": 77.30858008301213,
+            "abs": 3.1396291151970956,
+            "gain": 3.1636942684638427
+          },
+          "FullCSE": {
+            "S": 80.97730972730974,
+            "R": 76.30612441593728,
+            "abs": 4.671185311372469,
+            "gain": 4.695250464639216
+          }
+        },
+        "3": {
+          "ours": {
+            "S": 81.6778679873918,
+            "R": 78.075368241021,
+            "abs": 3.6024997463708104,
+            "gain": 4.408219312244341
+          },
+          "E_UMSS": {
+            "S": 72.53072985215844,
+            "R": 72.14144642545061,
+            "abs": 0.3892834267078342,
+            "gain": 1.1950029925813652
+          },
+          "anchor_router": {
+            "S": 77.68093238331336,
+            "R": 75.83465379649296,
+            "abs": 1.8462785868204037,
+            "gain": 2.6519981526939347
+          },
+          "D2": {
+            "S": 80.31396954016003,
+            "R": 78.02685538528527,
+            "abs": 2.2871141548747573,
+            "gain": 3.0928337207482883
+          },
+          "FullCSE": {
+            "S": 82.76546865832582,
+            "R": 76.60808441838029,
+            "abs": 6.157384239945529,
+            "gain": 6.96310380581906
+          }
+        }
+      }
+    },
+    "per_size": {
+      "84": {
+        "ours": {
+          "S": 84.86441798941799,
+          "R": 75.88332566831791,
+          "abs": 8.981092321100073,
+          "gain": 9.229577014262565
+        },
+        "E_UMSS": {
+          "S": 74.06856261022928,
+          "R": 72.35916330283483,
+          "abs": 1.7093993073944393,
+          "gain": 1.9578840005569305
+        },
+        "anchor_router": {
+          "S": 81.16953262786596,
+          "R": 75.2040827527227,
+          "abs": 5.965449875143254,
+          "gain": 6.213934568305746
+        },
+        "D2": {
+          "S": 82.32694003527337,
+          "R": 73.39596722301197,
+          "abs": 8.930972812261388,
+          "gain": 9.179457505423878
+        },
+        "FullCSE": {
+          "S": 85.33399470899472,
+          "R": 74.86565648197994,
+          "abs": 10.468338227014778,
+          "gain": 10.71682292017727
+        }
+      },
+      "182": {
+        "ours": {
+          "S": 82.00040700040704,
+          "R": 75.5681938918263,
+          "abs": 6.43221310858073,
+          "gain": 5.830999660378377
+        },
+        "E_UMSS": {
+          "S": 74.714590964591,
+          "R": 72.07380244248627,
+          "abs": 2.640788522104728,
+          "gain": 2.0395750739023746
+        },
+        "anchor_router": {
+          "S": 78.98453398453402,
+          "R": 73.36570288032586,
+          "abs": 5.618831104208169,
+          "gain": 5.017617656005815
+        },
+        "D2": {
+          "S": 80.35968660968665,
+          "R": 75.90413477005107,
+          "abs": 4.455551839635565,
+          "gain": 3.854338391433212
+        },
+        "FullCSE": {
+          "S": 82.1311558811559,
+          "R": 75.5736468297203,
+          "abs": 6.557509051435602,
+          "gain": 5.956295603233248
+        }
+      },
+      "378": {
+        "ours": {
+          "S": 80.31519137339245,
+          "R": 77.53627551766004,
+          "abs": 2.7789158557324023,
+          "gain": 2.7738300208534477
+        },
+        "E_UMSS": {
+          "S": 72.81886641675004,
+          "R": 71.53274581510989,
+          "abs": 1.286120601640145,
+          "gain": 1.2810347667611903
+        },
+        "anchor_router": {
+          "S": 77.39557791806472,
+          "R": 74.18078682814222,
+          "abs": 3.2147910899224903,
+          "gain": 3.2097052550435357
+        },
+        "D2": {
+          "S": 79.5842505035627,
+          "R": 76.72686488593192,
+          "abs": 2.8573856176307735,
+          "gain": 2.852299782751819
+        },
+        "FullCSE": {
+          "S": 80.67772493037045,
+          "R": 76.16570339200779,
+          "abs": 4.5120215383626645,
+          "gain": 4.50693570348371
+        }
+      }
+    },
+    "all9": {
+      "ours": {
+        "S": 82.39333878773915,
+        "R": 76.32926502593475,
+        "abs": 6.064073761804402,
+        "gain": 5.9448022318314635
+      },
+      "E_UMSS": {
+        "S": 73.8673399971901,
+        "R": 71.98857052014367,
+        "abs": 1.8787694770464374,
+        "gain": 1.7594979470734984
+      },
+      "anchor_router": {
+        "S": 79.18321484348823,
+        "R": 74.25019082039692,
+        "abs": 4.9330240230913045,
+        "gain": 4.813752493118366
+      },
+      "D2": {
+        "S": 80.75695904950756,
+        "R": 75.34232229299832,
+        "abs": 5.414636756509243,
+        "gain": 5.295365226536303
+      },
+      "FullCSE": {
+        "S": 82.71429184017369,
+        "R": 75.53500223456935,
+        "abs": 7.179289605604349,
+        "gain": 7.060018075631409
+      }
+    }
+  },
+  "changes": {
+    "n_niches": 55,
+    "deployed_id_differs": 23,
+    "deployed_id_unchanged": 32,
+    "raw_R_among_changed": {
+      "tied": 2,
+      "worsened": 5,
+      "improved": 16
+    },
+    "raw_R_among_all": {
+      "tied": 34,
+      "worsened": 5,
+      "improved": 16
+    },
+    "immediate_origin": {
+      "designer": 11,
+      "mutation_fallback": 11,
+      "perturbation": 1
+    },
+    "round_totals": {
+      "designer": 516,
+      "mutation_fallback": 276,
+      "perturbation": 33
+    },
+    "tie_case": {
+      "n": 378,
+      "d": 1,
+      "niche": "h4",
+      "iteration": 15,
+      "S_correct": 44,
+      "n_S": 54,
+      "anchor": "p502e46ee3a1",
+      "elite": "pb3731b97c51",
+      "anchor_float64": 0.8148148148148145,
+      "elite_float64": 0.8148148148148147,
+      "delta_float64": 1.1102230246251565e-16,
+      "ulps": 1,
+      "numpy_version": "2.5.1",
+      "recorder_decimals": 4,
+      "comparison": "Stage III: float64 dot product of normalized within-niche weights with per-question scores, strict f_new > f_best, no tolerance. Stage II six-decimal tie-breaking does not apply."
+    },
+    "changed_niches": [
+      {
+        "n": 84,
+        "d": 1,
+        "niche": "h0",
+        "r": 1,
+        "anchor": "pd6a11c580df",
+        "elite": "p5421439ca6c",
+        "origin": "designer",
+        "raw_R_change": 0.0,
+        "raw_R_sign": "tied"
+      },
+      {
+        "n": 84,
+        "d": 1,
+        "niche": "h4",
+        "r": 6,
+        "anchor": "pc8896d0980b",
+        "elite": "pa58e4c9f118",
+        "origin": "mutation_fallback",
+        "raw_R_change": -1.402943121693122,
+        "raw_R_sign": "worsened"
+      },
+      {
+        "n": 84,
+        "d": 2,
+        "niche": "h0",
+        "r": 2,
+        "anchor": "pd6a11c580df",
+        "elite": "p42ffe4ec7f0",
+        "origin": "designer",
+        "raw_R_change": 2.3952095808383236,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 84,
+        "d": 2,
+        "niche": "h4",
+        "r": 11,
+        "anchor": "p105a235a7a6",
+        "elite": "p15cc9fdd56a",
+        "origin": "mutation_fallback",
+        "raw_R_change": 4.959490740740741,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 84,
+        "d": 3,
+        "niche": "h0",
+        "r": 2,
+        "anchor": "pd6a11c580df",
+        "elite": "p48b39e26376",
+        "origin": "designer",
+        "raw_R_change": 2.095808383233533,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 84,
+        "d": 3,
+        "niche": "h1",
+        "r": 9,
+        "anchor": "p502e46ee3a1",
+        "elite": "pebaf64df0be",
+        "origin": "designer",
+        "raw_R_change": -1.0416666666666665,
+        "raw_R_sign": "worsened"
+      },
+      {
+        "n": 182,
+        "d": 1,
+        "niche": "h0",
+        "r": 14,
+        "anchor": "p65dc8006f8d",
+        "elite": "p14500767f70",
+        "origin": "mutation_fallback",
+        "raw_R_change": 19.760479041916167,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 182,
+        "d": 1,
+        "niche": "h3",
+        "r": 1,
+        "anchor": "p105a235a7a6",
+        "elite": "pfb0d18bf808",
+        "origin": "designer",
+        "raw_R_change": -0.9375,
+        "raw_R_sign": "worsened"
+      },
+      {
+        "n": 182,
+        "d": 1,
+        "niche": "h4",
+        "r": 11,
+        "anchor": "pc8896d0980b",
+        "elite": "p4712794f8ab",
+        "origin": "mutation_fallback",
+        "raw_R_change": -0.40228174603174616,
+        "raw_R_sign": "worsened"
+      },
+      {
+        "n": 182,
+        "d": 1,
+        "niche": "h5",
+        "r": 11,
+        "anchor": "p0008ac2791b",
+        "elite": "pfb58a8677a1",
+        "origin": "mutation_fallback",
+        "raw_R_change": 1.0,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 182,
+        "d": 2,
+        "niche": "h0",
+        "r": 3,
+        "anchor": "p105a235a7a6",
+        "elite": "pa96d65a4bfa",
+        "origin": "perturbation",
+        "raw_R_change": 7.784431137724551,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 182,
+        "d": 2,
+        "niche": "h4",
+        "r": 9,
+        "anchor": "pc8896d0980b",
+        "elite": "p6f95a58b1e0",
+        "origin": "mutation_fallback",
+        "raw_R_change": 1.1369047619047619,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 182,
+        "d": 2,
+        "niche": "h5",
+        "r": 5,
+        "anchor": "pbaaf24ec742",
+        "elite": "pce08d84b9d1",
+        "origin": "mutation_fallback",
+        "raw_R_change": -2.0,
+        "raw_R_sign": "worsened"
+      },
+      {
+        "n": 182,
+        "d": 3,
+        "niche": "h0",
+        "r": 1,
+        "anchor": "pd6a11c580df",
+        "elite": "p12e553c6b08",
+        "origin": "designer",
+        "raw_R_change": 0.0,
+        "raw_R_sign": "tied"
+      },
+      {
+        "n": 378,
+        "d": 1,
+        "niche": "h0",
+        "r": 7,
+        "anchor": "p65dc8006f8d",
+        "elite": "pa5614261b3e",
+        "origin": "designer",
+        "raw_R_change": 19.760479041916167,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 1,
+        "niche": "h1",
+        "r": 11,
+        "anchor": "p0008ac2791b",
+        "elite": "pfb58a8677a1",
+        "origin": "mutation_fallback",
+        "raw_R_change": 1.0,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 1,
+        "niche": "h4",
+        "r": 15,
+        "anchor": "p502e46ee3a1",
+        "elite": "pb3731b97c51",
+        "origin": "mutation_fallback",
+        "raw_R_change": 2.083333333333333,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 1,
+        "niche": "h5",
+        "r": 13,
+        "anchor": "p105a235a7a6",
+        "elite": "pc22f90751b6",
+        "origin": "mutation_fallback",
+        "raw_R_change": 2.1875,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 2,
+        "niche": "h0",
+        "r": 7,
+        "anchor": "pd6a11c580df",
+        "elite": "p79115beca86",
+        "origin": "designer",
+        "raw_R_change": 3.8922155688622757,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 2,
+        "niche": "h4",
+        "r": 10,
+        "anchor": "pbea4c8de9a5",
+        "elite": "p44ccbddd522",
+        "origin": "mutation_fallback",
+        "raw_R_change": 3.125,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 3,
+        "niche": "h0",
+        "r": 8,
+        "anchor": "pd6a11c580df",
+        "elite": "pe837385e884",
+        "origin": "designer",
+        "raw_R_change": 4.191616766467066,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 3,
+        "niche": "h3",
+        "r": 1,
+        "anchor": "pbea4c8de9a5",
+        "elite": "pb3731b97c51",
+        "origin": "designer",
+        "raw_R_change": 3.809854497354497,
+        "raw_R_sign": "improved"
+      },
+      {
+        "n": 378,
+        "d": 3,
+        "niche": "h4",
+        "r": 5,
+        "anchor": "p502e46ee3a1",
+        "elite": "pbf7103b2c6f",
+        "origin": "designer",
+        "raw_R_change": 2.604166666666667,
+        "raw_R_sign": "improved"
+      }
+    ],
+    "n_niches_anchor_differs_from_archived": 5,
+    "n_runs_with_anchor_mismatch": 4
+  },
+  "cost_r5": {
+    "search_evaluations": 28980,
+    "initial_library_evaluations": 30912,
+    "per_run": {
+      "84-d1": {
+        "search_evaluations": 1260,
+        "initial_library_evaluations": 1344,
+        "logical_designer_requests": 93,
+        "attributable_new_successful_returns": 93,
+        "attributable_new_prompt_tokens": 128239,
+        "attributable_new_completion_tokens": 20720,
+        "logical_receipt_prompt_tokens": 128239,
+        "logical_receipt_completion_tokens": 20720,
+        "new_at_commit_attempt": 92,
+        "new_before_interruption": 1,
+        "prior_cache": 0
+      },
+      "84-d2": {
+        "search_evaluations": 1260,
+        "initial_library_evaluations": 1344,
+        "logical_designer_requests": 85,
+        "attributable_new_successful_returns": 85,
+        "attributable_new_prompt_tokens": 131461,
+        "attributable_new_completion_tokens": 20431,
+        "logical_receipt_prompt_tokens": 131461,
+        "logical_receipt_completion_tokens": 20431,
+        "new_at_commit_attempt": 84,
+        "new_before_interruption": 1,
+        "prior_cache": 0
+      },
+      "84-d3": {
+        "search_evaluations": 1260,
+        "initial_library_evaluations": 1344,
+        "logical_designer_requests": 85,
+        "attributable_new_successful_returns": 85,
+        "attributable_new_prompt_tokens": 128331,
+        "attributable_new_completion_tokens": 20824,
+        "logical_receipt_prompt_tokens": 128331,
+        "logical_receipt_completion_tokens": 20824,
+        "new_at_commit_attempt": 85,
+        "new_before_interruption": 0,
+        "prior_cache": 0
+      },
+      "182-d1": {
+        "search_evaluations": 2730,
+        "initial_library_evaluations": 2912,
+        "logical_designer_requests": 89,
+        "attributable_new_successful_returns": 89,
+        "attributable_new_prompt_tokens": 156523,
+        "attributable_new_completion_tokens": 21633,
+        "logical_receipt_prompt_tokens": 156523,
+        "logical_receipt_completion_tokens": 21633,
+        "new_at_commit_attempt": 89,
+        "new_before_interruption": 0,
+        "prior_cache": 0
+      },
+      "182-d2": {
+        "search_evaluations": 2730,
+        "initial_library_evaluations": 2912,
+        "logical_designer_requests": 88,
+        "attributable_new_successful_returns": 86,
+        "attributable_new_prompt_tokens": 152745,
+        "attributable_new_completion_tokens": 20600,
+        "logical_receipt_prompt_tokens": 155205,
+        "logical_receipt_completion_tokens": 21109,
+        "new_at_commit_attempt": 86,
+        "new_before_interruption": 0,
+        "prior_cache": 2
+      },
+      "182-d3": {
+        "search_evaluations": 2730,
+        "initial_library_evaluations": 2912,
+        "logical_designer_requests": 89,
+        "attributable_new_successful_returns": 89,
+        "attributable_new_prompt_tokens": 157161,
+        "attributable_new_completion_tokens": 20746,
+        "logical_receipt_prompt_tokens": 157161,
+        "logical_receipt_completion_tokens": 20746,
+        "new_at_commit_attempt": 89,
+        "new_before_interruption": 0,
+        "prior_cache": 0
+      },
+      "378-d1": {
+        "search_evaluations": 5670,
+        "initial_library_evaluations": 6048,
+        "logical_designer_requests": 86,
+        "attributable_new_successful_returns": 86,
+        "attributable_new_prompt_tokens": 183147,
+        "attributable_new_completion_tokens": 21469,
+        "logical_receipt_prompt_tokens": 183147,
+        "logical_receipt_completion_tokens": 21469,
+        "new_at_commit_attempt": 86,
+        "new_before_interruption": 0,
+        "prior_cache": 0
+      },
+      "378-d2": {
+        "search_evaluations": 5670,
+        "initial_library_evaluations": 6048,
+        "logical_designer_requests": 89,
+        "attributable_new_successful_returns": 89,
+        "attributable_new_prompt_tokens": 189726,
+        "attributable_new_completion_tokens": 22505,
+        "logical_receipt_prompt_tokens": 189726,
+        "logical_receipt_completion_tokens": 22505,
+        "new_at_commit_attempt": 89,
+        "new_before_interruption": 0,
+        "prior_cache": 0
+      },
+      "378-d3": {
+        "search_evaluations": 5670,
+        "initial_library_evaluations": 6048,
+        "logical_designer_requests": 88,
+        "attributable_new_successful_returns": 88,
+        "attributable_new_prompt_tokens": 176260,
+        "attributable_new_completion_tokens": 21250,
+        "logical_receipt_prompt_tokens": 176260,
+        "logical_receipt_completion_tokens": 21250,
+        "new_at_commit_attempt": 88,
+        "new_before_interruption": 0,
+        "prior_cache": 0
+      }
+    },
+    "logical_designer_proposals_requested": 792,
+    "total_logical_S_evaluations": 59892,
+    "designer_llm_calls": 790,
+    "designer_prompt_tokens": 1403593,
+    "designer_completion_tokens": 190178,
+    "designer_total_tokens": 1593771,
+    "logical_receipt_prompt_tokens": 1406053,
+    "logical_receipt_completion_tokens": 190687,
+    "logical_receipt_total_tokens": 1596740,
+    "new_on_committing_attempt": 788,
+    "reused_on_committing_attempt": 4,
+    "of_reused_generated_before_interruption_in_same_R5_run": 2,
+    "prior_cache_receipts_not_billed_to_these_runs": 2,
+    "failed_or_unreturned_designer_token_usage": null,
+    "designer_cost_basis": "790 directly attributable successful new designer responses for committed lineages (including two originally returned before interruption); distinct from 792 logical requests. No inference, reader, encoder, QA judge, or S-only ablation usage is added. Unknown unreturned usage is excluded, not zero.",
+    "receipt_index_columns": [
+      "run",
+      "niche",
+      "round",
+      "cache_key",
+      "accounting",
+      "prompt_tokens",
+      "completion_tokens"
+    ],
+    "receipt_index": [
+      [
+        "MINLF-u182-d1",
+        0,
+        1,
+        "2dd6a59e7bec9873f78ba7eb",
+        "new_at_commit_attempt",
+        1983,
+        281
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        2,
+        "fcfec2fa556c0f34227c4ef8",
+        "new_at_commit_attempt",
+        1879,
+        253
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        3,
+        "15e59c3d1193a8efa359a938",
+        "new_at_commit_attempt",
+        1890,
+        261
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        4,
+        "c648a46b192e831cf5b7260d",
+        "new_at_commit_attempt",
+        1850,
+        249
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        5,
+        "07eb57d45a0f43ba684cb3ec",
+        "new_at_commit_attempt",
+        2012,
+        247
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        6,
+        "61dd53eaa340bea8217a3d12",
+        "new_at_commit_attempt",
+        2022,
+        239
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        7,
+        "45ad4f7bb57279967dc1dc24",
+        "new_at_commit_attempt",
+        1997,
+        245
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        8,
+        "dfa76e25c7949b43ac4b0844",
+        "new_at_commit_attempt",
+        1959,
+        287
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        9,
+        "0bed0a26ea477e053fc3bb76",
+        "new_at_commit_attempt",
+        2048,
+        259
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        10,
+        "aa9213179b2457ff4f62ba79",
+        "new_at_commit_attempt",
+        2067,
+        296
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        11,
+        "5954177f5ca3f94a5d23409b",
+        "new_at_commit_attempt",
+        2039,
+        234
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        12,
+        "e7ecce400abc447a3fe6c8de",
+        "new_at_commit_attempt",
+        1956,
+        243
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        13,
+        "2a8597d4fa308cf20cb18229",
+        "new_at_commit_attempt",
+        2197,
+        260
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        14,
+        "ce9439a0fff3335edccfb389",
+        "new_at_commit_attempt",
+        2097,
+        260
+      ],
+      [
+        "MINLF-u182-d1",
+        0,
+        15,
+        "141660e8d8a312519bca059a",
+        "new_at_commit_attempt",
+        2175,
+        294
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        1,
+        "b714e2c0a23a418a6464c262",
+        "new_at_commit_attempt",
+        1712,
+        248
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        2,
+        "191e953632c96aa0ec898dfe",
+        "new_at_commit_attempt",
+        1721,
+        231
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        3,
+        "f5053d55abcdcac6b9b6964f",
+        "new_at_commit_attempt",
+        1749,
+        237
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        4,
+        "f7052f38fa131a48bb719cc8",
+        "new_at_commit_attempt",
+        1768,
+        244
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        5,
+        "ab5824d98e6141d2b02408c8",
+        "new_at_commit_attempt",
+        1783,
+        239
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        6,
+        "02fc9e0faa823f57a688df54",
+        "new_at_commit_attempt",
+        1797,
+        233
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        7,
+        "2ea27ccb23ec0ae6b58cc554",
+        "new_at_commit_attempt",
+        1783,
+        233
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        8,
+        "20aa79ba195b2597ac1e13a9",
+        "new_at_commit_attempt",
+        1784,
+        224
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        9,
+        "6888ef42b0d309ecb0d67487",
+        "new_at_commit_attempt",
+        1776,
+        235
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        10,
+        "4bf19b18c8ac220d4d8ea60d",
+        "new_at_commit_attempt",
+        1798,
+        230
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        11,
+        "7a273a8140a6846d85b55a18",
+        "new_at_commit_attempt",
+        1794,
+        230
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        12,
+        "971bff2ba7124ae60138c6de",
+        "new_at_commit_attempt",
+        1775,
+        226
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        13,
+        "ba83cddd2eb9fda700fbeefc",
+        "new_at_commit_attempt",
+        1757,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        14,
+        "33fd09b58e7ce271a6f23ca0",
+        "new_at_commit_attempt",
+        1733,
+        254
+      ],
+      [
+        "MINLF-u182-d1",
+        1,
+        15,
+        "0683aea1fab60334ff795e58",
+        "new_at_commit_attempt",
+        1731,
+        242
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        1,
+        "3249f5c6efe214de88cb6e52",
+        "new_at_commit_attempt",
+        1506,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        2,
+        "61076aa7e86653bfa3d875d9",
+        "new_at_commit_attempt",
+        1523,
+        227
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        3,
+        "00ac77e80b468373305282b7",
+        "new_at_commit_attempt",
+        1554,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        4,
+        "d3a9cf25307a2dc3f1cdf7f0",
+        "new_at_commit_attempt",
+        1574,
+        224
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        5,
+        "862895f6a691e1b8270de055",
+        "new_at_commit_attempt",
+        1580,
+        230
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        6,
+        "81889a0982895a62a0e4bebd",
+        "new_at_commit_attempt",
+        1584,
+        225
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        7,
+        "ce1fd53971c0b7dfc7a42ffd",
+        "new_at_commit_attempt",
+        1572,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        8,
+        "ad26900de3069a64e4b8e07c",
+        "new_at_commit_attempt",
+        1596,
+        236
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        9,
+        "19f803752375b8c08a2cbb8c",
+        "new_at_commit_attempt",
+        1622,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        10,
+        "45a32e9f54b9b39a4191385e",
+        "new_at_commit_attempt",
+        1645,
+        226
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        11,
+        "6b5f51a989096ad48a9b7a06",
+        "new_at_commit_attempt",
+        1660,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        12,
+        "eaed67ce955aab2a7e4197e1",
+        "new_at_commit_attempt",
+        1625,
+        236
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        13,
+        "8d9be5a3bf0a6114a652b09f",
+        "new_at_commit_attempt",
+        1602,
+        243
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        14,
+        "12d43d278ceea0725d677b96",
+        "new_at_commit_attempt",
+        1586,
+        241
+      ],
+      [
+        "MINLF-u182-d1",
+        2,
+        15,
+        "86a1162a7e2d7b66ab5f48d7",
+        "new_at_commit_attempt",
+        1587,
+        258
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        1,
+        "b69b1b80302c5b5384851a92",
+        "new_at_commit_attempt",
+        1388,
+        230
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        2,
+        "c7546d15a62767c509186e25",
+        "new_at_commit_attempt",
+        1311,
+        254
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        3,
+        "4ae8a033b0feeb8ca0ee836a",
+        "new_at_commit_attempt",
+        1343,
+        217
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        4,
+        "48c951aa5586f6860a68cae2",
+        "new_at_commit_attempt",
+        1354,
+        242
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        5,
+        "b5c89a6fb8d6a6d160fa8bf8",
+        "new_at_commit_attempt",
+        1376,
+        255
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        6,
+        "ef775e15656665184464e570",
+        "new_at_commit_attempt",
+        1396,
+        244
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        7,
+        "3388f1211e60ee80ca800646",
+        "new_at_commit_attempt",
+        1408,
+        259
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        8,
+        "5aab89e0162604658d20abbb",
+        "new_at_commit_attempt",
+        1416,
+        261
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        9,
+        "cf2617d9f4000dfa985dc5e6",
+        "new_at_commit_attempt",
+        1430,
+        249
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        10,
+        "d813aef2f5b5e77cc53b5f1b",
+        "new_at_commit_attempt",
+        1452,
+        280
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        11,
+        "e418eb5ff6c236aa8e3c1c12",
+        "new_at_commit_attempt",
+        1476,
+        226
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        12,
+        "3219d1f87e2511b3d3c6b6ea",
+        "new_at_commit_attempt",
+        1477,
+        250
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        13,
+        "39d41756f1bec4fbc3d7bc64",
+        "new_at_commit_attempt",
+        1479,
+        272
+      ],
+      [
+        "MINLF-u182-d1",
+        3,
+        14,
+        "bc108bc76b864bd0f3f7c327",
+        "new_at_commit_attempt",
+        1496,
+        233
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        1,
+        "288f736b90416a042304dc2f",
+        "new_at_commit_attempt",
+        2352,
+        176
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        2,
+        "22a41d307381caa824de319d",
+        "new_at_commit_attempt",
+        2358,
+        279
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        3,
+        "629de36150e7ffea41527f00",
+        "new_at_commit_attempt",
+        2442,
+        226
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        4,
+        "fe3ee5520f8a138cf84c459a",
+        "new_at_commit_attempt",
+        2443,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        5,
+        "6aca4414bf4aac61fac9c10b",
+        "new_at_commit_attempt",
+        2475,
+        224
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        6,
+        "27d5e70ef18b4671a680d263",
+        "new_at_commit_attempt",
+        2399,
+        287
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        7,
+        "ffc59d6f56d856f64c592e36",
+        "new_at_commit_attempt",
+        2302,
+        298
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        8,
+        "28bd9c3eaf9acfe901389924",
+        "new_at_commit_attempt",
+        2349,
+        265
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        9,
+        "869244c246d006e1f892251b",
+        "new_at_commit_attempt",
+        2522,
+        288
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        10,
+        "15def7ddac2c1bf71dfa9b97",
+        "new_at_commit_attempt",
+        2450,
+        291
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        11,
+        "10dbb20eb9671c704c1c5378",
+        "new_at_commit_attempt",
+        2382,
+        275
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        12,
+        "431e6af68dba5a7f0b13f3c9",
+        "new_at_commit_attempt",
+        2442,
+        277
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        13,
+        "581baa06a3ff75936f0966db",
+        "new_at_commit_attempt",
+        2262,
+        272
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        14,
+        "46b36a43b8d21f443287d70b",
+        "new_at_commit_attempt",
+        2341,
+        266
+      ],
+      [
+        "MINLF-u182-d1",
+        4,
+        15,
+        "5ace3513020f1db2a11fc40b",
+        "new_at_commit_attempt",
+        2340,
+        278
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        1,
+        "30047f4d9bc84fe3b317be91",
+        "new_at_commit_attempt",
+        1328,
+        232
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        2,
+        "8a57bfb08e2194070b5bdd85",
+        "new_at_commit_attempt",
+        1347,
+        222
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        3,
+        "f2bd8b0992ad78ab5f0aed14",
+        "new_at_commit_attempt",
+        1374,
+        233
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        4,
+        "b5f973ccb6f3000e45a15438",
+        "new_at_commit_attempt",
+        1396,
+        221
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        5,
+        "c4cb59287b543a680aca9b85",
+        "new_at_commit_attempt",
+        1387,
+        228
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        6,
+        "d678829cc4de23f385f20a76",
+        "new_at_commit_attempt",
+        1381,
+        229
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        7,
+        "05c547b436f9a55a685ead30",
+        "new_at_commit_attempt",
+        1368,
+        237
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        8,
+        "39e9db32421be8d786659694",
+        "new_at_commit_attempt",
+        1370,
+        231
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        9,
+        "5cbb1d53305bea93d018169a",
+        "new_at_commit_attempt",
+        1398,
+        242
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        10,
+        "9b43a9a7069811193c61f25d",
+        "new_at_commit_attempt",
+        1423,
+        225
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        11,
+        "e3761c5b641b74e426aa7f04",
+        "new_at_commit_attempt",
+        1446,
+        220
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        12,
+        "d054bcc3295fb74c94282e62",
+        "new_at_commit_attempt",
+        1310,
+        190
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        13,
+        "26bee4bf341b36909c003dae",
+        "new_at_commit_attempt",
+        1301,
+        177
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        14,
+        "8e3ac44f067995ad4cf5bdde",
+        "new_at_commit_attempt",
+        1287,
+        177
+      ],
+      [
+        "MINLF-u182-d1",
+        5,
+        15,
+        "5e51012f005778ad4e1320c6",
+        "new_at_commit_attempt",
+        1298,
+        232
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        1,
+        "e4a97ee414deefb134d48aba",
+        "new_at_commit_attempt",
+        1910,
+        251
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        2,
+        "bd7af03c33e65d1e4dc2e8ca",
+        "new_at_commit_attempt",
+        1748,
+        254
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        4,
+        "53e95cda9ee88219684301df",
+        "new_at_commit_attempt",
+        1847,
+        244
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        5,
+        "70776513a3616dbd27126bb3",
+        "new_at_commit_attempt",
+        1855,
+        243
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        6,
+        "2564bdd67eb19fdbca7b0fe6",
+        "new_at_commit_attempt",
+        1735,
+        241
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        7,
+        "fc63dcd712216e6cdadefc94",
+        "new_at_commit_attempt",
+        1964,
+        230
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        8,
+        "a6e17cf1560d2431b2c25c31",
+        "new_at_commit_attempt",
+        1947,
+        230
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        9,
+        "945fec0a3369b863ce37181c",
+        "new_at_commit_attempt",
+        1964,
+        271
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        10,
+        "e1fad4ef625324c3cd937e76",
+        "new_at_commit_attempt",
+        1897,
+        261
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        11,
+        "02ef84c5e883f2290e2eb8b2",
+        "new_at_commit_attempt",
+        1950,
+        247
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        12,
+        "a5141ae8183b2f306c4533dd",
+        "new_at_commit_attempt",
+        2202,
+        247
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        13,
+        "a6db67d1dd2e627a03abf324",
+        "new_at_commit_attempt",
+        1909,
+        241
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        14,
+        "fc35d5819f45c11428a4b246",
+        "new_at_commit_attempt",
+        1981,
+        230
+      ],
+      [
+        "MINLF-u182-d2",
+        0,
+        15,
+        "0c5f728b770e631f7fec1ba0",
+        "new_at_commit_attempt",
+        1933,
+        258
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        1,
+        "06b35de957c675cf61695cfd",
+        "new_at_commit_attempt",
+        1309,
+        238
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        2,
+        "19512bec47b3a7422f892a51",
+        "new_at_commit_attempt",
+        1314,
+        235
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        3,
+        "934031be1d458b4de3e982f9",
+        "new_at_commit_attempt",
+        1332,
+        239
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        4,
+        "6d1a4cef2f364193b0c455d0",
+        "new_at_commit_attempt",
+        1345,
+        242
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        5,
+        "2961d0704aef6cb6541e26ff",
+        "new_at_commit_attempt",
+        1352,
+        241
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        6,
+        "b2578548a642edbc0ed81550",
+        "new_at_commit_attempt",
+        1342,
+        288
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        7,
+        "06457592c35f8c9d3805b36a",
+        "new_at_commit_attempt",
+        1345,
+        254
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        8,
+        "83a75202ec232853c6b40438",
+        "new_at_commit_attempt",
+        1357,
+        249
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        9,
+        "a1424dccb1fc9dd14eeaf5dc",
+        "new_at_commit_attempt",
+        1377,
+        245
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        10,
+        "333e60a1912da8aadb1551b5",
+        "new_at_commit_attempt",
+        1329,
+        242
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        11,
+        "22671c5fd29582d3a18d43dd",
+        "new_at_commit_attempt",
+        1347,
+        245
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        12,
+        "8c23de6ca389a3cee4025aa3",
+        "new_at_commit_attempt",
+        1409,
+        273
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        13,
+        "93b59bbecbdbceb42b44608b",
+        "new_at_commit_attempt",
+        1412,
+        229
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        14,
+        "b8175fc35aaf687a50497e77",
+        "new_at_commit_attempt",
+        1407,
+        239
+      ],
+      [
+        "MINLF-u182-d2",
+        1,
+        15,
+        "19fa0f8671f371a44c215e43",
+        "new_at_commit_attempt",
+        1412,
+        234
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        1,
+        "502472efeff8d3647d1c04d9",
+        "prior_cache",
+        1200,
+        230
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        2,
+        "1efaa47a196cc1515f76aae8",
+        "prior_cache",
+        1260,
+        279
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        3,
+        "54fb4d399874af2cb53ab16d",
+        "new_at_commit_attempt",
+        1223,
+        223
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        4,
+        "0a6d6c6b82a7099b5d611e50",
+        "new_at_commit_attempt",
+        1231,
+        222
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        5,
+        "0191e35a420622859e9fbeaf",
+        "new_at_commit_attempt",
+        1291,
+        271
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        6,
+        "bfc7cd94aeb901a9f38f7998",
+        "new_at_commit_attempt",
+        1249,
+        218
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        7,
+        "4fb3227c77f87ede7257dd85",
+        "new_at_commit_attempt",
+        1245,
+        222
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        8,
+        "70b66be85a5fb51267b6977a",
+        "new_at_commit_attempt",
+        1257,
+        213
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        9,
+        "90ee05f12205457687377283",
+        "new_at_commit_attempt",
+        1325,
+        276
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        10,
+        "eb3463ba43ae033efbd649d5",
+        "new_at_commit_attempt",
+        1295,
+        214
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        11,
+        "d2703533df913ea33a090df3",
+        "new_at_commit_attempt",
+        1306,
+        216
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        12,
+        "4f4bc57368760208da466329",
+        "new_at_commit_attempt",
+        1306,
+        222
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        13,
+        "3308bb2e4d0a8e9b4ebd9b25",
+        "new_at_commit_attempt",
+        1310,
+        220
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        14,
+        "cc738dc93e7dd1b3f695c9a3",
+        "new_at_commit_attempt",
+        1242,
+        176
+      ],
+      [
+        "MINLF-u182-d2",
+        2,
+        15,
+        "1bab8d7ee87f0e1231414c49",
+        "new_at_commit_attempt",
+        1277,
+        223
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        1,
+        "71915d3b5737a1ea981b33ac",
+        "new_at_commit_attempt",
+        1958,
+        239
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        2,
+        "aa6330db7ee990a93acee68b",
+        "new_at_commit_attempt",
+        1968,
+        235
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        3,
+        "8fb85cf4dcce6cd9de60fa67",
+        "new_at_commit_attempt",
+        1992,
+        218
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        4,
+        "12c20668557ce66e2278c948",
+        "new_at_commit_attempt",
+        2006,
+        223
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        5,
+        "4191839c2d61c7cdd0b9ca4d",
+        "new_at_commit_attempt",
+        2014,
+        220
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        6,
+        "e75fe4526b9031e4263dbb6d",
+        "new_at_commit_attempt",
+        2021,
+        226
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        7,
+        "9f11e039c1c2b95e8470f6b3",
+        "new_at_commit_attempt",
+        2025,
+        273
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        8,
+        "b9e46b24e2e4f3ea1878b9ff",
+        "new_at_commit_attempt",
+        2048,
+        248
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        10,
+        "95af1db43ed678db1f056994",
+        "new_at_commit_attempt",
+        2068,
+        295
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        11,
+        "0b167301afad8e09a0a85386",
+        "new_at_commit_attempt",
+        2062,
+        232
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        12,
+        "d5d8e8992bf1a2a0e422aaef",
+        "new_at_commit_attempt",
+        2059,
+        273
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        13,
+        "c5304caadad97c6773566adb",
+        "new_at_commit_attempt",
+        2068,
+        280
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        14,
+        "d369b144d3a22e946f8bd91c",
+        "new_at_commit_attempt",
+        2076,
+        271
+      ],
+      [
+        "MINLF-u182-d2",
+        3,
+        15,
+        "8fc724c9065d90bd0bb336b9",
+        "new_at_commit_attempt",
+        2069,
+        281
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        1,
+        "24b17da3e28909a8507bf176",
+        "new_at_commit_attempt",
+        2113,
+        228
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        2,
+        "1e5dc0e463898490d08c5d03",
+        "new_at_commit_attempt",
+        2124,
+        230
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        3,
+        "ccb66def5aa1be4dbca74a8c",
+        "new_at_commit_attempt",
+        2155,
+        254
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        4,
+        "d31a767bb63eece74bb40407",
+        "new_at_commit_attempt",
+        2176,
+        259
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        5,
+        "aa182edbc41d7b6c6105d45e",
+        "new_at_commit_attempt",
+        2173,
+        241
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        6,
+        "7a26ecbbe08b5b54ed8a24af",
+        "new_at_commit_attempt",
+        2161,
+        232
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        7,
+        "3de6386b984370522baf33da",
+        "new_at_commit_attempt",
+        2172,
+        235
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        8,
+        "7fa0b2097de79d315c09f2e1",
+        "new_at_commit_attempt",
+        2166,
+        227
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        9,
+        "53550f8c1076513d0c228b7b",
+        "new_at_commit_attempt",
+        2164,
+        218
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        10,
+        "239b90f51a5529676c040de7",
+        "new_at_commit_attempt",
+        2201,
+        231
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        11,
+        "28732bf8058adc9fb1c0f990",
+        "new_at_commit_attempt",
+        2221,
+        222
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        12,
+        "81c659c265cdd27a44bc82c5",
+        "new_at_commit_attempt",
+        2228,
+        234
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        13,
+        "dee85d6fb6c3b538d288b1e9",
+        "new_at_commit_attempt",
+        2228,
+        233
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        14,
+        "bb6f48c9b41c5f49590d78e8",
+        "new_at_commit_attempt",
+        2204,
+        223
+      ],
+      [
+        "MINLF-u182-d2",
+        4,
+        15,
+        "fe3fa01c9438268b58627169",
+        "new_at_commit_attempt",
+        2284,
+        223
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        1,
+        "0b3521efd9bfe2d40d28c367",
+        "new_at_commit_attempt",
+        1855,
+        247
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        2,
+        "e6c08d152d5c471c5a31af6a",
+        "new_at_commit_attempt",
+        1875,
+        242
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        3,
+        "6080cecd538fe6708d7b3a5f",
+        "new_at_commit_attempt",
+        1909,
+        220
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        4,
+        "5594e95cb2e6d16322008231",
+        "new_at_commit_attempt",
+        1901,
+        242
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        5,
+        "bd53efe724acd8d32a50d5ad",
+        "new_at_commit_attempt",
+        1919,
+        220
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        6,
+        "d43be8e450c37230482f042c",
+        "new_at_commit_attempt",
+        1817,
+        242
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        7,
+        "f2a85f5c8ad3b812c3631bca",
+        "new_at_commit_attempt",
+        1811,
+        231
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        8,
+        "f59d22bb2d9796bf76b5d926",
+        "new_at_commit_attempt",
+        1805,
+        244
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        9,
+        "996eccca7720aa9566be1068",
+        "new_at_commit_attempt",
+        1831,
+        243
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        10,
+        "5a54e2288aa82b5febe8026f",
+        "new_at_commit_attempt",
+        1829,
+        231
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        11,
+        "1ab7615c3a6b2c898152e00e",
+        "new_at_commit_attempt",
+        1850,
+        241
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        12,
+        "525751232c267c62d79e5cf0",
+        "new_at_commit_attempt",
+        1850,
+        220
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        13,
+        "cb310b23862146617c6a4a5d",
+        "new_at_commit_attempt",
+        1832,
+        232
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        14,
+        "c223e3569616f06b6a5ff090",
+        "new_at_commit_attempt",
+        1836,
+        235
+      ],
+      [
+        "MINLF-u182-d2",
+        5,
+        15,
+        "40ee39021970b7908413776e",
+        "new_at_commit_attempt",
+        1833,
+        249
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        1,
+        "d6653820568cc11543ea2d22",
+        "new_at_commit_attempt",
+        1635,
+        235
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        2,
+        "80502b43c8837eea87d60e68",
+        "new_at_commit_attempt",
+        1764,
+        243
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        3,
+        "38b9f51aae3f92f730431c85",
+        "new_at_commit_attempt",
+        1812,
+        266
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        4,
+        "7f8e2a07e8b3d74e2e2e176e",
+        "new_at_commit_attempt",
+        1816,
+        239
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        5,
+        "815c979bb9fa5e1599614fa9",
+        "new_at_commit_attempt",
+        1845,
+        260
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        6,
+        "7a337dddcd82937d321402e8",
+        "new_at_commit_attempt",
+        1852,
+        250
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        7,
+        "824a3c396251c8e2d8fef681",
+        "new_at_commit_attempt",
+        1869,
+        269
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        8,
+        "4dc8b18c8a1f7979e8a4eb66",
+        "new_at_commit_attempt",
+        1856,
+        278
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        9,
+        "2231a73618e878ab49e993dc",
+        "new_at_commit_attempt",
+        1934,
+        246
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        10,
+        "4ffc75e6605f50cacdb8dc6f",
+        "new_at_commit_attempt",
+        1960,
+        252
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        11,
+        "25a9f0e2bbdd75aa4bd95a37",
+        "new_at_commit_attempt",
+        2034,
+        257
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        12,
+        "e8fe531a7116eb8dc199bab6",
+        "new_at_commit_attempt",
+        2046,
+        260
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        13,
+        "cd19962b1c16faa8b44c9b7b",
+        "new_at_commit_attempt",
+        1965,
+        249
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        14,
+        "747efa8397732801f2cf269a",
+        "new_at_commit_attempt",
+        2028,
+        237
+      ],
+      [
+        "MINLF-u182-d3",
+        0,
+        15,
+        "4cd957fb03001af6e64d2e3b",
+        "new_at_commit_attempt",
+        2025,
+        249
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        1,
+        "727eb87cdb913ad86b7fa0ce",
+        "new_at_commit_attempt",
+        1490,
+        237
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        2,
+        "132effed1ecc60c200cd0870",
+        "new_at_commit_attempt",
+        1496,
+        220
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        3,
+        "9d81e2d1ff54149e0d51b8c8",
+        "new_at_commit_attempt",
+        1501,
+        263
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        4,
+        "53ff933de9099efaa6446b36",
+        "new_at_commit_attempt",
+        1510,
+        212
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        5,
+        "23309775ed48b482ff55ac44",
+        "new_at_commit_attempt",
+        1513,
+        220
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        6,
+        "2a01752d8c19590d69918b4e",
+        "new_at_commit_attempt",
+        1517,
+        268
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        7,
+        "036e3740ba43c52bef3e721a",
+        "new_at_commit_attempt",
+        1526,
+        256
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        8,
+        "d1b535365d4716223ff3f92d",
+        "new_at_commit_attempt",
+        1538,
+        231
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        9,
+        "f31f18b93cfc3ec38cd829bb",
+        "new_at_commit_attempt",
+        1553,
+        232
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        10,
+        "2a595946f5eee13408318f4a",
+        "new_at_commit_attempt",
+        1573,
+        244
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        11,
+        "816813da26782f5cfb62fd74",
+        "new_at_commit_attempt",
+        1586,
+        227
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        12,
+        "445da2136fe3fe8299bc7bf3",
+        "new_at_commit_attempt",
+        1594,
+        245
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        13,
+        "ae68bca3c92626354e4cdfe9",
+        "new_at_commit_attempt",
+        1617,
+        248
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        14,
+        "7119047051bab3f71234c28e",
+        "new_at_commit_attempt",
+        1625,
+        227
+      ],
+      [
+        "MINLF-u182-d3",
+        1,
+        15,
+        "7a73d950074fa83c3628040a",
+        "new_at_commit_attempt",
+        1632,
+        233
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        1,
+        "74fe500086ba13e9b30c1f4c",
+        "new_at_commit_attempt",
+        1388,
+        228
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        2,
+        "db69d8cb08a660a672e218ef",
+        "new_at_commit_attempt",
+        1407,
+        227
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        3,
+        "55b13d418b1acf429cdf0a5c",
+        "new_at_commit_attempt",
+        1412,
+        176
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        4,
+        "859bb3131b562e19dbbcdec8",
+        "new_at_commit_attempt",
+        1409,
+        159
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        5,
+        "243cf5e2506964c66eb3a711",
+        "new_at_commit_attempt",
+        1407,
+        165
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        6,
+        "7f692242e9fc5f8f28ad9015",
+        "new_at_commit_attempt",
+        1402,
+        219
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        7,
+        "dfb7a1c894e6395a5e9b11cb",
+        "new_at_commit_attempt",
+        1414,
+        209
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        8,
+        "9ad9146908ece6615a012a54",
+        "new_at_commit_attempt",
+        1419,
+        218
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        9,
+        "899297cb050f198000fd3341",
+        "new_at_commit_attempt",
+        1446,
+        235
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        10,
+        "3390f2cdc449a5b554c9652e",
+        "new_at_commit_attempt",
+        1449,
+        207
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        11,
+        "a33a5cb7216f39a7f3f8c0c3",
+        "new_at_commit_attempt",
+        1446,
+        239
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        12,
+        "d64309a55db601169ea2f8b3",
+        "new_at_commit_attempt",
+        1419,
+        158
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        13,
+        "871f105a8c4fc9adace63981",
+        "new_at_commit_attempt",
+        1422,
+        232
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        14,
+        "a2c886fefb290d09cb6455a2",
+        "new_at_commit_attempt",
+        1440,
+        238
+      ],
+      [
+        "MINLF-u182-d3",
+        2,
+        15,
+        "79af92008a27c8a75a7cd908",
+        "new_at_commit_attempt",
+        1416,
+        215
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        1,
+        "cbd6e52cc16896eeaa319f96",
+        "new_at_commit_attempt",
+        1884,
+        229
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        2,
+        "da34fad128cbf23455646278",
+        "new_at_commit_attempt",
+        1896,
+        238
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        3,
+        "7df170ab2cda1f089cdf240a",
+        "new_at_commit_attempt",
+        1927,
+        237
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        4,
+        "95dfdd9e4c2a8af694efd2ff",
+        "new_at_commit_attempt",
+        1948,
+        249
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        5,
+        "27065caf515591400a6f54bb",
+        "new_at_commit_attempt",
+        1960,
+        242
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        6,
+        "0d74c2a58e687921150697b0",
+        "new_at_commit_attempt",
+        1976,
+        226
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        7,
+        "4a6d9f6fdb4b8b4e5bb4439a",
+        "new_at_commit_attempt",
+        1961,
+        234
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        8,
+        "455fba48d2398a480121dd75",
+        "new_at_commit_attempt",
+        1981,
+        240
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        9,
+        "650f2d43b63c8f799a4f2dd0",
+        "new_at_commit_attempt",
+        1979,
+        229
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        11,
+        "b4abc1127f76e3af72b11670",
+        "new_at_commit_attempt",
+        1994,
+        235
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        12,
+        "8acddeb6ec67be70267529c3",
+        "new_at_commit_attempt",
+        1973,
+        230
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        13,
+        "628d02a4e485addcb15b275c",
+        "new_at_commit_attempt",
+        1945,
+        229
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        14,
+        "3759f23cba28336a7085fe36",
+        "new_at_commit_attempt",
+        1918,
+        234
+      ],
+      [
+        "MINLF-u182-d3",
+        3,
+        15,
+        "ef689b8465b86fbbe9661f0e",
+        "new_at_commit_attempt",
+        1892,
+        228
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        1,
+        "7f01624f2f89c882494b145c",
+        "new_at_commit_attempt",
+        2425,
+        232
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        2,
+        "e4500ffb9027fc85567201d8",
+        "new_at_commit_attempt",
+        2365,
+        203
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        3,
+        "be4eccb948890a8145043e3b",
+        "new_at_commit_attempt",
+        2318,
+        221
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        4,
+        "5b8937da84c3834aef7105d8",
+        "new_at_commit_attempt",
+        2354,
+        229
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        5,
+        "0f269621beeeea011f4aa2dc",
+        "new_at_commit_attempt",
+        2511,
+        228
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        6,
+        "45381106f3c152196fc81a38",
+        "new_at_commit_attempt",
+        2403,
+        233
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        7,
+        "cea81204d958b242bd0e6f59",
+        "new_at_commit_attempt",
+        2466,
+        223
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        8,
+        "d9870458e3890ff255ee268f",
+        "new_at_commit_attempt",
+        2491,
+        238
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        9,
+        "982b65e362de30937dcc44a1",
+        "new_at_commit_attempt",
+        2607,
+        218
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        10,
+        "c64ff9abfd6acf31ca22c767",
+        "new_at_commit_attempt",
+        2512,
+        224
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        11,
+        "7662696f890b3d5d6e532cfa",
+        "new_at_commit_attempt",
+        2433,
+        237
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        12,
+        "d5700d76774739d1da7ab3fa",
+        "new_at_commit_attempt",
+        2372,
+        280
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        13,
+        "d143bc5d832fa80b2db0eb4e",
+        "new_at_commit_attempt",
+        2679,
+        239
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        14,
+        "f37217a7b31bc1b30eb83b94",
+        "new_at_commit_attempt",
+        2540,
+        277
+      ],
+      [
+        "MINLF-u182-d3",
+        4,
+        15,
+        "cad43cb4f95081f2f95d6454",
+        "new_at_commit_attempt",
+        2499,
+        268
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        1,
+        "d882a7661b8296bb16601101",
+        "new_at_commit_attempt",
+        1242,
+        222
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        2,
+        "fcade48fc0aa23c2e1a198c1",
+        "new_at_commit_attempt",
+        1250,
+        225
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        3,
+        "0152169fdb88b64f4c6cdc9d",
+        "new_at_commit_attempt",
+        1279,
+        235
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        4,
+        "0e113b7971aa557255014d28",
+        "new_at_commit_attempt",
+        1278,
+        224
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        5,
+        "751dd7b4f4d1d93b99b6471e",
+        "new_at_commit_attempt",
+        1288,
+        224
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        6,
+        "1e525439cea2b5964d99b7f3",
+        "new_at_commit_attempt",
+        1299,
+        222
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        7,
+        "93225c57c49a6ed6765e72bf",
+        "new_at_commit_attempt",
+        1310,
+        225
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        8,
+        "38d9e8fa9ffd247c139d8361",
+        "new_at_commit_attempt",
+        1330,
+        232
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        9,
+        "47e2e5432c16e8e45b8c15e9",
+        "new_at_commit_attempt",
+        1354,
+        226
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        10,
+        "16a5c9a25ec4b04938ca5159",
+        "new_at_commit_attempt",
+        1359,
+        225
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        11,
+        "181a7c68f31959192960676f",
+        "new_at_commit_attempt",
+        1379,
+        233
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        12,
+        "657c8572659dbc9ff9800f29",
+        "new_at_commit_attempt",
+        1384,
+        236
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        13,
+        "6d5ea6b91813675b6e887d33",
+        "new_at_commit_attempt",
+        1385,
+        232
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        14,
+        "ed06d4e7eec2fc7a11ea9adb",
+        "new_at_commit_attempt",
+        1403,
+        245
+      ],
+      [
+        "MINLF-u182-d3",
+        5,
+        15,
+        "9ae8799f341bcd59c6dc1e8b",
+        "new_at_commit_attempt",
+        1404,
+        232
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        1,
+        "96af3f9234d704b23c7fc935",
+        "new_at_commit_attempt",
+        2025,
+        287
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        2,
+        "4a6401d59f5bf890a89a5868",
+        "new_at_commit_attempt",
+        1934,
+        236
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        3,
+        "980d57a9378f017468f326db",
+        "new_at_commit_attempt",
+        1892,
+        310
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        4,
+        "708ebe187c90e27819c119bf",
+        "new_at_commit_attempt",
+        2043,
+        274
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        5,
+        "b3b5fa978800d2185d510f5f",
+        "new_at_commit_attempt",
+        2084,
+        309
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        6,
+        "59bcbbc8504fb56f1fe98283",
+        "new_at_commit_attempt",
+        2017,
+        287
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        7,
+        "604c6b03073c2cdb4530b282",
+        "new_at_commit_attempt",
+        2006,
+        311
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        8,
+        "468aab10020d482403ed0b95",
+        "new_at_commit_attempt",
+        2042,
+        295
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        9,
+        "6578fa8e21d3a3d959edeb8b",
+        "new_at_commit_attempt",
+        2082,
+        310
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        10,
+        "03ce51783308e3c748ac0245",
+        "new_at_commit_attempt",
+        1999,
+        289
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        12,
+        "a7bfd90ad78379a01105c4a1",
+        "new_at_commit_attempt",
+        1999,
+        322
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        13,
+        "cc61f78bb506b9e29bc8e15a",
+        "new_at_commit_attempt",
+        2066,
+        309
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        14,
+        "f5d072449e440f1c61a0a3ef",
+        "new_at_commit_attempt",
+        2034,
+        286
+      ],
+      [
+        "MINLF-u378-d1",
+        0,
+        15,
+        "43f5317b0831617cf45b96e7",
+        "new_at_commit_attempt",
+        2016,
+        302
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        1,
+        "380d5908754de9c706f8fa25",
+        "new_at_commit_attempt",
+        1477,
+        231
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        2,
+        "795aa8a523c8768ac9ae9645",
+        "new_at_commit_attempt",
+        1491,
+        234
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        3,
+        "1243fa7c576a5b373865af24",
+        "new_at_commit_attempt",
+        1520,
+        221
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        4,
+        "61bc01608405363b4456e71c",
+        "new_at_commit_attempt",
+        1537,
+        235
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        5,
+        "dc3e05d96bd15da9ab72dcd3",
+        "new_at_commit_attempt",
+        1555,
+        226
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        6,
+        "bb3e749ae8e5a13377a50cde",
+        "new_at_commit_attempt",
+        1572,
+        226
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        7,
+        "ce160b8c057039025f676096",
+        "new_at_commit_attempt",
+        1570,
+        237
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        8,
+        "6522749f75a4617aa942d3e2",
+        "new_at_commit_attempt",
+        1594,
+        229
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        9,
+        "6bb07369fe87139ab4ef6f82",
+        "new_at_commit_attempt",
+        1622,
+        234
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        10,
+        "c7bde414e571fc848948e0e0",
+        "new_at_commit_attempt",
+        1646,
+        240
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        11,
+        "6cdc317df5e1c91e4718fb15",
+        "new_at_commit_attempt",
+        1669,
+        235
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        12,
+        "a6601c41e3f7b801b45d9cc3",
+        "new_at_commit_attempt",
+        1583,
+        242
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        13,
+        "b7be8b88f58f8a47b1b62e41",
+        "new_at_commit_attempt",
+        1583,
+        226
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        14,
+        "1131ef4b068e274cdff67f86",
+        "new_at_commit_attempt",
+        1588,
+        234
+      ],
+      [
+        "MINLF-u378-d1",
+        1,
+        15,
+        "c3aeccb896395041e2514e82",
+        "new_at_commit_attempt",
+        1584,
+        231
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        1,
+        "497ff09149868d219e0a7618",
+        "new_at_commit_attempt",
+        2622,
+        224
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        2,
+        "dbcbae59a0a4fa39e9328030",
+        "new_at_commit_attempt",
+        2643,
+        227
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        3,
+        "18550bdf3c7c5d7ec6fec219",
+        "new_at_commit_attempt",
+        2660,
+        241
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        4,
+        "9aa254895fc83a1052f1e3ba",
+        "new_at_commit_attempt",
+        2681,
+        224
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        5,
+        "46c206adcfadef6704e17f47",
+        "new_at_commit_attempt",
+        2683,
+        221
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        6,
+        "cc30fdd4b830683b78b4b3fb",
+        "new_at_commit_attempt",
+        2694,
+        233
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        7,
+        "e92b7337737f946c6b9c8f32",
+        "new_at_commit_attempt",
+        2743,
+        219
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        8,
+        "7870926ff2d559a77ab53f35",
+        "new_at_commit_attempt",
+        2705,
+        239
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        9,
+        "2a5fb6bee09298960b4bf511",
+        "new_at_commit_attempt",
+        2734,
+        225
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        10,
+        "1156ca2409156eff53bda72d",
+        "new_at_commit_attempt",
+        2775,
+        238
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        11,
+        "e12e35518d50591821f39aba",
+        "new_at_commit_attempt",
+        2810,
+        225
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        12,
+        "1c7bc309f03205cea5614418",
+        "new_at_commit_attempt",
+        2803,
+        221
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        13,
+        "aa0c1aceda83bf7c53eb6dba",
+        "new_at_commit_attempt",
+        2772,
+        215
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        14,
+        "0bad6a0b08813609fea62019",
+        "new_at_commit_attempt",
+        2790,
+        249
+      ],
+      [
+        "MINLF-u378-d1",
+        2,
+        15,
+        "59882231ac105e9d0f2f683c",
+        "new_at_commit_attempt",
+        2792,
+        224
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        1,
+        "b77ddbaf4139adfd5c8cdeed",
+        "new_at_commit_attempt",
+        2379,
+        231
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        2,
+        "876aa2adbee20e6dd169d219",
+        "new_at_commit_attempt",
+        2304,
+        161
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        3,
+        "5f7aca86ab0342e6013df650",
+        "new_at_commit_attempt",
+        2403,
+        232
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        5,
+        "a1f8746cff38b2b7eef4ec90",
+        "new_at_commit_attempt",
+        2187,
+        220
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        6,
+        "a8b021fcc5109273164cf850",
+        "new_at_commit_attempt",
+        2262,
+        232
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        7,
+        "3f46800699b743ac7b410d53",
+        "new_at_commit_attempt",
+        2215,
+        214
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        8,
+        "9d2f6fb4f22ca341f783b0a7",
+        "new_at_commit_attempt",
+        2362,
+        239
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        9,
+        "171c977ed4d5d793aed1c33f",
+        "new_at_commit_attempt",
+        2403,
+        250
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        10,
+        "446397d491d2a824c60c99f3",
+        "new_at_commit_attempt",
+        2327,
+        231
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        11,
+        "6f2af5f0336824e926dbf918",
+        "new_at_commit_attempt",
+        2402,
+        218
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        12,
+        "50b27a43ceb9cb358d1f6cac",
+        "new_at_commit_attempt",
+        2415,
+        209
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        13,
+        "e660abdb270d7d0b713803d3",
+        "new_at_commit_attempt",
+        2511,
+        282
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        14,
+        "e0780f5c2ead5a934030b46f",
+        "new_at_commit_attempt",
+        2459,
+        276
+      ],
+      [
+        "MINLF-u378-d1",
+        3,
+        15,
+        "2f850f5299ca6ad42771c44a",
+        "new_at_commit_attempt",
+        2414,
+        241
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        1,
+        "52c48cc38f7097d3c6b241ea",
+        "new_at_commit_attempt",
+        1885,
+        236
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        2,
+        "6acab7f66b2467b582eab95f",
+        "new_at_commit_attempt",
+        1897,
+        241
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        3,
+        "5055e8866ac7737da11b216d",
+        "new_at_commit_attempt",
+        1918,
+        292
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        4,
+        "0923f35a8d6f3b409b7791dc",
+        "new_at_commit_attempt",
+        2008,
+        284
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        5,
+        "31d41ae77255fbc9290c300e",
+        "new_at_commit_attempt",
+        2002,
+        286
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        6,
+        "1d0f53a9e14b1cdbf1215847",
+        "new_at_commit_attempt",
+        2004,
+        290
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        7,
+        "dd2538201a6a6ec185b2a134",
+        "new_at_commit_attempt",
+        2088,
+        286
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        8,
+        "cd0aebcdbf12eabf8f6a5f4a",
+        "new_at_commit_attempt",
+        2072,
+        288
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        9,
+        "91ca8f7c4c5bb491dc5170b8",
+        "new_at_commit_attempt",
+        2108,
+        269
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        10,
+        "10c679a1816109f94af39be3",
+        "new_at_commit_attempt",
+        2107,
+        224
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        11,
+        "ee7eaef5d326732d61df615b",
+        "new_at_commit_attempt",
+        2083,
+        287
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        12,
+        "a9d6eeba04dfd48fa45e4b04",
+        "new_at_commit_attempt",
+        2187,
+        296
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        13,
+        "4f4d4601280c77cdcebd40f3",
+        "new_at_commit_attempt",
+        2144,
+        295
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        14,
+        "be3287927a2b4cbdf0d98e31",
+        "new_at_commit_attempt",
+        2159,
+        284
+      ],
+      [
+        "MINLF-u378-d1",
+        4,
+        15,
+        "d57cfbc5397fdac25cecf78b",
+        "new_at_commit_attempt",
+        2140,
+        292
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        1,
+        "9569a72536bac779a892d8dc",
+        "new_at_commit_attempt",
+        2009,
+        250
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        2,
+        "30c4bed990768cb9cc5b2ca8",
+        "new_at_commit_attempt",
+        2029,
+        233
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        3,
+        "6c9d9ded4040f389cd94db83",
+        "new_at_commit_attempt",
+        2065,
+        247
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        5,
+        "ff92e57c8ecb5acf92a4b251",
+        "new_at_commit_attempt",
+        2058,
+        231
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        6,
+        "8ae5250bb30772929bd26ac1",
+        "new_at_commit_attempt",
+        2077,
+        237
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        7,
+        "6d6caa881a1809ede45dd646",
+        "new_at_commit_attempt",
+        2090,
+        234
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        8,
+        "cab7f7b64d9342303c875d53",
+        "new_at_commit_attempt",
+        2114,
+        231
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        9,
+        "8b5647a8d0739e1bea1c4a72",
+        "new_at_commit_attempt",
+        2120,
+        235
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        11,
+        "aae1f979a43217b90b116d4d",
+        "new_at_commit_attempt",
+        2133,
+        234
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        12,
+        "d20edc6564d4c91364587d8f",
+        "new_at_commit_attempt",
+        2123,
+        221
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        13,
+        "a58d9bec5a85a16fc0e55066",
+        "new_at_commit_attempt",
+        1963,
+        226
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        14,
+        "48ce70d531c886488e804ed6",
+        "new_at_commit_attempt",
+        1881,
+        228
+      ],
+      [
+        "MINLF-u378-d1",
+        5,
+        15,
+        "2c58a2093022dc6bdbccaead",
+        "new_at_commit_attempt",
+        1903,
+        243
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        1,
+        "002cca791c22c640ed67a8a7",
+        "new_at_commit_attempt",
+        1688,
+        245
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        2,
+        "41333e8d11aba64977b2d9d5",
+        "new_at_commit_attempt",
+        1685,
+        294
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        3,
+        "5925bd2f7254079d38f5a17b",
+        "new_at_commit_attempt",
+        1877,
+        313
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        4,
+        "c27aeb364f368685383f3781",
+        "new_at_commit_attempt",
+        1736,
+        257
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        5,
+        "680bd72f2d17eb79ce9c7faa",
+        "new_at_commit_attempt",
+        1812,
+        292
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        6,
+        "3cdd1842e829b0ca16c5ac38",
+        "new_at_commit_attempt",
+        1779,
+        251
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        7,
+        "8880c18b22fbc0d1d4050c86",
+        "new_at_commit_attempt",
+        1881,
+        312
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        8,
+        "6c32710a911710cb495a3ccc",
+        "new_at_commit_attempt",
+        2041,
+        304
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        9,
+        "168bfab1d9eef979c27be627",
+        "new_at_commit_attempt",
+        2076,
+        305
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        10,
+        "01e12b5d69e6843e6c6d9c07",
+        "new_at_commit_attempt",
+        2145,
+        310
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        11,
+        "d6665e99e83c3c29ffef420d",
+        "new_at_commit_attempt",
+        2226,
+        305
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        12,
+        "28c285ee2c7f7f9614ce2e23",
+        "new_at_commit_attempt",
+        2221,
+        293
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        13,
+        "2d7c5c85cd65de2cbd8a7ec1",
+        "new_at_commit_attempt",
+        2202,
+        300
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        14,
+        "80149e33f906c11bc18306c8",
+        "new_at_commit_attempt",
+        2336,
+        308
+      ],
+      [
+        "MINLF-u378-d2",
+        0,
+        15,
+        "1a6263d7435a96d1a8030bef",
+        "new_at_commit_attempt",
+        2189,
+        315
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        1,
+        "33ae061cd6fdec9c731500bb",
+        "new_at_commit_attempt",
+        1708,
+        267
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        2,
+        "9ab4c4edead601acef639ecf",
+        "new_at_commit_attempt",
+        1721,
+        279
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        3,
+        "16d547c1df1433e5edb858d0",
+        "new_at_commit_attempt",
+        1912,
+        233
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        4,
+        "caad85351ef9a03ac93b88fc",
+        "new_at_commit_attempt",
+        1820,
+        254
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        5,
+        "ea6332ba0756824bf1fb730a",
+        "new_at_commit_attempt",
+        1876,
+        232
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        6,
+        "21c0e5a3358fc27834da1529",
+        "new_at_commit_attempt",
+        1882,
+        267
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        7,
+        "d926e4142c103f9f9f0b6d57",
+        "new_at_commit_attempt",
+        1807,
+        248
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        8,
+        "cdd039416a53c936d7db3047",
+        "new_at_commit_attempt",
+        1867,
+        318
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        9,
+        "ef997352bc06957c17999669",
+        "new_at_commit_attempt",
+        2016,
+        220
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        10,
+        "309155467f051a71cd198e42",
+        "new_at_commit_attempt",
+        2036,
+        246
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        11,
+        "866730e8f49f904b91f2588d",
+        "new_at_commit_attempt",
+        1949,
+        326
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        12,
+        "e67bf8e827b227e999901870",
+        "new_at_commit_attempt",
+        2020,
+        241
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        13,
+        "ddd2b54708f6b270c70b6d81",
+        "new_at_commit_attempt",
+        1973,
+        223
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        14,
+        "1d3b91d1b7ac7d2ba2db75e1",
+        "new_at_commit_attempt",
+        2013,
+        329
+      ],
+      [
+        "MINLF-u378-d2",
+        1,
+        15,
+        "168eeea048fba6286aa14f4d",
+        "new_at_commit_attempt",
+        1966,
+        320
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        1,
+        "483c4013ef7f49c4a34c06ae",
+        "new_at_commit_attempt",
+        2713,
+        216
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        2,
+        "e5bb4bbbe5e8ce7d730f29d5",
+        "new_at_commit_attempt",
+        2722,
+        218
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        3,
+        "a20b2532ef353a845eff6fdb",
+        "new_at_commit_attempt",
+        2747,
+        244
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        4,
+        "84a3aa186ed9fc73495b2fb5",
+        "new_at_commit_attempt",
+        2765,
+        251
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        5,
+        "4389e7bec5d32906ec19f965",
+        "new_at_commit_attempt",
+        2781,
+        214
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        6,
+        "6a48a57439f5a548674d2ffe",
+        "new_at_commit_attempt",
+        2790,
+        249
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        7,
+        "7ceebd46e5bdcc020dca25f2",
+        "new_at_commit_attempt",
+        2803,
+        229
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        8,
+        "7e59d9174f3cd3d5c1398b88",
+        "new_at_commit_attempt",
+        2823,
+        246
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        9,
+        "ca37e6d1373cbe48003fda4f",
+        "new_at_commit_attempt",
+        2853,
+        242
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        10,
+        "37c00b36005af44c208b7947",
+        "new_at_commit_attempt",
+        2876,
+        221
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        11,
+        "4427d831ca41f3a893d060ae",
+        "new_at_commit_attempt",
+        2894,
+        242
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        12,
+        "95b83aeebe0cbb63dce4c4b6",
+        "new_at_commit_attempt",
+        2890,
+        256
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        13,
+        "77ec189476f8bda0946168cf",
+        "new_at_commit_attempt",
+        2871,
+        236
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        14,
+        "6e81ec8db5a2d0e56a210598",
+        "new_at_commit_attempt",
+        2870,
+        251
+      ],
+      [
+        "MINLF-u378-d2",
+        2,
+        15,
+        "d4963aa7f3cf2e40c4cb885a",
+        "new_at_commit_attempt",
+        2870,
+        219
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        1,
+        "cb9aebb4086a26e322d1c73c",
+        "new_at_commit_attempt",
+        2411,
+        220
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        2,
+        "a3656e7764c83e2796b6326d",
+        "new_at_commit_attempt",
+        2256,
+        228
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        3,
+        "4f9d170692ffc78750248e2a",
+        "new_at_commit_attempt",
+        2264,
+        223
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        4,
+        "c92de34411f72dea36a68673",
+        "new_at_commit_attempt",
+        2506,
+        230
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        5,
+        "35c4de34da36b1f7fc53e88d",
+        "new_at_commit_attempt",
+        2635,
+        238
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        6,
+        "527c42c940966e1cadc0bca4",
+        "new_at_commit_attempt",
+        2404,
+        244
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        7,
+        "041e4ffa8cdacb8d8cca69bb",
+        "new_at_commit_attempt",
+        2552,
+        220
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        8,
+        "3611a0df4df031641ecdf462",
+        "new_at_commit_attempt",
+        2456,
+        224
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        9,
+        "a63927ed0ae7f6ec1560309a",
+        "new_at_commit_attempt",
+        2370,
+        226
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        10,
+        "574855008a6142d5f272cb75",
+        "new_at_commit_attempt",
+        2335,
+        236
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        11,
+        "18e2a597ced90fb41b53291b",
+        "new_at_commit_attempt",
+        2548,
+        222
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        12,
+        "058635cd0afe17be4b02aee5",
+        "new_at_commit_attempt",
+        2434,
+        222
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        13,
+        "bc85e3d951678a771712ad9b",
+        "new_at_commit_attempt",
+        2747,
+        243
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        14,
+        "9a4e3e4de347b78e8fe99043",
+        "new_at_commit_attempt",
+        2202,
+        264
+      ],
+      [
+        "MINLF-u378-d2",
+        3,
+        15,
+        "fdbc198f45e36349a7399688",
+        "new_at_commit_attempt",
+        2228,
+        217
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        1,
+        "9cb1b188089c59e0b3beca45",
+        "new_at_commit_attempt",
+        1857,
+        243
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        2,
+        "b8579eb54f6445cd9365bf25",
+        "new_at_commit_attempt",
+        1870,
+        241
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        3,
+        "9eeca0cdd761c419738d88b9",
+        "new_at_commit_attempt",
+        1716,
+        234
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        4,
+        "ba30930e7bfb805f2fe84cb2",
+        "new_at_commit_attempt",
+        1922,
+        241
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        5,
+        "a9b4477973478a8d1267e4d2",
+        "new_at_commit_attempt",
+        1937,
+        233
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        6,
+        "7b8ae5eb0354c33fe3ae4f41",
+        "new_at_commit_attempt",
+        1942,
+        235
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        7,
+        "46aea74dea7cd840999022ba",
+        "new_at_commit_attempt",
+        1951,
+        263
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        8,
+        "a06c665923f4b92afe2d15b5",
+        "new_at_commit_attempt",
+        1948,
+        230
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        9,
+        "0d429f13cee5e472d76b7c4a",
+        "new_at_commit_attempt",
+        1958,
+        234
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        10,
+        "a6dfca2917af3a0ef6161052",
+        "new_at_commit_attempt",
+        1886,
+        237
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        11,
+        "2b5d4d8ee9fdc544e856b9d6",
+        "new_at_commit_attempt",
+        1943,
+        234
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        12,
+        "a9cda971f7c0eb880a0b087e",
+        "new_at_commit_attempt",
+        1945,
+        233
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        13,
+        "b21ed09050c3cfea5c6e38d6",
+        "new_at_commit_attempt",
+        1950,
+        239
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        14,
+        "731130a905b494526c6f1838",
+        "new_at_commit_attempt",
+        1945,
+        290
+      ],
+      [
+        "MINLF-u378-d2",
+        4,
+        15,
+        "6902439740ee4cc284d4f52f",
+        "new_at_commit_attempt",
+        1954,
+        225
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        1,
+        "a4184b01a2c3345e3343442f",
+        "new_at_commit_attempt",
+        1623,
+        248
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        2,
+        "57552817ee60cded517ac3bd",
+        "new_at_commit_attempt",
+        1639,
+        260
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        3,
+        "cbc68793b399f62afcef36e7",
+        "new_at_commit_attempt",
+        1668,
+        252
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        4,
+        "1a6282c7deb221c7f5011e31",
+        "new_at_commit_attempt",
+        1673,
+        262
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        5,
+        "17c6ede8194295a84a2b9a28",
+        "new_at_commit_attempt",
+        1686,
+        238
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        6,
+        "ec1dd5d12a6fef64a68df0b0",
+        "new_at_commit_attempt",
+        1778,
+        220
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        7,
+        "4a0c2e092a8e2e08167a36f3",
+        "new_at_commit_attempt",
+        1704,
+        255
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        8,
+        "4d73026bc76c94322d56734c",
+        "new_at_commit_attempt",
+        1726,
+        239
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        9,
+        "7169be7e6d68825ec9540636",
+        "new_at_commit_attempt",
+        1738,
+        270
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        10,
+        "07b0104b7989cb0908685774",
+        "new_at_commit_attempt",
+        1692,
+        237
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        11,
+        "9a5f9a2f1cf0e66c358cf637",
+        "new_at_commit_attempt",
+        1754,
+        262
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        12,
+        "79c54614cd2afeb2ba7a16f2",
+        "new_at_commit_attempt",
+        1747,
+        237
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        13,
+        "6fd5c2b4d254f32831963cf4",
+        "new_at_commit_attempt",
+        1752,
+        248
+      ],
+      [
+        "MINLF-u378-d2",
+        5,
+        15,
+        "bbead23ae8191e5a490758fd",
+        "new_at_commit_attempt",
+        1746,
+        267
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        1,
+        "1555f56096459075cb18054e",
+        "new_at_commit_attempt",
+        1685,
+        236
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        2,
+        "a503b3295ef99b2a457336d2",
+        "new_at_commit_attempt",
+        1857,
+        243
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        3,
+        "1e4256264a35d3c17057f7c8",
+        "new_at_commit_attempt",
+        1822,
+        284
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        4,
+        "ec8a0f7b5a10a8610155f806",
+        "new_at_commit_attempt",
+        1862,
+        297
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        5,
+        "8367b8f0e4e2ede50376bdd0",
+        "new_at_commit_attempt",
+        1979,
+        295
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        6,
+        "7f7a0b19d43a5a45872a6d4d",
+        "new_at_commit_attempt",
+        1924,
+        292
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        7,
+        "ec68c14c37274fb0a89347c1",
+        "new_at_commit_attempt",
+        2113,
+        300
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        8,
+        "b993a3503a45fba67661dee5",
+        "new_at_commit_attempt",
+        2169,
+        300
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        9,
+        "0cd75d74b2bc98262a899aa0",
+        "new_at_commit_attempt",
+        1948,
+        294
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        10,
+        "e047a9f702c55c90a1c429c0",
+        "new_at_commit_attempt",
+        2114,
+        329
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        11,
+        "b5ad08344e4e781b5c93f2c3",
+        "new_at_commit_attempt",
+        2244,
+        302
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        12,
+        "964a757441b5df61c5693890",
+        "new_at_commit_attempt",
+        2101,
+        295
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        13,
+        "0a86af3853d32283257aae6a",
+        "new_at_commit_attempt",
+        2079,
+        297
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        14,
+        "86f65eae193aaca8d46ab4fc",
+        "new_at_commit_attempt",
+        2233,
+        288
+      ],
+      [
+        "MINLF-u378-d3",
+        0,
+        15,
+        "ba1f1f752baf9678a79b8dc8",
+        "new_at_commit_attempt",
+        2163,
+        306
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        1,
+        "47c012273cd318d6c3fb4124",
+        "new_at_commit_attempt",
+        1297,
+        221
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        2,
+        "9bb9bc0105a2d26e38dc4789",
+        "new_at_commit_attempt",
+        1309,
+        218
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        3,
+        "1e72dec7558734da9d767b07",
+        "new_at_commit_attempt",
+        1337,
+        236
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        4,
+        "50d6b8576c977896f5b32d30",
+        "new_at_commit_attempt",
+        1354,
+        224
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        5,
+        "78f32feaaad59bbeabb02eed",
+        "new_at_commit_attempt",
+        1367,
+        206
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        6,
+        "6edab56bd98e325151cbd23f",
+        "new_at_commit_attempt",
+        1364,
+        230
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        7,
+        "1584eb8e17507365daf231f0",
+        "new_at_commit_attempt",
+        1356,
+        226
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        8,
+        "d3a8be074045aed9e653d379",
+        "new_at_commit_attempt",
+        1377,
+        219
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        9,
+        "5601583aea593a07467757df",
+        "new_at_commit_attempt",
+        1402,
+        223
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        10,
+        "7d45ed94ff7264bb8715d856",
+        "new_at_commit_attempt",
+        1402,
+        215
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        11,
+        "d8d3af70c675f35a01b54e69",
+        "new_at_commit_attempt",
+        1403,
+        206
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        12,
+        "afda539dfc191e8e712c01ef",
+        "new_at_commit_attempt",
+        1390,
+        233
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        13,
+        "aa76e75e0549bce4a3534515",
+        "new_at_commit_attempt",
+        1370,
+        246
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        14,
+        "886dc8e681b1c3abc79f3d92",
+        "new_at_commit_attempt",
+        1370,
+        234
+      ],
+      [
+        "MINLF-u378-d3",
+        1,
+        15,
+        "cd76df0601ff7599580bc5fe",
+        "new_at_commit_attempt",
+        1353,
+        170
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        1,
+        "bfa43c2bd209ae2f5fdf2c84",
+        "new_at_commit_attempt",
+        2613,
+        234
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        2,
+        "4b09b1f3a94e80c0b0e48475",
+        "new_at_commit_attempt",
+        2626,
+        241
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        3,
+        "0b67d898a639704a9cdc906a",
+        "new_at_commit_attempt",
+        2657,
+        245
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        4,
+        "9007cb4bd74c377c391a5e74",
+        "new_at_commit_attempt",
+        2649,
+        240
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        5,
+        "28706a29b0ff43905fc4020c",
+        "new_at_commit_attempt",
+        2665,
+        236
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        6,
+        "f68593a6bac3a64381658655",
+        "new_at_commit_attempt",
+        2681,
+        237
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        7,
+        "8cfed46cc1309e07bc62325c",
+        "new_at_commit_attempt",
+        2687,
+        227
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        8,
+        "00510138e9c2993ba367ccea",
+        "new_at_commit_attempt",
+        2697,
+        234
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        9,
+        "81a340e3cf61dd27cc1d226c",
+        "new_at_commit_attempt",
+        2713,
+        228
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        10,
+        "99fec825214b2836cd81e95b",
+        "new_at_commit_attempt",
+        2706,
+        223
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        11,
+        "f775c74db5a280583f402c93",
+        "new_at_commit_attempt",
+        2698,
+        241
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        13,
+        "0c6c85c6edc1eb7198117173",
+        "new_at_commit_attempt",
+        2642,
+        231
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        14,
+        "870b04f5ef0c084ff1d2ad1f",
+        "new_at_commit_attempt",
+        2667,
+        236
+      ],
+      [
+        "MINLF-u378-d3",
+        2,
+        15,
+        "368cd93d189ff7285ded7ace",
+        "new_at_commit_attempt",
+        2642,
+        229
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        1,
+        "1d3c0968ed9127191f60536b",
+        "new_at_commit_attempt",
+        2551,
+        178
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        2,
+        "a0136bdde9ebe1b371f1134b",
+        "new_at_commit_attempt",
+        2612,
+        232
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        3,
+        "52c63ba73277ffc9dddd1ffb",
+        "new_at_commit_attempt",
+        2550,
+        236
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        4,
+        "bc62f3da8b8c031cde0b2ea6",
+        "new_at_commit_attempt",
+        2637,
+        234
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        5,
+        "9db024a548ef464740b7b55a",
+        "new_at_commit_attempt",
+        2483,
+        243
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        6,
+        "ff85a14bf2a02ca99d2af3da",
+        "new_at_commit_attempt",
+        2424,
+        233
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        7,
+        "33846f8f05deb5f51a8311bb",
+        "new_at_commit_attempt",
+        2505,
+        225
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        8,
+        "072696837529d7c5a12c96bb",
+        "new_at_commit_attempt",
+        2406,
+        246
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        9,
+        "8282693002597bd7aa65bb3c",
+        "new_at_commit_attempt",
+        2525,
+        232
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        10,
+        "6b7e297e14ffa1d27a012a32",
+        "new_at_commit_attempt",
+        2510,
+        232
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        11,
+        "ef1ed117dd71c2f307694fab",
+        "new_at_commit_attempt",
+        2620,
+        230
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        12,
+        "4053ba115943e77b39562f35",
+        "new_at_commit_attempt",
+        2607,
+        228
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        13,
+        "eaf2b4502400477648824f47",
+        "new_at_commit_attempt",
+        2478,
+        236
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        14,
+        "8582b657fa51b2885b7f1370",
+        "new_at_commit_attempt",
+        2738,
+        232
+      ],
+      [
+        "MINLF-u378-d3",
+        3,
+        15,
+        "6ffb7a34ff1d997bd57b5485",
+        "new_at_commit_attempt",
+        2490,
+        233
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        1,
+        "4ad774dc8d8781fa56a98170",
+        "new_at_commit_attempt",
+        2033,
+        223
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        2,
+        "02ed8d32231d3cec885a5083",
+        "new_at_commit_attempt",
+        1760,
+        280
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        3,
+        "6274807884f2aec5aff7b811",
+        "new_at_commit_attempt",
+        1867,
+        282
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        5,
+        "6df6aae74107b185022c4993",
+        "new_at_commit_attempt",
+        1805,
+        323
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        6,
+        "6ca387417eec63792523c691",
+        "new_at_commit_attempt",
+        2030,
+        290
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        7,
+        "88946816192ba682f911f56b",
+        "new_at_commit_attempt",
+        2049,
+        298
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        8,
+        "80d418fd5bd201b428cb20e2",
+        "new_at_commit_attempt",
+        2107,
+        317
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        9,
+        "3317df0eae2ae747e72328d4",
+        "new_at_commit_attempt",
+        2186,
+        319
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        10,
+        "c5b69ee1f81be52325a6fdd3",
+        "new_at_commit_attempt",
+        2189,
+        305
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        11,
+        "38bdb69a018f9bff5f169f78",
+        "new_at_commit_attempt",
+        2168,
+        312
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        12,
+        "46729c513d09405301a4b79a",
+        "new_at_commit_attempt",
+        2201,
+        291
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        13,
+        "91dd0ec8850ca0b563eebb92",
+        "new_at_commit_attempt",
+        2262,
+        300
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        14,
+        "bcf14e26cc87ca8683c94610",
+        "new_at_commit_attempt",
+        2207,
+        295
+      ],
+      [
+        "MINLF-u378-d3",
+        4,
+        15,
+        "5ec2c4d1472191399a095c90",
+        "new_at_commit_attempt",
+        2294,
+        313
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        1,
+        "0386675c611c63dd9fa71f35",
+        "new_at_commit_attempt",
+        1388,
+        174
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        2,
+        "c4a45d270b19950a13d7f8b3",
+        "new_at_commit_attempt",
+        1389,
+        176
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        3,
+        "9817e0178e3dfce60d8d33e5",
+        "new_at_commit_attempt",
+        1398,
+        182
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        4,
+        "2dd0fef6ea168669e1d730d6",
+        "new_at_commit_attempt",
+        1394,
+        180
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        5,
+        "caa9cb39e966c4506e715078",
+        "new_at_commit_attempt",
+        1391,
+        164
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        6,
+        "ec0f9147e098813b48be6792",
+        "new_at_commit_attempt",
+        1378,
+        226
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        7,
+        "b6a93d60596604f4cad2a182",
+        "new_at_commit_attempt",
+        1389,
+        171
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        8,
+        "424b771badde7d02bd0965c6",
+        "new_at_commit_attempt",
+        1390,
+        167
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        9,
+        "2273f23316cf8aa61b5d91d3",
+        "new_at_commit_attempt",
+        1393,
+        179
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        10,
+        "5e94783133eabbdcdfc2d00f",
+        "new_at_commit_attempt",
+        1396,
+        181
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        11,
+        "c1bcdab621ad966773314438",
+        "new_at_commit_attempt",
+        1391,
+        178
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        12,
+        "22f9c5ac7b1ad168ec100394",
+        "new_at_commit_attempt",
+        1390,
+        181
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        13,
+        "5525a8c727c4e826143d0c14",
+        "new_at_commit_attempt",
+        1393,
+        180
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        14,
+        "28b37112782c32167519e65b",
+        "new_at_commit_attempt",
+        1398,
+        190
+      ],
+      [
+        "MINLF-u378-d3",
+        5,
+        15,
+        "dd2f5d05a7b3b753cbc2f1ff",
+        "new_at_commit_attempt",
+        1401,
+        176
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        1,
+        "ef6cc4b181381f2bfd6665ed",
+        "new_at_commit_attempt",
+        1456,
+        254
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        2,
+        "5d6226c8e145c64caca20079",
+        "new_at_commit_attempt",
+        1430,
+        231
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        3,
+        "7fe40dc659cdb6494c4d1b97",
+        "new_at_commit_attempt",
+        1460,
+        242
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        4,
+        "f8e1fcbdefcd2f3ce9f5fe12",
+        "new_at_commit_attempt",
+        1466,
+        222
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        6,
+        "2a59d5306c7d332cf4c1e28e",
+        "new_at_commit_attempt",
+        1487,
+        249
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        7,
+        "c644b5beeaea6996fbb2da51",
+        "new_at_commit_attempt",
+        1472,
+        261
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        8,
+        "b6a7cd88d8283f7095abbe75",
+        "new_at_commit_attempt",
+        1523,
+        301
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        9,
+        "0c12f1571f9eca836571233b",
+        "new_at_commit_attempt",
+        1562,
+        280
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        10,
+        "b0960a0a250f34d6b0072ac7",
+        "new_at_commit_attempt",
+        1629,
+        302
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        11,
+        "c1f46e76979dd1a4c3a4d6b8",
+        "new_at_commit_attempt",
+        1633,
+        288
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        12,
+        "ad0df4b1fa6e7e84b1435772",
+        "new_before_interruption",
+        1633,
+        293
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        13,
+        "2cf7511f9c7df687b87bee20",
+        "new_at_commit_attempt",
+        1631,
+        297
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        14,
+        "be119d320bff124581f2b59e",
+        "new_at_commit_attempt",
+        1724,
+        312
+      ],
+      [
+        "MINLF-u84-d1",
+        0,
+        15,
+        "9d63667b40feab57f972c2c7",
+        "new_at_commit_attempt",
+        1681,
+        286
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        1,
+        "1e70d328c1ab233c2909ab00",
+        "new_at_commit_attempt",
+        1363,
+        226
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        2,
+        "3042abe0211106f3e4c77582",
+        "new_at_commit_attempt",
+        1379,
+        236
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        3,
+        "ec8b9c2aabcd526c184c69eb",
+        "new_at_commit_attempt",
+        1409,
+        229
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        4,
+        "735a467899e5d33d724f394e",
+        "new_at_commit_attempt",
+        1399,
+        224
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        5,
+        "da4b66852d4ecc45c35e5b31",
+        "new_at_commit_attempt",
+        1400,
+        225
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        6,
+        "7f21d6fedd7949ed39698d3e",
+        "new_at_commit_attempt",
+        1388,
+        203
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        8,
+        "d149c11e95096baf0e9f1863",
+        "new_at_commit_attempt",
+        1378,
+        230
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        9,
+        "47e62327f26ce4f90f3e6299",
+        "new_at_commit_attempt",
+        1344,
+        216
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        10,
+        "f8847c0d717777d8859e13f9",
+        "new_at_commit_attempt",
+        1398,
+        233
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        11,
+        "87ba81e50e9e966b17dfb93a",
+        "new_at_commit_attempt",
+        1396,
+        229
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        12,
+        "38837016f7d4807a48f5875b",
+        "new_at_commit_attempt",
+        1373,
+        233
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        13,
+        "8ae39127346344634ce8d3fb",
+        "new_at_commit_attempt",
+        1349,
+        232
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        14,
+        "a32b1cd7668f4a894a50ea1e",
+        "new_at_commit_attempt",
+        1391,
+        229
+      ],
+      [
+        "MINLF-u84-d1",
+        1,
+        15,
+        "700485b0b375edcb1af4ed2d",
+        "new_at_commit_attempt",
+        1374,
+        220
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        1,
+        "597fd5684c81b850775f238a",
+        "new_at_commit_attempt",
+        1288,
+        226
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        2,
+        "b7d28b72c39d6876b4b1d143",
+        "new_at_commit_attempt",
+        1298,
+        250
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        3,
+        "5bee680f3afbb39cad0de32f",
+        "new_at_commit_attempt",
+        1322,
+        246
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        5,
+        "eed487cc160ffa483c1983e4",
+        "new_at_commit_attempt",
+        1329,
+        236
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        6,
+        "cd6284588353483300b98f19",
+        "new_at_commit_attempt",
+        1338,
+        253
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        7,
+        "be9215101a6836164d812532",
+        "new_at_commit_attempt",
+        1316,
+        233
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        8,
+        "6e7fe6c814b57bfa26e00641",
+        "new_at_commit_attempt",
+        1344,
+        228
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        9,
+        "5c16ac3273a083a409e5f2be",
+        "new_at_commit_attempt",
+        1346,
+        182
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        10,
+        "c22fc23badde053224026638",
+        "new_at_commit_attempt",
+        1351,
+        183
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        11,
+        "d2cd21cfa45f7fcb06849780",
+        "new_at_commit_attempt",
+        1346,
+        232
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        12,
+        "34fff5a87ea41c9c58371e74",
+        "new_at_commit_attempt",
+        1346,
+        217
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        13,
+        "907ffb12cdfb2786dc83304c",
+        "new_at_commit_attempt",
+        1325,
+        205
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        14,
+        "bee82aacea9e686db61c7d7b",
+        "new_at_commit_attempt",
+        1316,
+        203
+      ],
+      [
+        "MINLF-u84-d1",
+        2,
+        15,
+        "ff5dfb8eedbe6c37b15b769b",
+        "new_at_commit_attempt",
+        1314,
+        220
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        1,
+        "dc20e75db08b9476190ef545",
+        "new_at_commit_attempt",
+        1150,
+        227
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        2,
+        "43fb04d9679c9c570b68a21c",
+        "new_at_commit_attempt",
+        1169,
+        224
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        3,
+        "425b1a3a1cd16c97921e3193",
+        "new_at_commit_attempt",
+        1201,
+        227
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        4,
+        "8cb55c7c5ab300413303daa4",
+        "new_at_commit_attempt",
+        1196,
+        227
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        5,
+        "63cf63cba9759471c3435c95",
+        "new_at_commit_attempt",
+        1188,
+        231
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        7,
+        "76fe7acd249c6ec8a2944ad2",
+        "new_at_commit_attempt",
+        1165,
+        222
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        8,
+        "f5a12cc974cb7591db7dc45c",
+        "new_at_commit_attempt",
+        1163,
+        233
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        9,
+        "4cfd3c65d0ea74667d96eaa7",
+        "new_at_commit_attempt",
+        1190,
+        222
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        10,
+        "4dd8ad0d105a499424b1191a",
+        "new_at_commit_attempt",
+        1214,
+        231
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        11,
+        "27677df0f37bf26d75846102",
+        "new_at_commit_attempt",
+        1210,
+        236
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        12,
+        "1614d5c24747958282cc2a82",
+        "new_at_commit_attempt",
+        1181,
+        231
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        13,
+        "a707386eab127afd50d44448",
+        "new_at_commit_attempt",
+        1153,
+        224
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        14,
+        "6c7a79a427ccd48240ac4681",
+        "new_at_commit_attempt",
+        1160,
+        227
+      ],
+      [
+        "MINLF-u84-d1",
+        3,
+        15,
+        "aa5a8c7200ca36a221ebcb78",
+        "new_at_commit_attempt",
+        1156,
+        224
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        1,
+        "faf00b31a526fb2915f3e2fd",
+        "new_at_commit_attempt",
+        1717,
+        234
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        2,
+        "2a283a55ddbfbb0b92973488",
+        "new_at_commit_attempt",
+        1737,
+        222
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        3,
+        "3291befb6e6acf613707602b",
+        "new_at_commit_attempt",
+        1774,
+        224
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        4,
+        "76d887b481201956eb46d825",
+        "new_at_commit_attempt",
+        1794,
+        228
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        5,
+        "948fee6598e885b776475716",
+        "new_at_commit_attempt",
+        1783,
+        240
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        6,
+        "42038c0d76a13d86020f7665",
+        "new_at_commit_attempt",
+        1801,
+        231
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        7,
+        "5632f4bb99c0d837fcbaf806",
+        "new_at_commit_attempt",
+        1655,
+        218
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        8,
+        "4f17e94dd2376b6dfd314497",
+        "new_at_commit_attempt",
+        1675,
+        226
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        9,
+        "0568c3e9f3ece5d757d23084",
+        "new_at_commit_attempt",
+        1707,
+        220
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        10,
+        "feaea4b97f64befac16e0123",
+        "new_at_commit_attempt",
+        1730,
+        218
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        11,
+        "14978fe66c94b49caca6b083",
+        "new_at_commit_attempt",
+        1743,
+        224
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        12,
+        "02f3b05e48c20bad870bb888",
+        "new_at_commit_attempt",
+        1740,
+        230
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        13,
+        "86405990118bcf310183c216",
+        "new_at_commit_attempt",
+        1734,
+        231
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        14,
+        "6b4bf56e3d211520d762c7be",
+        "new_at_commit_attempt",
+        1708,
+        214
+      ],
+      [
+        "MINLF-u84-d1",
+        4,
+        15,
+        "d0a227f4f87b5b8d3c458036",
+        "new_at_commit_attempt",
+        1713,
+        226
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        1,
+        "fd4ef57d6e74e729b155f6d8",
+        "new_at_commit_attempt",
+        1268,
+        165
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        2,
+        "de563d3b6b35125b05161e44",
+        "new_at_commit_attempt",
+        1221,
+        259
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        4,
+        "45b71fee6533ed21106134ca",
+        "new_at_commit_attempt",
+        1288,
+        240
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        6,
+        "c6625d1ebec2c110d2d321d2",
+        "new_at_commit_attempt",
+        1274,
+        246
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        8,
+        "ab7d20191ed667a2717e23a2",
+        "new_at_commit_attempt",
+        1294,
+        239
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        10,
+        "09ce584c544a679d709767e7",
+        "new_at_commit_attempt",
+        1322,
+        187
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        12,
+        "e25ffceb9719f31d34691d07",
+        "new_at_commit_attempt",
+        1301,
+        190
+      ],
+      [
+        "MINLF-u84-d1",
+        5,
+        14,
+        "1ef16eaa73e2afe11fb21547",
+        "new_at_commit_attempt",
+        1309,
+        204
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        1,
+        "f02d991eade2e579436feca5",
+        "new_at_commit_attempt",
+        1150,
+        164
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        2,
+        "72fc419ce1a75cfcbb3986ff",
+        "new_at_commit_attempt",
+        1142,
+        156
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        3,
+        "a08ce9662dc04bf99f6da1d6",
+        "new_at_commit_attempt",
+        1151,
+        171
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        4,
+        "fcbbfca8cf56b4f227c920b1",
+        "new_at_commit_attempt",
+        1147,
+        150
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        5,
+        "4b1c93efc546b90afe815f99",
+        "new_at_commit_attempt",
+        1140,
+        178
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        6,
+        "af42b08ebda5edf1759b1f5a",
+        "new_at_commit_attempt",
+        1130,
+        185
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        7,
+        "92ddfd1aae2b53a147f20143",
+        "new_at_commit_attempt",
+        1116,
+        171
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        9,
+        "796766251be2f4a582ac0236",
+        "new_at_commit_attempt",
+        1115,
+        156
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        10,
+        "63402989f4182076aff37c48",
+        "new_at_commit_attempt",
+        1120,
+        166
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        11,
+        "44100a8f8ceb2a038f70c618",
+        "new_at_commit_attempt",
+        1114,
+        161
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        12,
+        "00bdd1a4aafc260afc0a909b",
+        "new_at_commit_attempt",
+        1112,
+        169
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        13,
+        "f215dcb372d03ec10f1ef702",
+        "new_at_commit_attempt",
+        1104,
+        169
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        14,
+        "753c0598ebb7fdd36e1452b3",
+        "new_at_commit_attempt",
+        1101,
+        169
+      ],
+      [
+        "MINLF-u84-d1",
+        6,
+        15,
+        "e5cbc397711e34fef8f1732b",
+        "new_at_commit_attempt",
+        1106,
+        156
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        1,
+        "77267887a6e285ee557d1658",
+        "new_at_commit_attempt",
+        1679,
+        231
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        2,
+        "d42826ebfca49e46ec43e7fb",
+        "new_at_commit_attempt",
+        1787,
+        245
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        3,
+        "26341c07762e2510829d8250",
+        "new_at_commit_attempt",
+        1700,
+        254
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        4,
+        "bc257c3560952c2e0bdce157",
+        "new_at_commit_attempt",
+        1726,
+        292
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        5,
+        "5988776cce81e466aeed8031",
+        "new_at_commit_attempt",
+        1752,
+        293
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        6,
+        "3a92f3aaedaa043817ac6f94",
+        "new_at_commit_attempt",
+        1778,
+        301
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        7,
+        "0eee5c9e7899f56a3c527a53",
+        "new_at_commit_attempt",
+        1780,
+        301
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        8,
+        "8a181aff9053b1f598f94cb3",
+        "new_at_commit_attempt",
+        1808,
+        292
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        9,
+        "613cd24f66d6844d0661fa8c",
+        "new_at_commit_attempt",
+        1845,
+        297
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        10,
+        "33dcf542cb233ff90b3e5326",
+        "new_at_commit_attempt",
+        1879,
+        248
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        11,
+        "2cbd1131d7e4708e0fc7ba63",
+        "new_at_commit_attempt",
+        1900,
+        300
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        12,
+        "d94a6dc116111f7aa6ea19cc",
+        "new_at_commit_attempt",
+        1901,
+        308
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        13,
+        "369f4099eed675060cad074e",
+        "new_at_commit_attempt",
+        1889,
+        306
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        14,
+        "b7f1e978682805ce6a13c9f2",
+        "new_at_commit_attempt",
+        1899,
+        292
+      ],
+      [
+        "MINLF-u84-d2",
+        0,
+        15,
+        "54acbba7cd8bcef58c55a175",
+        "new_before_interruption",
+        1897,
+        287
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        1,
+        "4672cb3c053c51e81d1b3054",
+        "new_at_commit_attempt",
+        1316,
+        251
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        2,
+        "1f5067eed4fb071c3951a462",
+        "new_at_commit_attempt",
+        1322,
+        277
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        3,
+        "45a8b3873927d8556e7b125c",
+        "new_at_commit_attempt",
+        1343,
+        235
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        4,
+        "362a63a1816769e25cbeea23",
+        "new_at_commit_attempt",
+        1360,
+        230
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        5,
+        "458712f2172e4a832d423d9b",
+        "new_at_commit_attempt",
+        1365,
+        251
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        6,
+        "24e7ed2cb6e994a2601fcfc6",
+        "new_at_commit_attempt",
+        1371,
+        230
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        7,
+        "a35a734b148025983171e3e5",
+        "new_at_commit_attempt",
+        1372,
+        260
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        8,
+        "2c12a539e242364da84eb97c",
+        "new_at_commit_attempt",
+        1385,
+        231
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        9,
+        "9af36bd02e60d9ee66b154a7",
+        "new_at_commit_attempt",
+        1401,
+        252
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        10,
+        "e9dc9a7ab3a05f4945ea6daa",
+        "new_at_commit_attempt",
+        1414,
+        239
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        11,
+        "06423ffa7ff152af73c0296a",
+        "new_at_commit_attempt",
+        1353,
+        239
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        12,
+        "681e5bcbc90f6682f542df78",
+        "new_at_commit_attempt",
+        1423,
+        244
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        13,
+        "11ab4959a9f298e829699ea5",
+        "new_at_commit_attempt",
+        1423,
+        248
+      ],
+      [
+        "MINLF-u84-d2",
+        1,
+        15,
+        "2ad613a5e783b96f07b16c01",
+        "new_at_commit_attempt",
+        1417,
+        229
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        1,
+        "f2afd23b83a59fd6b6c9fffc",
+        "new_at_commit_attempt",
+        1149,
+        224
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        2,
+        "e02f29dc45fe823da51d993b",
+        "new_at_commit_attempt",
+        1169,
+        215
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        3,
+        "139b3a6f4c07d7cb441984aa",
+        "new_at_commit_attempt",
+        1233,
+        213
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        4,
+        "ba68258ab8fa9d6276cc7482",
+        "new_at_commit_attempt",
+        1173,
+        232
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        5,
+        "b211c13a47ef5d1e2125e809",
+        "new_at_commit_attempt",
+        1186,
+        227
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        6,
+        "53d8d79f8fba85df75aa7702",
+        "new_at_commit_attempt",
+        1204,
+        235
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        7,
+        "606a3b3b35dd54edb576bfb7",
+        "new_at_commit_attempt",
+        1219,
+        235
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        8,
+        "1f9b1886445ec87fc6bbd13f",
+        "new_at_commit_attempt",
+        1243,
+        235
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        9,
+        "47217282b0af3ad1418a3260",
+        "new_at_commit_attempt",
+        1301,
+        213
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        10,
+        "ffc98f46385e3bf81380a364",
+        "new_at_commit_attempt",
+        1258,
+        237
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        11,
+        "6d8098a024aba8b55d70b667",
+        "new_at_commit_attempt",
+        1281,
+        217
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        12,
+        "6d1a182aa195bbe07582cd81",
+        "new_at_commit_attempt",
+        1251,
+        223
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        13,
+        "03d5b8e05ef5dcf97e5ad11a",
+        "new_at_commit_attempt",
+        1243,
+        230
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        14,
+        "ce9f87c2ca3623952a15d4fd",
+        "new_at_commit_attempt",
+        1277,
+        224
+      ],
+      [
+        "MINLF-u84-d2",
+        2,
+        15,
+        "03e9343233d6e7b89d73b521",
+        "new_at_commit_attempt",
+        1261,
+        224
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        1,
+        "5d64bb0bff46ced673fc0434",
+        "new_at_commit_attempt",
+        1529,
+        221
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        2,
+        "36ed2843613e398aa2e9e02e",
+        "new_at_commit_attempt",
+        1539,
+        219
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        3,
+        "526cd4f1689805a71377f54c",
+        "new_at_commit_attempt",
+        1570,
+        239
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        5,
+        "a7f934a1e0bbfab88768f7fe",
+        "new_at_commit_attempt",
+        1592,
+        233
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        7,
+        "cecbbb84da771212df1550ae",
+        "new_at_commit_attempt",
+        1654,
+        214
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        8,
+        "c06b046060c852e2e754d550",
+        "new_at_commit_attempt",
+        1629,
+        229
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        9,
+        "dd593c5bee6d4b95c6a75ea3",
+        "new_at_commit_attempt",
+        1658,
+        224
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        10,
+        "9b9ae568a52f05b085a7cef8",
+        "new_at_commit_attempt",
+        1660,
+        231
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        11,
+        "fa46301745200d68e29168fd",
+        "new_at_commit_attempt",
+        1687,
+        231
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        12,
+        "60c3e2d9f610174d70d312d0",
+        "new_at_commit_attempt",
+        1700,
+        225
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        13,
+        "e27113239e9bba5f433efb6c",
+        "new_at_commit_attempt",
+        1703,
+        225
+      ],
+      [
+        "MINLF-u84-d2",
+        3,
+        14,
+        "b467af5cf803871ceff990cf",
+        "new_at_commit_attempt",
+        1681,
+        227
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        1,
+        "1732dc5aea298e766aa718df",
+        "new_at_commit_attempt",
+        1622,
+        223
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        2,
+        "ee13d2662c9afc0c389bd90c",
+        "new_at_commit_attempt",
+        1639,
+        218
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        3,
+        "aca9d9534454e7f37bb0e660",
+        "new_at_commit_attempt",
+        1667,
+        219
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        4,
+        "83ca77b5230b368712e4942c",
+        "new_at_commit_attempt",
+        1667,
+        237
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        5,
+        "b089a06c130e1ff6ebff0edb",
+        "new_at_commit_attempt",
+        1679,
+        231
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        6,
+        "3c9350f7abbf32647761f293",
+        "new_at_commit_attempt",
+        1693,
+        257
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        7,
+        "c2497aabffb8a358817adc1a",
+        "new_at_commit_attempt",
+        1703,
+        222
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        8,
+        "08afe37e519dc1d118c554f7",
+        "new_at_commit_attempt",
+        1727,
+        236
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        9,
+        "c71dce01ac9a4165c2b97fa0",
+        "new_at_commit_attempt",
+        1732,
+        260
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        10,
+        "5a28a5761a31a0014587ed3c",
+        "new_at_commit_attempt",
+        1741,
+        259
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        11,
+        "f895a0ac3499093fbeccb8a2",
+        "new_at_commit_attempt",
+        1762,
+        229
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        12,
+        "c7a658c47fffba31d6d22e8b",
+        "new_at_commit_attempt",
+        1735,
+        229
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        13,
+        "ff75ec1f4ba7e021e46093cf",
+        "new_at_commit_attempt",
+        1720,
+        245
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        14,
+        "16179c5568ed3fdedf785b6c",
+        "new_at_commit_attempt",
+        1740,
+        251
+      ],
+      [
+        "MINLF-u84-d2",
+        4,
+        15,
+        "3e9deb691c313601140359a7",
+        "new_at_commit_attempt",
+        1745,
+        254
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        1,
+        "d05e9454380e787bf3069dd7",
+        "new_at_commit_attempt",
+        1467,
+        165
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        2,
+        "8aa7f62c96ca42fcf57bff9c",
+        "new_at_commit_attempt",
+        1460,
+        222
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        3,
+        "a0de82610508facea482af63",
+        "new_at_commit_attempt",
+        1483,
+        219
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        4,
+        "f9fc96df36059b93a2df6ae0",
+        "new_at_commit_attempt",
+        1499,
+        227
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        5,
+        "5b7071d2345086e9762193a5",
+        "new_at_commit_attempt",
+        1513,
+        209
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        6,
+        "6825e55a4fdfbbda3e887929",
+        "new_at_commit_attempt",
+        1511,
+        234
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        7,
+        "c579144990484508913eaeb5",
+        "new_at_commit_attempt",
+        1514,
+        228
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        8,
+        "134d55d8d894b004646c94d3",
+        "new_at_commit_attempt",
+        1580,
+        242
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        9,
+        "c868a8fcec7b4d4b8d9642c7",
+        "new_at_commit_attempt",
+        1546,
+        233
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        10,
+        "60a5e906f6a221e0d53bce7d",
+        "new_at_commit_attempt",
+        1561,
+        215
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        11,
+        "e60c32facd80ba9ff7bbe677",
+        "new_at_commit_attempt",
+        1579,
+        211
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        13,
+        "cb736574115c654df8f6f367",
+        "new_at_commit_attempt",
+        1544,
+        229
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        14,
+        "579fba1e2b47a2c7b095308a",
+        "new_at_commit_attempt",
+        1578,
+        213
+      ],
+      [
+        "MINLF-u84-d2",
+        5,
+        15,
+        "993ba9e662b8217aacb3d0b0",
+        "new_at_commit_attempt",
+        1519,
+        249
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        1,
+        "2327e5e0ec52be4e69d68d77",
+        "new_at_commit_attempt",
+        1567,
+        232
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        2,
+        "013c3c66734bacb5ea028d56",
+        "new_at_commit_attempt",
+        1550,
+        254
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        3,
+        "3f0439f67d4aa275e2db185b",
+        "new_at_commit_attempt",
+        1473,
+        292
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        4,
+        "97b150282ca9138fdadca9de",
+        "new_at_commit_attempt",
+        1514,
+        301
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        5,
+        "d988eaec16df7bee58603af8",
+        "new_at_commit_attempt",
+        1538,
+        286
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        6,
+        "368f120c6edd971da8549bce",
+        "new_at_commit_attempt",
+        1550,
+        327
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        7,
+        "7b482a39432768089a5167e3",
+        "new_at_commit_attempt",
+        1582,
+        311
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        8,
+        "12cb731bc2564c5f2e212d7e",
+        "new_at_commit_attempt",
+        1622,
+        297
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        9,
+        "96115bc6bb88aab0f21e18f9",
+        "new_at_commit_attempt",
+        1640,
+        300
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        10,
+        "0fd9f11cae123e60883b29f8",
+        "new_at_commit_attempt",
+        1682,
+        294
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        11,
+        "7d26012b167f781eeaeae1b5",
+        "new_at_commit_attempt",
+        1710,
+        290
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        12,
+        "986db4ad2ff19b0f9b58f020",
+        "new_at_commit_attempt",
+        1718,
+        300
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        13,
+        "002df1c2813982ee59c71739",
+        "new_at_commit_attempt",
+        1717,
+        300
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        14,
+        "ccdf34000dbf316ac41d9018",
+        "new_at_commit_attempt",
+        1727,
+        259
+      ],
+      [
+        "MINLF-u84-d3",
+        0,
+        15,
+        "f603ed98368adf33e8c20e06",
+        "new_at_commit_attempt",
+        1712,
+        299
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        1,
+        "14d670f57a70996c59479ca6",
+        "new_at_commit_attempt",
+        1298,
+        229
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        2,
+        "0c175d3a398b697e2883a52e",
+        "new_at_commit_attempt",
+        1331,
+        201
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        3,
+        "d9fa280dda3e7dda0aff9463",
+        "new_at_commit_attempt",
+        1311,
+        261
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        4,
+        "aa4e18f238cacab5cfa03648",
+        "new_at_commit_attempt",
+        1329,
+        237
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        5,
+        "366de91eb2f2f2758a067ace",
+        "new_at_commit_attempt",
+        1344,
+        250
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        7,
+        "7e75b63c78c794222a491f8e",
+        "new_at_commit_attempt",
+        1341,
+        171
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        8,
+        "3d1c4aee55a994d61b2dd868",
+        "new_at_commit_attempt",
+        1344,
+        216
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        9,
+        "0c8c5f945dfa0ec780806ee5",
+        "new_at_commit_attempt",
+        1362,
+        220
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        10,
+        "65f84f8efbf2a38c2142dcd1",
+        "new_at_commit_attempt",
+        1286,
+        260
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        11,
+        "52ff6b989357203364891882",
+        "new_at_commit_attempt",
+        1309,
+        248
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        12,
+        "086ee6f035713b8727ab41a4",
+        "new_at_commit_attempt",
+        1323,
+        246
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        13,
+        "ce288a9d2813b983a379c0c8",
+        "new_at_commit_attempt",
+        1344,
+        267
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        14,
+        "837bcc4655b0ff933cb7871d",
+        "new_at_commit_attempt",
+        1344,
+        232
+      ],
+      [
+        "MINLF-u84-d3",
+        1,
+        15,
+        "3534c7c0c1dd364c767dc095",
+        "new_at_commit_attempt",
+        1346,
+        250
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        1,
+        "2f7d8bc811e8e4b0ce346d80",
+        "new_at_commit_attempt",
+        1149,
+        224
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        2,
+        "8b83487e380f1ba54ae23d6b",
+        "new_at_commit_attempt",
+        1167,
+        224
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        3,
+        "4db2b978ee73fb55853bd9d3",
+        "new_at_commit_attempt",
+        1199,
+        223
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        4,
+        "8802d9bd88bcd37e29ae828b",
+        "new_at_commit_attempt",
+        1192,
+        222
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        5,
+        "a53f4635f90c401ccf212c30",
+        "new_at_commit_attempt",
+        1181,
+        222
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        6,
+        "e3ab9887d4ff0d1a6afc9515",
+        "new_at_commit_attempt",
+        1171,
+        232
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        8,
+        "c53fafd0383c6a893f332856",
+        "new_at_commit_attempt",
+        1168,
+        238
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        10,
+        "b91d4d0d6fa4c44a54cf60b1",
+        "new_at_commit_attempt",
+        1179,
+        234
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        11,
+        "c3914ef320c4962dc9bae061",
+        "new_at_commit_attempt",
+        1173,
+        226
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        12,
+        "96b929435d4ed84c7c9b0008",
+        "new_at_commit_attempt",
+        1145,
+        241
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        13,
+        "c6a8259bd89c9e88621022c7",
+        "new_at_commit_attempt",
+        1124,
+        222
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        14,
+        "f045742fd7953f60c486d510",
+        "new_at_commit_attempt",
+        1148,
+        245
+      ],
+      [
+        "MINLF-u84-d3",
+        2,
+        15,
+        "ade7b073d0050061cb701362",
+        "new_at_commit_attempt",
+        1145,
+        244
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        1,
+        "c14e21aa76b73853db63be4e",
+        "new_at_commit_attempt",
+        1529,
+        229
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        2,
+        "7adb5da084939a39165439ec",
+        "new_at_commit_attempt",
+        1543,
+        225
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        3,
+        "ffb4d38f6efab9256914830d",
+        "new_at_commit_attempt",
+        1571,
+        231
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        4,
+        "29a971ff108bc931572c69a8",
+        "new_at_commit_attempt",
+        1564,
+        237
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        5,
+        "5a5a636c5b5a1d04b26e0124",
+        "new_at_commit_attempt",
+        1555,
+        241
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        6,
+        "dfa8ad5a18440544e7085d84",
+        "new_at_commit_attempt",
+        1542,
+        249
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        7,
+        "f3c7394b74cfb6fc14b086ce",
+        "new_at_commit_attempt",
+        1697,
+        256
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        8,
+        "8e31279290ba8779fbc0b9a3",
+        "new_at_commit_attempt",
+        1570,
+        254
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        9,
+        "5a41c91a9ee8acaa9dcc8153",
+        "new_at_commit_attempt",
+        1596,
+        236
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        10,
+        "2c442685eadc4769611253cd",
+        "new_at_commit_attempt",
+        1619,
+        231
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        11,
+        "2ad5d879be68b3c926ade0d7",
+        "new_at_commit_attempt",
+        1637,
+        240
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        12,
+        "7f1b40a43f9d3a4a062ff524",
+        "new_at_commit_attempt",
+        1617,
+        216
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        13,
+        "9170ca1b3ae1a7a89abcdf11",
+        "new_at_commit_attempt",
+        1618,
+        231
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        14,
+        "8262b82480d2b489762ece99",
+        "new_at_commit_attempt",
+        1618,
+        236
+      ],
+      [
+        "MINLF-u84-d3",
+        3,
+        15,
+        "ac51ecdbb6e3547330e205ca",
+        "new_at_commit_attempt",
+        1640,
+        243
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        1,
+        "bc795671fb0171877e68f097",
+        "new_at_commit_attempt",
+        1808,
+        218
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        2,
+        "ecec173ac23452ff65e16e07",
+        "new_at_commit_attempt",
+        1822,
+        226
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        3,
+        "2c7d654c3fe6400ce9e63ef0",
+        "new_at_commit_attempt",
+        1850,
+        269
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        4,
+        "5530d2eb677ef0cd2b1700e3",
+        "new_at_commit_attempt",
+        1883,
+        219
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        5,
+        "23ca21ef484e0a3e42d98c13",
+        "new_at_commit_attempt",
+        1898,
+        247
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        6,
+        "111ee0386bc0450e1eaec905",
+        "new_at_commit_attempt",
+        1910,
+        235
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        7,
+        "85829ecdf7a8c6d098e37997",
+        "new_at_commit_attempt",
+        1896,
+        283
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        8,
+        "dec9b2ba9c3468c0c008231e",
+        "new_at_commit_attempt",
+        1929,
+        232
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        9,
+        "63adc626167135dd9b89e476",
+        "new_at_commit_attempt",
+        1956,
+        228
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        10,
+        "547f87c097aa8a3ee3b16ae2",
+        "new_at_commit_attempt",
+        1978,
+        275
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        11,
+        "a331b28863aee87f74dc2627",
+        "new_at_commit_attempt",
+        2011,
+        234
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        12,
+        "9f1f75e11e2a840739aebafc",
+        "new_at_commit_attempt",
+        2013,
+        234
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        13,
+        "dabf46d387373fca701b9f2c",
+        "new_at_commit_attempt",
+        1988,
+        234
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        14,
+        "70104eda74a7860d2a5e7dac",
+        "new_at_commit_attempt",
+        1973,
+        282
+      ],
+      [
+        "MINLF-u84-d3",
+        4,
+        15,
+        "59195f7915a6ac6bcf573b22",
+        "new_at_commit_attempt",
+        1948,
+        224
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        1,
+        "29666d5af2b22ced05752294",
+        "new_at_commit_attempt",
+        1240,
+        231
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        2,
+        "43c1b55bfdb259a4b1a3f2d7",
+        "new_at_commit_attempt",
+        1339,
+        247
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        4,
+        "54e9b8103c82e46f0b92d3c7",
+        "new_at_commit_attempt",
+        1411,
+        247
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        5,
+        "3cbf591ed0c0f6e078509674",
+        "new_at_commit_attempt",
+        1322,
+        231
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        6,
+        "488ab9625e1b77c21e6d2cb3",
+        "new_at_commit_attempt",
+        1335,
+        237
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        7,
+        "143003975b5b6049fb5e721a",
+        "new_at_commit_attempt",
+        1328,
+        195
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        9,
+        "9790af07b2925605135b2add",
+        "new_at_commit_attempt",
+        1338,
+        246
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        10,
+        "f48a53320d27d2a51ac7e4b6",
+        "new_at_commit_attempt",
+        1340,
+        220
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        11,
+        "0c4fbbd0382de950358459de",
+        "new_at_commit_attempt",
+        1451,
+        251
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        12,
+        "153d7fe59267c29cee491dd7",
+        "new_at_commit_attempt",
+        1361,
+        242
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        13,
+        "451adef70e1be2ad87e7d882",
+        "new_at_commit_attempt",
+        1345,
+        224
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        14,
+        "3e9d2270633a04e0a5de1ff4",
+        "new_at_commit_attempt",
+        1346,
+        236
+      ],
+      [
+        "MINLF-u84-d3",
+        5,
+        15,
+        "7d3f0a286610e817736652c7",
+        "new_at_commit_attempt",
+        1341,
+        195
+      ]
+    ],
+    "receipt_key_set_sha256": "513a55c49f85f86e44ec5f29685c9514d157337ef77541b623daa06dee6e6e63"
+  },
+  "k12_routing_9runs": {
+    "k12": {
+      "runs": {
+        "84": {
+          "1": {
+            "k": 12,
+            "R": 69.69718404434518,
+            "R_gain_over_hybrid_RAG": -2.686441742291734,
+            "opt_abs": 15.785620188459049,
+            "opt_gain": 13.301521107371059
+          },
+          "2": {
+            "k": 12,
+            "R": 73.5151880974993,
+            "R_gain_over_hybrid_RAG": 1.1315623108623925,
+            "opt_abs": 6.881637299326101,
+            "opt_gain": 9.939866260566149
+          },
+          "3": {
+            "k": 12,
+            "R": 72.7773354922977,
+            "R_gain_over_hybrid_RAG": 0.39370970566078256,
+            "opt_abs": 9.434966095003901,
+            "opt_gain": 9.606290294339189
+          }
+        },
+        "182": {
+          "1": {
+            "k": 12,
+            "R": 73.11754019483915,
+            "R_gain_over_hybrid_RAG": 0.7339144082022386,
+            "opt_abs": 7.0228749455759925,
+            "opt_gain": 6.811873137585252
+          },
+          "2": {
+            "k": 12,
+            "R": 74.10021584901301,
+            "R_gain_over_hybrid_RAG": 1.716590062376099,
+            "opt_abs": 6.632384883587719,
+            "opt_gain": 5.288904443118355
+          },
+          "3": {
+            "k": 12,
+            "R": 75.33406297580859,
+            "R_gain_over_hybrid_RAG": 2.95043718917168,
+            "opt_abs": 5.595424203678604,
+            "opt_gain": 5.346266107531591
+          }
+        },
+        "378": {
+          "1": {
+            "k": 12,
+            "R": 73.7440592520351,
+            "R_gain_over_hybrid_RAG": 1.360433465398188,
+            "opt_abs": 3.4881360952396108,
+            "opt_gain": 2.6430938714624403
+          },
+          "2": {
+            "k": 12,
+            "R": 74.99970657720779,
+            "R_gain_over_hybrid_RAG": 2.6160807905708765,
+            "opt_abs": 4.169843009008446,
+            "opt_gain": 4.193908162275164
+          },
+          "3": {
+            "k": 12,
+            "R": 74.16261590599206,
+            "R_gain_over_hybrid_RAG": 1.778990119355143,
+            "opt_abs": 4.123729582734384,
+            "opt_gain": 4.929449148607887
+          }
+        }
+      },
+      "per_size": {
+        "84": {
+          "R": 71.99656921138073,
+          "R_gain_over_hybrid_RAG": -0.38705657525618636,
+          "opt_abs": 10.700741194263017,
+          "opt_gain": 10.949225887425465
+        },
+        "182": {
+          "R": 74.18393967322025,
+          "R_gain_over_hybrid_RAG": 1.8003138865833392,
+          "opt_abs": 6.416894677614105,
+          "opt_gain": 5.815681229411733
+        },
+        "378": {
+          "R": 74.30212724507832,
+          "R_gain_over_hybrid_RAG": 1.9185014584414024,
+          "opt_abs": 3.927236228994147,
+          "opt_gain": 3.922150394115164
+        }
+      },
+      "R": 73.49421204322643,
+      "R_gain_over_hybrid_RAG": 1.1105862565895184,
+      "opt_abs": 7.0149573669570895,
+      "opt_gain": 6.8956858369841205
+    },
+    "silhouette": {
+      "runs": {
+        "84": {
+          "1": {
+            "k": 7,
+            "R": 72.85153796962085,
+            "R_gain_over_hybrid_RAG": 0.46791218298393744,
+            "opt_abs": 11.341583723500847,
+            "opt_gain": 8.857484642412857
+          },
+          "2": {
+            "k": 6,
+            "R": 76.26139968027503,
+            "R_gain_over_hybrid_RAG": 3.877773893638121,
+            "opt_abs": 2.5084415895662175,
+            "opt_gain": 5.566670550806265
+          },
+          "3": {
+            "k": 6,
+            "R": 76.49931060827215,
+            "R_gain_over_hybrid_RAG": 4.1156848216352415,
+            "opt_abs": 4.046324312362771,
+            "opt_gain": 4.217648511698059
+          }
+        },
+        "182": {
+          "1": {
+            "k": 6,
+            "R": 71.2231266319174,
+            "R_gain_over_hybrid_RAG": -1.160499154719517,
+            "opt_abs": 6.224980816190069,
+            "opt_gain": 6.013979008199328
+          },
+          "2": {
+            "k": 6,
+            "R": 73.0393282125671,
+            "R_gain_over_hybrid_RAG": 0.6557024259301869,
+            "opt_abs": 5.935030761791879,
+            "opt_gain": 4.591550321322515
+          },
+          "3": {
+            "k": 6,
+            "R": 75.83465379649293,
+            "R_gain_over_hybrid_RAG": 3.4510280098560173,
+            "opt_abs": 4.696481734642603,
+            "opt_gain": 4.44732363849559
+          }
+        },
+        "378": {
+          "1": {
+            "k": 6,
+            "R": 70.92805556457337,
+            "R_gain_over_hybrid_RAG": -1.4555702220635425,
+            "opt_abs": 5.245938724500277,
+            "opt_gain": 4.400896500723107
+          },
+          "2": {
+            "k": 6,
+            "R": 75.77965112336027,
+            "R_gain_over_hybrid_RAG": 3.396025336723355,
+            "opt_abs": 2.552155958446818,
+            "opt_gain": 2.5762211117135365
+          },
+          "3": {
+            "k": 6,
+            "R": 75.83465379649293,
+            "R_gain_over_hybrid_RAG": 3.4510280098560173,
+            "opt_abs": 1.8462785868204037,
+            "opt_gain": 2.6519981526939063
+          }
+        }
+      },
+      "per_size": {
+        "84": {
+          "R": 75.20408275272268,
+          "R_gain_over_hybrid_RAG": 2.8204569660857666,
+          "opt_abs": 5.965449875143278,
+          "opt_gain": 6.213934568305727
+        },
+        "182": {
+          "R": 73.3657028803258,
+          "R_gain_over_hybrid_RAG": 0.9820770936888957,
+          "opt_abs": 5.6188311042081835,
+          "opt_gain": 5.017617656005811
+        },
+        "378": {
+          "R": 74.18078682814219,
+          "R_gain_over_hybrid_RAG": 1.7971610415052766,
+          "opt_abs": 3.2147910899224996,
+          "opt_gain": 3.2097052550435166
+        }
+      },
+      "R": 74.25019082039688,
+      "R_gain_over_hybrid_RAG": 1.8665650337599797,
+      "opt_abs": 4.9330240230913205,
+      "opt_gain": 4.8137524931183515
+    },
+    "k1": {
+      "runs": {
+        "84": {
+          "1": {
+            "k": 1,
+            "R": 70.24835732000422,
+            "R_gain_over_hybrid_RAG": -2.135268466632695,
+            "opt_abs": 5.760240563593669,
+            "opt_gain": 3.276141482505679
+          },
+          "2": {
+            "k": 1,
+            "R": 72.38362578663687,
+            "R_gain_over_hybrid_RAG": -4.263256414560601e-14,
+            "opt_abs": -3.0582289612400473,
+            "opt_gain": 0.0
+          },
+          "3": {
+            "k": 1,
+            "R": 72.38362578663687,
+            "R_gain_over_hybrid_RAG": -4.263256414560601e-14,
+            "opt_abs": -0.17132419933528809,
+            "opt_gain": 0.0
+          }
+        },
+        "182": {
+          "1": {
+            "k": 1,
+            "R": 72.33003975926697,
+            "R_gain_over_hybrid_RAG": -0.053586027369945555,
+            "opt_abs": 0.47978930056211766,
+            "opt_gain": 0.26878749257137713
+          },
+          "2": {
+            "k": 1,
+            "R": 72.38362578663687,
+            "R_gain_over_hybrid_RAG": -4.263256414560601e-14,
+            "opt_abs": 1.3434804404693637,
+            "opt_gain": 0.0
+          },
+          "3": {
+            "k": 1,
+            "R": 72.38362578663687,
+            "R_gain_over_hybrid_RAG": -4.263256414560601e-14,
+            "opt_abs": 0.24915809614701345,
+            "opt_gain": 0.0
+          }
+        },
+        "378": {
+          "1": {
+            "k": 1,
+            "R": 72.38362578663687,
+            "R_gain_over_hybrid_RAG": -4.263256414560601e-14,
+            "opt_abs": 0.8450422237771704,
+            "opt_gain": 0.0
+          },
+          "2": {
+            "k": 1,
+            "R": 72.38362578663687,
+            "R_gain_over_hybrid_RAG": -4.263256414560601e-14,
+            "opt_abs": -0.024065153266718653,
+            "opt_gain": 0.0
+          },
+          "3": {
+            "k": 1,
+            "R": 72.33003975926697,
+            "R_gain_over_hybrid_RAG": -0.053586027369945555,
+            "opt_abs": -0.0526258151863459,
+            "opt_gain": 0.7530937506871567
+          }
+        }
+      },
+      "per_size": {
+        "84": {
+          "R": 71.67186963109265,
+          "R_gain_over_hybrid_RAG": -0.7117561555442601,
+          "opt_abs": 0.8435624676727779,
+          "opt_gain": 1.0920471608352262
+        },
+        "182": {
+          "R": 72.36576377751356,
+          "R_gain_over_hybrid_RAG": -0.017862009123343608,
+          "opt_abs": 0.6908092790594983,
+          "opt_gain": 0.0895958308571257
+        },
+        "378": {
+          "R": 72.36576377751356,
+          "R_gain_over_hybrid_RAG": -0.017862009123343608,
+          "opt_abs": 0.25611708510803527,
+          "opt_gain": 0.2510312502290522
+        }
+      },
+      "R": 72.1344657287066,
+      "R_gain_over_hybrid_RAG": -0.2491600579303158,
+      "opt_abs": 0.5968296106134372,
+      "opt_gain": 0.47755808064046806
+    }
+  },
+  "published_control": {
+    "comparison": "ours minus archived library router, all 9 runs",
+    "ours_minus_archived_lib": [
+      2.3711684952675864,
+      1.6300072479802423,
+      3.067123804413008,
+      true
+    ],
+    "n_runs": 9
+  },
+  "provenance": {
+    "n_R": 1194,
+    "n_S_support": 4953,
+    "n_bootstrap": 2000,
+    "bootstrap_seed": 0,
+    "run_order": [
+      "84-d1",
+      "84-d2",
+      "84-d3",
+      "182-d1",
+      "182-d2",
+      "182-d3",
+      "378-d1",
+      "378-d2",
+      "378-d3"
+    ],
+    "hashes": {
+      "/mnt/data2/cks/csemem-paper-r5-min-lf-20261208/paper-manifest-20261211.json": "420ce7b736e0bd0f2945d3cb4a4f35bcda7bbc88acf452fe75874a9d5252f70f",
+      "/mnt/data2/cks/csemem-paper-r5-min-lf-20261208/reference-archive.json": "5cf0b7127e331e2077650574876ca3f85ad7719bbcb99d8d51a0b095a432e6ce",
+      "/mnt/data2/cks/csemem-paper-r5-min-lf-20261208/cluster_sensitivity_v2_20261208.json": "775a04d85357b67071ce7ef3ca00ecd6c85cdee15bd4b3df0c63cf7e657624c5",
+      "/home/cks/csemem_aec/configs/memspace/v8-R-20261126.qids.json": "daff7a9cfeff733d462c0b1e58b686bcb54ffc86aefbdc19e04705eef6a84d50",
+      "/home/cks/csemem_aec/configs/memspace/v8-S-20261126.qids.json": "6d891fd470752a747d9a4758f210b71ad6443de15bd3c60b696f79b60db900ba"
+    },
+    "per_bench_method": "Manifest bench_means: post-stratified per-benchmark R, rounded to 2 decimals per benchmark per run before means; group rows equal-weight named benchmarks within runs. W/T/L uses requested inclusive ±0.05 pp; matches the requested tolerance, not the manifest generator’s 1e-6 threshold. Pooled wins use strict positive full-precision contrasts.",
+    "S_weights": "Equal weight per benchmark and per question within benchmark on the size-specific S; R post-stratified to full S type support.",
+    "silhouette": "Max S silhouette on Ward all 20 descriptors, k=2..8; tie on rounded six-decimal silhouette chooses smaller k. Its per-run R independently agrees with the actual generation-zero router for all nine runs.",
+    "optimism_inputs": "Raw S cells routed by frozen program IDs, including archived FullCSE search snapshot actually used for R (not an arbitrary final.json). D2 uses the active R2/R3 frozen branch. All R rows complete."
+  }
+}

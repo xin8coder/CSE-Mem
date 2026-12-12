@@ -1,0 +1,15 @@
+{"iteration": 1, "candidate": "p74e7ccf707c", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 2, "candidate": "p67ad9bed25a", "origin": "mutation(p74e7ccf707c) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9615, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 3, "candidate": "p2362bda7f45", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9615, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 4, "candidate": "p68690214999", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 5, "candidate": "pfba9ad6aa72", "origin": "mutation(p68690214999) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9231, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 6, "candidate": "p1515ea37bf2", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9231, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 7, "candidate": "p8f0716c601b", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 8, "candidate": "p24c5547bf99", "origin": "mutation(p8f0716c601b) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 9, "candidate": "p30633bce3e2", "origin": "mutation(p24c5547bf99) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9615, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 10, "candidate": "pa7cdfb09147", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 11, "candidate": "p47a28c8bb50", "origin": "mutation(pa7cdfb09147) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 12, "candidate": "pafe5122025e", "origin": "mutation(p47a28c8bb50) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9615, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 13, "candidate": "pbd35cb53208", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 1.0, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 14, "candidate": "p4989ad2ffe6", "origin": "mutation(pbd35cb53208) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9231, "best": "pd6dbcd8b75d", "q_best": 1.0}
+{"iteration": 15, "candidate": "p738d6fc8905", "origin": "mutation(pd6dbcd8b75d) [proposal unusable: ValueError('already evaluated')]", "q_all": 0.9615, "best": "pd6dbcd8b75d", "q_best": 1.0}
