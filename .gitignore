@@ -11,3 +11,7 @@ __pycache__/
 .env
 *credential*
 *api-key*
+
+# paper sources are not part of this repository
+paper/
+*.pdf
